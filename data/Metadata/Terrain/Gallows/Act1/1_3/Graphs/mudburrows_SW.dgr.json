@@ -7,11 +7,15 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act1/1_3/master.tsi"
   },
-  "edge_count": 10,
+  "edge_count": 12,
   "edge_types": {
     "Metadata/Terrain/Gallows/Act1/1_3/Rooms/cavern_rooms.et": {
       "id": "CarvernRooms",
       "color": "#FF9e523d"
+    },
+    "Metadata/Terrain/Tools/void.et": {
+      "id": "void",
+      "color": "#FF141414"
     }
   },
   "edges": [
@@ -254,6 +258,54 @@
       ],
       "edge_type": "Metadata/Terrain/Gallows/Act1/1_3/Rooms/cavern_rooms.et",
       "color": "#FF9e523d"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -324,7 +376,7 @@
     "Environment2": "G1_3",
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 9,
+  "node_count": 14,
   "numbers": [
     0
   ],
@@ -559,6 +611,119 @@
       ],
       "x": 58,
       "y": 81
+    },
+    {
+      "numbers": [],
+      "room": "supplies",
+      "strings": [],
+      "transform": "(any)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 35,
+      "y": 58
+    },
+    {
+      "numbers": [
+        10
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 58,
+      "y": 35
+    },
+    {
+      "numbers": [
+        10
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 58,
+      "y": 35
+    },
+    {
+      "numbers": [
+        11
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 12,
+      "y": 81
+    },
+    {
+      "numbers": [
+        11
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 12,
+      "y": 81
     }
   ],
   "room_set": [
@@ -615,6 +780,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "special",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_3/Rooms/Unique/landmark_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "supplies",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -911,6 +1085,39 @@
     },
     {
       "file": "Metadata/Terrain/Gallows/Act1/1_3/Rooms/Unique/mission_1.arm",
+      "prefix": [
+        "10"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_3/Rooms/Unique/mission_2.arm",
+      "prefix": [
+        "10"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_3/Rooms/Unique/mission_3.arm",
+      "prefix": [
+        "10"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_3/Rooms/Unique/mission_4.arm",
       "prefix": [
         "10"
       ],

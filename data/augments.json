@@ -17,7 +17,7 @@
       },
       "Boots": {
         "stat_text": [
-          "1% increased Movement Speed per 15 [Spirit], up to a maximum of 40%\nOther Modifiers to Movement Speed except for Sprinting do not apply"
+          "1% increased Movement Speed per 15 [Spirit], up to a maximum of 40%\nOther Modifiers to Movement Speed except for [Sprint|Sprinting] do not apply"
         ],
         "stats": [
           {
@@ -184,7 +184,7 @@
           }
         ],
         "stat_text": [
-          "1% increased Movement Speed while Sprinting per [Persistent] [Minion]"
+          "1% increased Movement Speed while [Sprint|Sprinting] per [Persistent] [Minion]"
         ],
         "stats": [
           {
@@ -261,7 +261,7 @@
           }
         ],
         "stat_text": [
-          "+5% to maximum [Block] chance if you've [Block|Blocked] with a raised [Shield] [Recently]"
+          "+5% to maximum [Block] chance if you've [Block|Blocked] a [Hit] with a [ActiveBlocking|Blocking] Skill [Recently]"
         ],
         "stats": [
           {
@@ -306,7 +306,7 @@
     "categories": {
       "Boots": {
         "bonded_stat_text": [
-          "8% increased Movement Speed while Sprinting"
+          "8% increased Movement Speed while [Sprint|Sprinting]"
         ],
         "bonded_stats": [
           {
@@ -315,7 +315,7 @@
           }
         ],
         "stat_text": [
-          "Your speed is [Unaffected] by [Slow|Slows] while Sprinting"
+          "Your speed is unaffected by [Slow|Slows] while [Sprint|Sprinting]"
         ],
         "stats": [
           {
@@ -429,7 +429,7 @@
       },
       "Helmet": {
         "bonded_stat_text": [
-          "30% increased [Immobilised|Immobilisation] buildup"
+          "30% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
@@ -492,7 +492,7 @@
           }
         ],
         "stat_text": [
-          "50% increased [Ward|Runic Ward] Regeneration Rate while Sprinting"
+          "50% increased [Ward|Runic Ward] Regeneration Rate while [Sprint|Sprinting]"
         ],
         "stats": [
           {
@@ -546,7 +546,7 @@
           }
         ],
         "stat_text": [
-          "When you stop Sprinting, gain [Guard] equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds"
+          "When you stop [Sprint|Sprinting], gain [Guard] equal to 4% of maximum Life per second spent [Sprint|Sprinting], up to a maximum of 20%, for 4 seconds"
         ],
         "stats": [
           {
@@ -1013,7 +1013,7 @@
   },
   "Metadata/Items/SoulCores/IdolSpecial1": {
     "categories": {
-      "Buckler": {
+      "Buckler or Targe": {
         "bonded_stat_text": [
           "12% increased Damage for each type of [ElementalAilments|Elemental Ailment] on Enemy"
         ],
@@ -1032,9 +1032,28 @@
             "local": false
           }
         ],
-        "target": [
-          "Bucklers"
-        ]
+        "target": "[ParryingShield|Parrying Shields]"
+      },
+      "Non-parrying Shields": {
+        "bonded_stat_text": [
+          "12% increased Damage for each type of [ElementalAilments|Elemental Ailment] on Enemy"
+        ],
+        "bonded_stats": [
+          {
+            "id": "damage_+%_per_enemy_elemental_ailment",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "+25% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"
+        ],
+        "stats": [
+          {
+            "id": "armour_%_applies_to_fire_cold_lightning_damage",
+            "local": false
+          }
+        ],
+        "target": "Other Shields"
       },
       "Sceptre": {
         "bonded_stat_text": [
@@ -1058,27 +1077,6 @@
         "target": [
           "Sceptres"
         ]
-      },
-      "Shield": {
-        "bonded_stat_text": [
-          "12% increased Damage for each type of [ElementalAilments|Elemental Ailment] on Enemy"
-        ],
-        "bonded_stats": [
-          {
-            "id": "damage_+%_per_enemy_elemental_ailment",
-            "local": false
-          }
-        ],
-        "stat_text": [
-          "+25% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"
-        ],
-        "stats": [
-          {
-            "id": "armour_%_applies_to_fire_cold_lightning_damage",
-            "local": false
-          }
-        ],
-        "target": "Shields"
       }
     },
     "limit": "1",
@@ -1099,7 +1097,7 @@
           }
         ],
         "stat_text": [
-          "30% increased Skill Effect Duration with [Plant|Plant] Skills"
+          "30% increased Skill Effect Duration for [Plant|Plant] Skills"
         ],
         "stats": [
           {
@@ -1113,7 +1111,7 @@
       },
       "Sceptre": {
         "bonded_stat_text": [
-          "30% increased Skill Effect Duration with [Plant|Plant] Skills"
+          "30% increased Skill Effect Duration for [Plant|Plant] Skills"
         ],
         "bonded_stats": [
           {
@@ -1895,7 +1893,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 8% of Damage as Extra [Cold] Damage"
+          "[Gain] 14% of Damage as Extra [Cold] Damage"
         ],
         "stats": [
           {
@@ -1974,7 +1972,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 10% of Damage as Extra [Cold] Damage"
+          "[Gain] 16% of Damage as Extra [Cold] Damage"
         ],
         "stats": [
           {
@@ -2053,7 +2051,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 6% of Damage as Extra [Cold] Damage"
+          "[Gain] 12% of Damage as Extra [Cold] Damage"
         ],
         "stats": [
           {
@@ -2131,7 +2129,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 12% of Damage as Extra [Cold] Damage"
+          "[Gain] 18% of Damage as Extra [Cold] Damage"
         ],
         "stats": [
           {
@@ -2596,16 +2594,16 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to 12% of [Physical|Physical] Damage dealt"
+          "15% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
-            "id": "armour_break_equal_to_%_physical_damage_dealt_on_critical_strike_with_spells",
+            "id": "hit_damage_immobilisation_multiplier_+%",
             "local": false
           }
         ],
         "stat_text": [
-          "25% increased [Spell] Damage"
+          "40% increased [Spell] Damage"
         ],
         "stats": [
           {
@@ -2671,16 +2669,16 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to 12% of [Physical|Physical] Damage dealt"
+          "15% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
-            "id": "armour_break_equal_to_%_physical_damage_dealt_on_critical_strike_with_spells",
+            "id": "hit_damage_immobilisation_multiplier_+%",
             "local": false
           }
         ],
         "stat_text": [
-          "30% increased [Spell] Damage"
+          "50% increased [Spell] Damage"
         ],
         "stats": [
           {
@@ -2746,16 +2744,16 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to 12% of [Physical|Physical] Damage dealt"
+          "15% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
-            "id": "armour_break_equal_to_%_physical_damage_dealt_on_critical_strike_with_spells",
+            "id": "hit_damage_immobilisation_multiplier_+%",
             "local": false
           }
         ],
         "stat_text": [
-          "20% increased [Spell] Damage"
+          "25% increased [Spell] Damage"
         ],
         "stats": [
           {
@@ -2820,16 +2818,16 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to 12% of [Physical|Physical] Damage dealt"
+          "15% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
-            "id": "armour_break_equal_to_%_physical_damage_dealt_on_critical_strike_with_spells",
+            "id": "hit_damage_immobilisation_multiplier_+%",
             "local": false
           }
         ],
         "stat_text": [
-          "35% increased [Spell] Damage"
+          "60% increased [Spell] Damage"
         ],
         "stats": [
           {
@@ -2908,7 +2906,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 8% of Damage as Extra [Fire] Damage"
+          "[Gain] 14% of Damage as Extra [Fire] Damage"
         ],
         "stats": [
           {
@@ -2987,7 +2985,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 10% of Damage as Extra [Fire] Damage"
+          "[Gain] 16% of Damage as Extra [Fire] Damage"
         ],
         "stats": [
           {
@@ -3066,7 +3064,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 6% of Damage as Extra [Fire] Damage"
+          "[Gain] 12% of Damage as Extra [Fire] Damage"
         ],
         "stats": [
           {
@@ -3144,7 +3142,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 12% of Damage as Extra [Fire] Damage"
+          "[Gain] 18% of Damage as Extra [Fire] Damage"
         ],
         "stats": [
           {
@@ -3468,7 +3466,7 @@
           }
         ],
         "stat_text": [
-          "+45 to maximum Life"
+          "+60 to maximum Life"
         ],
         "stats": [
           {
@@ -3489,7 +3487,7 @@
           }
         ],
         "stat_text": [
-          "[LifeLeech|Leeches] 4% of [Physical|Physical] Damage as Life"
+          "[LifeLeech|Leeches] 6% of [Physical|Physical] Damage as Life"
         ],
         "stats": [
           {
@@ -3510,7 +3508,7 @@
           }
         ],
         "stat_text": [
-          "+40 to maximum [EnergyShield|Energy Shield]"
+          "+45 to maximum [EnergyShield|Energy Shield]"
         ],
         "stats": [
           {
@@ -3543,7 +3541,7 @@
           }
         ],
         "stat_text": [
-          "+60 to maximum Life"
+          "+75 to maximum Life"
         ],
         "stats": [
           {
@@ -3564,7 +3562,7 @@
           }
         ],
         "stat_text": [
-          "[LifeLeech|Leeches] 5% of [Physical|Physical] Damage as Life"
+          "[LifeLeech|Leeches] 7% of [Physical|Physical] Damage as Life"
         ],
         "stats": [
           {
@@ -3585,7 +3583,7 @@
           }
         ],
         "stat_text": [
-          "+50 to maximum [EnergyShield|Energy Shield]"
+          "+60 to maximum [EnergyShield|Energy Shield]"
         ],
         "stats": [
           {
@@ -3639,7 +3637,7 @@
           }
         ],
         "stat_text": [
-          "[LifeLeech|Leeches] 3% of [Physical|Physical] Damage as Life"
+          "[LifeLeech|Leeches] 5% of [Physical|Physical] Damage as Life"
         ],
         "stats": [
           {
@@ -3692,7 +3690,7 @@
           }
         ],
         "stat_text": [
-          "+75 to maximum Life"
+          "+90 to maximum Life"
         ],
         "stats": [
           {
@@ -3713,7 +3711,7 @@
           }
         ],
         "stat_text": [
-          "[LifeLeech|Leeches] 6% of [Physical|Physical] Damage as Life"
+          "[LifeLeech|Leeches] 8% of [Physical|Physical] Damage as Life"
         ],
         "stats": [
           {
@@ -3734,7 +3732,7 @@
           }
         ],
         "stat_text": [
-          "+60 to maximum [EnergyShield|Energy Shield]"
+          "+75 to maximum [EnergyShield|Energy Shield]"
         ],
         "stats": [
           {
@@ -4112,7 +4110,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 8% of Damage as Extra [Lightning] Damage"
+          "[Gain] 14% of Damage as Extra [Lightning] Damage"
         ],
         "stats": [
           {
@@ -4191,7 +4189,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 10% of Damage as Extra [Lightning] Damage"
+          "[Gain] 16% of Damage as Extra [Lightning] Damage"
         ],
         "stats": [
           {
@@ -4270,7 +4268,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 6% of Damage as Extra [Lightning] Damage"
+          "[Gain] 12% of Damage as Extra [Lightning] Damage"
         ],
         "stats": [
           {
@@ -4348,7 +4346,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 12% of Damage as Extra [Lightning] Damage"
+          "[Gain] 18% of Damage as Extra [Lightning] Damage"
         ],
         "stats": [
           {
@@ -4402,7 +4400,7 @@
           }
         ],
         "stat_text": [
-          "[ManaLeech|Leeches] 3% of [Physical|Physical] Damage as Mana"
+          "[ManaLeech|Leeches] 6% of [Physical|Physical] Damage as Mana"
         ],
         "stats": [
           {
@@ -4477,7 +4475,7 @@
           }
         ],
         "stat_text": [
-          "[ManaLeech|Leeches] 4% of [Physical|Physical] Damage as Mana"
+          "[ManaLeech|Leeches] 7% of [Physical|Physical] Damage as Mana"
         ],
         "stats": [
           {
@@ -4552,7 +4550,7 @@
           }
         ],
         "stat_text": [
-          "[ManaLeech|Leeches] 2% of [Physical|Physical] Damage as Mana"
+          "[ManaLeech|Leeches] 5% of [Physical|Physical] Damage as Mana"
         ],
         "stats": [
           {
@@ -4626,7 +4624,7 @@
           }
         ],
         "stat_text": [
-          "[ManaLeech|Leeches] 5% of [Physical|Physical] Damage as Mana"
+          "[ManaLeech|Leeches] 8% of [Physical|Physical] Damage as Mana"
         ],
         "stats": [
           {
@@ -4974,7 +4972,7 @@
           }
         ],
         "stat_text": [
-          "+50% [SurpassChance|Surpassing] chance to fire an additional Arrow"
+          "Bow [Attack|Attacks] have +50% [Surpassing] chance to fire an additional [Projectile]"
         ],
         "stats": [
           {
@@ -5058,7 +5056,7 @@
     "categories": {
       "Crossbow": {
         "bonded_stat_text": [
-          "40% increased [Crossbow|Crossbow] Reload Speed"
+          "40% increased [Crossbow|Crossbow] [Reload] speed"
         ],
         "bonded_stats": [
           {
@@ -5137,7 +5135,7 @@
         ],
         "target": "Weapon"
       },
-      "Shield or Buckler": {
+      "Shield": {
         "bonded_stat_text": [
           "5% increased maximum Life"
         ],
@@ -5156,7 +5154,7 @@
             "local": false
           }
         ],
-        "target": "Shields and Bucklers"
+        "target": "Shields"
       }
     },
     "limit": "1",
@@ -5177,7 +5175,7 @@
           }
         ],
         "stat_text": [
-          "8% increased Movement Speed while Sprinting"
+          "8% increased Movement Speed while [Sprint|Sprinting]"
         ],
         "stats": [
           {
@@ -5254,11 +5252,11 @@
           }
         ],
         "stat_text": [
-          "[Flask|Flasks] gain 0.2 charges per Second"
+          "+1 [Charm] Slot"
         ],
         "stats": [
           {
-            "id": "generate_x_charges_for_any_flask_per_minute",
+            "id": "num_charm_slots",
             "local": false
           }
         ],
@@ -5297,7 +5295,7 @@
       },
       "One Hand Mace or Quarterstaff": {
         "bonded_stat_text": [
-          "20% increased Bleeding Duration"
+          "20% increased [Bleeding] Duration"
         ],
         "bonded_stats": [
           {
@@ -5438,7 +5436,7 @@
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients2": {
     "categories": {
-      "Buckler": {
+      "Buckler or Targe": {
         "bonded_stat_text": [
           "15% increased [Block] chance"
         ],
@@ -5457,9 +5455,7 @@
             "local": false
           }
         ],
-        "target": [
-          "Bucklers"
-        ]
+        "target": "[ParryingShield|Parrying Shields]"
       }
     },
     "limit": "1",
@@ -5740,6 +5736,9 @@
   "Metadata/Items/SoulCores/RuneOfTheAncients26": {
     "categories": {
       "Quarterstaff or Spear": {
+        "bonded_stat_text": [
+          "10% increased effects of [Rage]"
+        ],
         "bonded_stats": [
           {
             "id": "rage_effect_+%",
@@ -5769,23 +5768,93 @@
     "type_name": "[Rune|Rune]"
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients27": {
-    "categories": {},
+    "categories": {
+      "Dagger": {
+        "bonded_stat_text": [
+          "[ArmourBreak|Break] 30% increased [Armour|Armour]"
+        ],
+        "bonded_stats": [
+          {
+            "id": "armour_break_amount_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "30% [Surpassing] chance to extract an additional [Impale]"
+        ],
+        "stats": [
+          {
+            "id": "surpassing_chance_%_to_extract_up_to_an_additional_impale_stack",
+            "local": false
+          }
+        ],
+        "target": [
+          "Daggers"
+        ]
+      }
+    },
     "limit": "1",
-    "required_level": 15,
+    "required_level": 30,
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients28": {
-    "categories": {},
+    "categories": {
+      "Sword": {
+        "bonded_stat_text": [
+          "[Sword] Skills used from [ReadyStance|Ready Stance] have 10% chance to be [Echo|Echoed]"
+        ],
+        "bonded_stats": [
+          {
+            "id": "sword_skills_used_from_readied_stance_gain_additional_echoing_strike_chance_%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "20% reduced Movement Speed Penalty while [ReadyStance|Readied]"
+        ],
+        "stats": [
+          {
+            "id": "movement_speed_penalty_+%_while_performing_ready_stance",
+            "local": false
+          }
+        ],
+        "target": "Sword"
+      }
+    },
     "limit": "1",
-    "required_level": 15,
+    "required_level": 30,
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients29": {
-    "categories": {},
+    "categories": {
+      "Trap": {
+        "bonded_stat_text": [
+          "20% increased [Impale] [BuffMagnitude|Magnitude]"
+        ],
+        "bonded_stats": [
+          {
+            "id": "impale_magnitude_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "[Trap|Traps] have 15% [Surpassing|Surpassing Chance] to [Rearm]"
+        ],
+        "stats": [
+          {
+            "id": "trap_rearm_surpassing_%_chance",
+            "local": false
+          }
+        ],
+        "target": [
+          "Traps"
+        ]
+      }
+    },
     "limit": "1",
-    "required_level": 15,
+    "required_level": 30,
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
@@ -5802,7 +5871,7 @@
           }
         ],
         "stat_text": [
-          "10% chance for [Slam] Skills you use yourself to cause an additional [Aftershock]"
+          "10% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"
         ],
         "stats": [
           {
@@ -5817,41 +5886,6 @@
     },
     "limit": "1",
     "required_level": 30,
-    "type_id": "Rune",
-    "type_name": "[Rune|Rune]"
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients30": {
-    "categories": {},
-    "limit": "1",
-    "required_level": 15,
-    "type_id": "Rune",
-    "type_name": "[Rune|Rune]"
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients31": {
-    "categories": {},
-    "limit": "1",
-    "required_level": 15,
-    "type_id": "Rune",
-    "type_name": "[Rune|Rune]"
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients32": {
-    "categories": {},
-    "limit": "1",
-    "required_level": 15,
-    "type_id": "Rune",
-    "type_name": "[Rune|Rune]"
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients33": {
-    "categories": {},
-    "limit": "1",
-    "required_level": 15,
-    "type_id": "Rune",
-    "type_name": "[Rune|Rune]"
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients34": {
-    "categories": {},
-    "limit": "1",
-    "required_level": 15,
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
@@ -5930,7 +5964,7 @@
           }
         ],
         "stat_text": [
-          "50% increased [Immobilised|Immobilisation] buildup"
+          "50% increased [Immobilised|Immobilisation] Buildup"
         ],
         "stats": [
           {
@@ -5983,11 +6017,11 @@
     "categories": {
       "Wand": {
         "bonded_stat_text": [
-          "15% chance that when [Volatility] on you explodes, you regain an equivalent amount of [Volatility]"
+          "15% increased [Decay] inflicted"
         ],
         "bonded_stats": [
           {
-            "id": "volatility_refresh_%_chance",
+            "id": "decay_inflicted_+%",
             "local": false
           }
         ],
@@ -6065,6 +6099,35 @@
         "target": [
           "Wands"
         ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAegisAurora": {
+    "categories": {
+      "Shield": {
+        "bonded_stat_text": [
+          "20% increased [ESRechargeRate|Energy Shield Recharge Rate]"
+        ],
+        "bonded_stats": [
+          {
+            "id": "energy_shield_recharge_rate_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "+5% Chance to Block"
+        ],
+        "stats": [
+          {
+            "id": "local_additional_block_chance_%",
+            "local": true
+          }
+        ],
+        "target": "Shields"
       }
     },
     "limit": "1 [AldursLegacy|Aldur's Legacy]",
@@ -6191,6 +6254,37 @@
         ],
         "target": [
           "Body Armours"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyBluetongue": {
+    "categories": {
+      "One Hand Sword": {
+        "bonded_stat_text": [
+          "5% increased maximum Mana"
+        ],
+        "bonded_stats": [
+          {
+            "id": "maximum_mana_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "75% increased Damage while on [LowMana|Low Mana]"
+        ],
+        "stats": [
+          {
+            "id": "damage_+%_while_on_low_mana",
+            "local": false
+          }
+        ],
+        "target": [
+          "One Hand Swords"
         ]
       }
     },
@@ -6337,7 +6431,7 @@
         ],
         "stat_text": [
           "Gain 5 [Rage] when [Hit] by an Enemy",
-          "Gain 10 [Rage|Rage] when [Critical|Critically Hit] by an Enemy"
+          "Every [Rage] also grants 1 Life Regeneration per second"
         ],
         "stats": [
           {
@@ -6345,7 +6439,7 @@
             "local": false
           },
           {
-            "id": "gain_x_rage_when_taken_crit",
+            "id": "base_life_regeneration_rate_per_minute_per_rage",
             "local": false
           }
         ],
@@ -6631,7 +6725,7 @@
           }
         ],
         "stat_text": [
-          "Double [StunThreshold|Stun Threshold] while Shield is Raised"
+          "[StunThreshold|Stun Threshold] is Doubled while [ActiveBlocking|Blocking]"
         ],
         "stats": [
           {
@@ -6753,16 +6847,15 @@
           }
         ],
         "stat_text": [
-          "50% chance to inflict [Bleeding|Bleeding] on [Hit]",
-          "50% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You"
+          "120 to 160 [Physical|Physical] [Thorns|Thorns] damage"
         ],
         "stats": [
           {
-            "id": "base_chance_to_inflict_bleeding_%",
+            "id": "thorns_minimum_base_physical_damage",
             "local": false
           },
           {
-            "id": "base_slow_potency_+%",
+            "id": "thorns_maximum_base_physical_damage",
             "local": false
           }
         ],
@@ -6789,16 +6882,11 @@
           }
         ],
         "stat_text": [
-          "[Charm|Charms] gain 1 charge per Second",
-          "+1 [Charm] Slot"
+          "Use a Random [Charm] when you [Deflect] a [Hit]"
         ],
         "stats": [
           {
-            "id": "generate_x_charges_for_charms_per_minute",
-            "local": false
-          },
-          {
-            "id": "num_charm_slots",
+            "id": "use_a_random_charm_when_you_deflect_a_hit",
             "local": false
           }
         ],
@@ -6880,6 +6968,37 @@
         ],
         "target": [
           "Helmets"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyErvigsCane": {
+    "categories": {
+      "Staff": {
+        "bonded_stat_text": [
+          "Cannot be [LightStun|Light Stunned] while Channeling"
+        ],
+        "bonded_stats": [
+          {
+            "id": "cannot_be_light_stunned_while_channelling",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Enemies you [HeavyStun|Heavy Stun] are permanently [Crushed]"
+        ],
+        "stats": [
+          {
+            "id": "enemies_you_heavy_stun_are_permanently_crushed",
+            "local": false
+          }
+        ],
+        "target": [
+          "Staves"
         ]
       }
     },
@@ -7020,6 +7139,68 @@
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyGatecrasher": {
+    "categories": {
+      "Crossbow": {
+        "bonded_stat_text": [
+          "Loads an additional bolt"
+        ],
+        "bonded_stats": [
+          {
+            "id": "base_number_of_crossbow_bolts",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "[Physical] Damage from [Hit|Hits] also [Contributes|Contributes] to [Shock] Chance"
+        ],
+        "stats": [
+          {
+            "id": "physical_damage_can_shock",
+            "local": false
+          }
+        ],
+        "target": [
+          "Crossbows"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyGreentusk": {
+    "categories": {
+      "One Hand Sword": {
+        "bonded_stat_text": [
+          "20% increased [Parry] [Hit] Area of Effect"
+        ],
+        "bonded_stats": [
+          {
+            "id": "parry_area_of_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "[ParriedDebuff|Parried] [Debuff] lasts for an additional +1 second"
+        ],
+        "stats": [
+          {
+            "id": "parry_duration_ms_+",
+            "local": false
+          }
+        ],
+        "target": [
+          "One Hand Swords"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
   "Metadata/Items/SoulCores/RuneOlrothsLegacyGreymake": {
     "categories": {
       "Helmet": {
@@ -7064,7 +7245,7 @@
           }
         ],
         "stat_text": [
-          "+5% to [Critical|Critical Hit] Chance",
+          "+3% to [Critical|Critical Hit] Chance",
           "[Maim] on [Critical|Critical Hit]"
         ],
         "stats": [
@@ -7127,7 +7308,7 @@
     "categories": {
       "Two Hand Mace": {
         "bonded_stat_text": [
-          "15% chance for [Slam] Skills you use yourself to cause an additional [Aftershock]"
+          "15% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"
         ],
         "bonded_stats": [
           {
@@ -7136,7 +7317,7 @@
           }
         ],
         "stat_text": [
-          "25% chance for [Slam] Skills you use yourself to cause an additional [Aftershock]"
+          "40% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"
         ],
         "stats": [
           {
@@ -7202,11 +7383,11 @@
           }
         ],
         "stat_text": [
-          "Alternating every 5 seconds:\nTake 20% less Damage from [Hit|Hits]\nTake 20% less Damage over time"
+          "[RunicInflux|Runic Influx]"
         ],
         "stats": [
           {
-            "id": "has_trickster_alternating_damage_taken_+%_final",
+            "id": "has_alternating_damage_taken_+%_final",
             "local": false
           }
         ],
@@ -7295,11 +7476,11 @@
           }
         ],
         "stat_text": [
-          "+2 to Level of all [Spell|Spell] Skills"
+          "After spending 200 mana your next [Plant] skill will be [Plant|Overgrown]"
         ],
         "stats": [
           {
-            "id": "spell_skill_gem_level_+",
+            "id": "overgrow_next_plant_skill_after_spending_200_mana",
             "local": false
           }
         ],
@@ -7512,6 +7693,37 @@
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyRedbeak": {
+    "categories": {
+      "One Hand Sword": {
+        "bonded_stat_text": [
+          "5% increased maximum Life"
+        ],
+        "bonded_stats": [
+          {
+            "id": "maximum_life_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "75% increased Damage while on [LowLife|Low Life]"
+        ],
+        "stats": [
+          {
+            "id": "damage_+%_when_on_low_life",
+            "local": false
+          }
+        ],
+        "target": [
+          "One Hand Swords"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
   "Metadata/Items/SoulCores/RuneOlrothsLegacyRondeldeEzo": {
     "categories": {
       "Buckler": {
@@ -7556,7 +7768,7 @@
           }
         ],
         "stat_text": [
-          "75% increased effect of Socketed [Rune|Runes]"
+          "65% increased effect of Socketed [Rune|Runes]"
         ],
         "stats": [
           {
@@ -7605,15 +7817,77 @@
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacySeskesSpoon": {
+    "categories": {
+      "Dagger": {
+        "bonded_stat_text": [
+          "25% increased [Critical|Critical Hit] chance with [Ambushing] Skills"
+        ],
+        "bonded_stats": [
+          {
+            "id": "ambushing_skill_critical_strike_chance_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "[Hit|Hits] [Daze] enemies that are on full life"
+        ],
+        "stats": [
+          {
+            "id": "daze_on_hit_vs_enemies_at_full_life",
+            "local": false
+          }
+        ],
+        "target": [
+          "Daggers"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyShiversting": {
+    "categories": {
+      "Two Hand Sword": {
+        "bonded_stat_text": [
+          "[Gain] 20% of Damage as Extra [Cold] Damage"
+        ],
+        "bonded_stats": [
+          {
+            "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Cannot be [Frozen]"
+        ],
+        "stats": [
+          {
+            "id": "base_cannot_be_frozen",
+            "local": false
+          }
+        ],
+        "target": [
+          "Two Hand Swords"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
   "Metadata/Items/SoulCores/RuneOlrothsLegacySpitefulFloret": {
     "categories": {
       "Talisman": {
         "bonded_stat_text": [
-          "[Attack|Attacks] have 20% chance to cause [Bleeding|Bleeding]"
+          "+10 to [Strength|Strength]"
         ],
         "bonded_stats": [
           {
-            "id": "bleed_on_hit_with_attacks_%",
+            "id": "additional_strength",
             "local": false
           }
         ],
@@ -7710,23 +7984,18 @@
     "categories": {
       "Quarterstaff": {
         "bonded_stat_text": [
-          "10% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict"
+          "+5% to Thorns [Critical|Critical Hit] Chance"
         ],
         "bonded_stats": [
           {
-            "id": "base_bleeding_effect_+%",
+            "id": "base_thorns_critical_strike_chance",
             "local": false
           }
         ],
         "stat_text": [
-          "Causes [Bleeding|Bleeding] on [Hit]",
-          "Adds 4 to 8 [Physical|Physical] Damage"
+          "Adds 10 to 17 [Physical|Physical] Damage"
         ],
         "stats": [
-          {
-            "id": "local_bleed_on_hit",
-            "local": true
-          },
           {
             "id": "local_minimum_added_physical_damage",
             "local": true
@@ -7738,6 +8007,42 @@
         ],
         "target": [
           "Quarterstaves"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyTheFallenFormation": {
+    "categories": {
+      "Body Armour": {
+        "bonded_stat_text": [
+          "Banner Skills have 12% increased Aura [BuffMagnitude|Magnitudes]"
+        ],
+        "bonded_stats": [
+          {
+            "id": "banner_aura_effect_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "[Allies] in your [Presence] Regenerate Life equal to 2% of your maximum Life per second",
+          "[Allies] in your [Presence] Regenerate Mana equal to 2% of your maximum Mana per second"
+        ],
+        "stats": [
+          {
+            "id": "allies_in_your_presence_gain_x_life_regen_per_second_equal_to_%_of_your_maximum_life",
+            "local": false
+          },
+          {
+            "id": "allies_in_your_presence_gain_x_mana_regen_per_second_equal_to_%_of_your_maximum_mana",
+            "local": false
+          }
+        ],
+        "target": [
+          "Body Armours"
         ]
       }
     },
@@ -7821,7 +8126,7 @@
     "categories": {
       "Helmet": {
         "bonded_stat_text": [
-          "20% increased [Critical|Critical Hit] Chance"
+          "15% increased [Critical|Critical Hit] Chance"
         ],
         "bonded_stats": [
           {
@@ -7830,7 +8135,7 @@
           }
         ],
         "stat_text": [
-          "[Aggravate] [Bleeding] on targets you [Critical|Critically Hit] with [Attack|Attacks]"
+          "50% chance to [Aggravate] [Bleeding] on targets you [Critical|Critically Hit] with [Attack|Attacks]"
         ],
         "stats": [
           {
@@ -7861,7 +8166,7 @@
           }
         ],
         "stat_text": [
-          "25% of Damage taken from [Hit|Hits] bypasses [EnergyShield|Energy Shield] if [EnergyShield|Energy Shield] is below half"
+          "20% of Damage taken from [Hit|Hits] bypasses [EnergyShield|Energy Shield] if [EnergyShield|Energy Shield] is below half"
         ],
         "stats": [
           {
@@ -7927,7 +8232,7 @@
         ],
         "stats": [
           {
-            "id": "overkill_damage_%_as_physical_to_nearby_enemies",
+            "id": "overkill_damage_%_to_nearby_enemies",
             "local": false
           }
         ],
@@ -8051,11 +8356,11 @@
           }
         ],
         "stat_text": [
-          "Your speed is unaffected by [Slow|Slows]"
+          "66% reduced [Slow|Slowing] Potency of [Debuff|Debuffs] on You"
         ],
         "stats": [
           {
-            "id": "slows_have_no_potency_on_you",
+            "id": "base_slow_potency_+%",
             "local": false
           }
         ],
@@ -8097,6 +8402,37 @@
         ],
         "target": [
           "Helmets"
+        ]
+      }
+    },
+    "limit": "1 [AldursLegacy|Aldur's Legacy]",
+    "required_level": 65,
+    "type_id": "Rune",
+    "type_name": "[Rune|Rune]"
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyWintersBite": {
+    "categories": {
+      "Dagger": {
+        "bonded_stat_text": [
+          "40% increased [Freeze|Freeze] Buildup"
+        ],
+        "bonded_stats": [
+          {
+            "id": "hit_damage_freeze_multiplier_+%",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Treat [Cold] [Hit|Damage] as though it was [Physical] for determining [Impale] [BuffMagnitude|Magnitude]"
+        ],
+        "stats": [
+          {
+            "id": "base_cold_damage_can_impale",
+            "local": false
+          }
+        ],
+        "target": [
+          "Daggers"
         ]
       }
     },
@@ -8284,7 +8620,7 @@
           }
         ],
         "stat_text": [
-          "[Minion|Minions] gain 10% of their [Physical] Damage as Extra [Lightning] Damage"
+          "[Minion|Minions] [Gain] 10% of their [Physical] Damage as Extra [Lightning] Damage"
         ],
         "stats": [
           {
@@ -8424,16 +8760,16 @@
     "categories": {
       "Body Armour": {
         "bonded_stat_text": [
-          "Gain additional [StunThreshold|Stun Threshold] equal to 50% of maximum [EnergyShield|Energy Shield]",
-          "Gain additional [AilmentThreshold|Ailment Threshold] equal to 50% of maximum [EnergyShield|Energy Shield]"
+          "Add 50% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+          "Add 50% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"
         ],
         "bonded_stats": [
           {
-            "id": "stun_threshold_+_from_%_maximum_energy_shield",
+            "id": "add_%_maximum_energy_shield_to_stun_threshold",
             "local": false
           },
           {
-            "id": "ailment_threshold_+_from_%_maximum_energy_shield",
+            "id": "add_%_maximum_energy_shield_to_ailment_threshold",
             "local": false
           }
         ],
@@ -9016,7 +9352,7 @@
           }
         ],
         "stat_text": [
-          "[Gain] 5% of Damage as Extra Damage of all [ElementalDamage|Elements]"
+          "[Gain] 7% of Damage as Extra Damage of all [ElementalDamage|Elements]"
         ],
         "stats": [
           {
@@ -9453,11 +9789,11 @@
           }
         ],
         "stat_text": [
-          "+75 to [StunThreshold|Stun Threshold]"
+          "+80 to [StunThreshold|Stun] and [AilmentThreshold|Ailment Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+",
+            "id": "stun_and_ailment_threshold_+",
             "local": false
           }
         ],
@@ -9486,7 +9822,7 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "30% increased [Immobilised|Immobilisation] buildup"
+          "30% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
@@ -9495,11 +9831,11 @@
           }
         ],
         "stat_text": [
-          "Gain additional [StunThreshold|Stun Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"
+          "Add 12% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+_from_%_maximum_energy_shield",
+            "id": "add_%_maximum_energy_shield_to_stun_threshold",
             "local": false
           }
         ],
@@ -9528,11 +9864,11 @@
           }
         ],
         "stat_text": [
-          "+100 to [StunThreshold|Stun Threshold]"
+          "+110 to [StunThreshold|Stun] and [AilmentThreshold|Ailment Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+",
+            "id": "stun_and_ailment_threshold_+",
             "local": false
           }
         ],
@@ -9561,7 +9897,7 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "30% increased [Immobilised|Immobilisation] buildup"
+          "30% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
@@ -9570,11 +9906,11 @@
           }
         ],
         "stat_text": [
-          "Gain additional [StunThreshold|Stun Threshold] equal to 14% of maximum [EnergyShield|Energy Shield]"
+          "Add 14% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+_from_%_maximum_energy_shield",
+            "id": "add_%_maximum_energy_shield_to_stun_threshold",
             "local": false
           }
         ],
@@ -9603,11 +9939,11 @@
           }
         ],
         "stat_text": [
-          "+50 to [StunThreshold|Stun Threshold]"
+          "+50 to [StunThreshold|Stun] and [AilmentThreshold|Ailment Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+",
+            "id": "stun_and_ailment_threshold_+",
             "local": false
           }
         ],
@@ -9636,7 +9972,7 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "30% increased [Immobilised|Immobilisation] buildup"
+          "30% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
@@ -9645,11 +9981,11 @@
           }
         ],
         "stat_text": [
-          "Gain additional [StunThreshold|Stun Threshold] equal to 10% of maximum [EnergyShield|Energy Shield]"
+          "Add 10% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+_from_%_maximum_energy_shield",
+            "id": "add_%_maximum_energy_shield_to_stun_threshold",
             "local": false
           }
         ],
@@ -9677,11 +10013,11 @@
           }
         ],
         "stat_text": [
-          "+125 to [StunThreshold|Stun Threshold]"
+          "+140 to [StunThreshold|Stun] and [AilmentThreshold|Ailment Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+",
+            "id": "stun_and_ailment_threshold_+",
             "local": false
           }
         ],
@@ -9710,7 +10046,7 @@
       },
       "Wand or Staff": {
         "bonded_stat_text": [
-          "30% increased [Immobilised|Immobilisation] buildup"
+          "30% increased [Immobilised|Immobilisation] Buildup"
         ],
         "bonded_stats": [
           {
@@ -9719,11 +10055,11 @@
           }
         ],
         "stat_text": [
-          "Gain additional [StunThreshold|Stun Threshold] equal to 16% of maximum [EnergyShield|Energy Shield]"
+          "Add 16% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]"
         ],
         "stats": [
           {
-            "id": "stun_threshold_+_from_%_maximum_energy_shield",
+            "id": "add_%_maximum_energy_shield_to_stun_threshold",
             "local": false
           }
         ],
@@ -10004,7 +10340,7 @@
   },
   "Metadata/Items/SoulCores/RuneWardSpecial10": {
     "categories": {
-      "Shield or Buckler": {
+      "Shield": {
         "bonded_stat_text": [
           "15% increased [Stun] buildup while [Shapeshift|Shapeshifted]"
         ],
@@ -10023,7 +10359,7 @@
             "local": false
           }
         ],
-        "target": "Shields and Bucklers"
+        "target": "Shields"
       }
     },
     "required_level": 30,
@@ -10257,7 +10593,7 @@
         ],
         "stat_text": [
           "Mana Recovery from Regeneration is also applied to [Ward|Runic Ward]",
-          "40% less Mana Regeneration Rate"
+          "60% less Mana Regeneration Rate"
         ],
         "stats": [
           {
@@ -10513,7 +10849,7 @@
     "categories": {
       "All": {
         "stat_text": [
-          "+1 Suffix Modifier allowed"
+          "[AllowedModCountChange|+1 Suffix Modifier allowed]"
         ],
         "stats": [
           {
@@ -10758,7 +11094,7 @@
     "categories": {
       "Helmet": {
         "stat_text": [
-          "25% increased [Pinned|Pin] duration"
+          "25% increased [Pinned|Pin] Duration"
         ],
         "stats": [
           {
@@ -10845,7 +11181,7 @@
         ],
         "target": "[MartialWeapon|Martial Weapon]"
       },
-      "Shield or Buckler": {
+      "Shield": {
         "stat_text": [
           "[Hit|Hits] against you have 50% reduced [CriticalDamageBonus|Critical Damage Bonus]"
         ],
@@ -10855,7 +11191,7 @@
             "local": false
           }
         ],
-        "target": "Shields and Bucklers"
+        "target": "Shields"
       }
     },
     "limit": "1",
@@ -11991,6 +12327,7 @@
         "target": "[MartialWeapon|Martial Weapon]"
       }
     },
+    "limit": "1",
     "type_id": "SoulCore",
     "type_name": "[SoulCore|Soul Core]"
   },
@@ -12040,7 +12377,7 @@
       },
       "Wand or Staff": {
         "stat_text": [
-          "30% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+          "20% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
         ],
         "stats": [
           {
@@ -12228,11 +12565,11 @@
           }
         ],
         "stat_text": [
-          "[Idol|Idols] socketed in this item gain the benefits of their [ShamanOnlyMods|Bonded] modifiers"
+          "Other [Idol|Idols] socketed in this item gain the benefits of their [ShamanOnlyMods|Bonded] modifiers"
         ],
         "stats": [
           {
-            "id": "local_idols_gain_additional_socketable_mods",
+            "id": "local_non_fox_idols_gain_additional_socketable_mods",
             "local": true
           },
           {
@@ -12401,7 +12738,7 @@
           "Sceptres"
         ]
       },
-      "Shield or Buckler": {
+      "Shield": {
         "bonded_stat_text": [
           "15% chance for Damage of Enemies [Hit|Hitting] you to be [Unlucky]"
         ],
@@ -12420,7 +12757,7 @@
             "local": true
           }
         ],
-        "target": "Shields and Bucklers"
+        "target": "Shields"
       }
     },
     "type_id": "Idol",
@@ -12599,7 +12936,7 @@
         ],
         "stat_text": [
           "Targets can be affected by +1 of your [Poison|Poisons] at the same time",
-          "25% reduced [Poison] Duration"
+          "[Poison|Poisons] you inflict deal Damage 10% slower"
         ],
         "stats": [
           {
@@ -12607,7 +12944,7 @@
             "local": false
           },
           {
-            "id": "base_poison_duration_+%",
+            "id": "faster_poison_%",
             "local": false
           }
         ],
@@ -12844,7 +13181,7 @@
           }
         ],
         "stat_text": [
-          "[Flask|Flasks] gain 0.2 charges per Second"
+          "[Flask|Flasks] gain 0.3 charges per Second"
         ],
         "stats": [
           {
@@ -13093,8 +13430,8 @@
       },
       "Boots": {
         "stat_text": [
-          "Lose 5% of maximum Life per second while Sprinting",
-          "25% increased Movement Speed while Sprinting"
+          "Lose 5% of maximum Life per second while [Sprint|Sprinting]",
+          "25% increased Movement Speed while [Sprint|Sprinting]"
         ],
         "stats": [
           {
@@ -13148,7 +13485,7 @@
       },
       "Gloves": {
         "stat_text": [
-          "Your [ESRecharge|Energy Shield Recharge] starts when your [Minion|Minions] are [Reform|Reformed]"
+          "Your [ESRecharge|Energy Shield Recharge] starts when your [Minion|Minions] are [Reviving|Revived] by the timer"
         ],
         "stats": [
           {

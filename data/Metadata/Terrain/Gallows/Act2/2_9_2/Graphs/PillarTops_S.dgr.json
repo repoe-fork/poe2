@@ -946,7 +946,8 @@
     "MergeInsideWalls": null,
     "Environment": "G2_9_2",
     "TileMaterialOverrides": "material_overrides.tmo",
-    "WalkableGroundMaterialOverride": "Art/Textures/Environment/desert/Pillars/PillarBase/Architecture/PorousRockc.mat"
+    "WalkableGroundMaterialOverride": "Art/Textures/Environment/desert/Pillars/PillarBase/Architecture/PorousRockc.mat",
+    "ClientTileActivationDistanceUpscreen": null
   },
   "node_count": 25,
   "numbers": [
@@ -1234,9 +1235,9 @@
         10,
         9
       ],
-      "room": "",
+      "room": "LocustMaster",
       "strings": [],
-      "transform": "(any)",
+      "transform": "R270",
       "unknown": [
         100,
         0,
@@ -1591,12 +1592,10 @@
     },
     {
       "file": "Metadata/Terrain/Gallows/Act2/2_9_2/Rooms/Unique/landmark_01.arm",
-      "prefix": [
-        "//"
-      ],
+      "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": null,
+      "room_tag": "LocustMaster",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -2313,6 +2312,24 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Desert/Pillars/Tops/PillarArena.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/forced_blank.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "forcedblank",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/ForcedBlank.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Desert/Pillars/Tops/PillarTopMed_Hole_LocustMaster_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "LocustMaster",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Desert/Pillars/Tops/PillarTopMed_Hole_01.tgt",
       "tile_parent": null
     },
     {

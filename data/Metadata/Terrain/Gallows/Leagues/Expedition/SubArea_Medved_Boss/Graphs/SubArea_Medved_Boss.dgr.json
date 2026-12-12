@@ -70,6 +70,57 @@
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/IncaDungeon/dungeon_blackness_v01_01.tgt",
       "tile_parent": null
+    },
+    {
+      "file": "IslandInnerCliff",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_SmallFill_01.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_SmallFill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/TropicalIsland/Coastline/TropicalCoastCliff_Fill_02.tdt",
+      "prefix": [
+        "100"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/Coastline/TropicalCoastCliff_Fill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "IslandOcean",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/BloodFever/TallOceanCliff/TallOcean_fill_01.tdt",
+      "prefix": [
+        "100"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/BloodFever/TallOcean_fill_01.tgt",
+      "tile_parent": null
     }
   ],
   "master": {
@@ -124,15 +175,16 @@
         "N",
         0
       ],
-      "x": 12,
-      "y": 12
+      "x": 35,
+      "y": 35
     },
     {
       "numbers": [],
-      "room": "entrance",
+      "room": "graph",
       "strings": [
-        "default",
-        "teleport1-AreaTransitionDescend"
+        "Metadata/Terrain/Gallows/Leagues/Expedition/SubArea_Medved_Boss/Graphs/_island_entrance_01.dgr",
+        "9",
+        "7"
       ],
       "transform": "I",
       "unknown": [
@@ -149,7 +201,7 @@
         0
       ],
       "x": 127,
-      "y": 12
+      "y": 35
     }
   ],
   "room_set": [
@@ -177,8 +229,8 @@
     }
   ],
   "size": [
-    13,
-    6
+    16,
+    10
   ],
   "strings": [
     "",
@@ -841,6 +893,10 @@
     }
   ],
   "version": 25,
-  "subgraphs": null,
+  "subgraphs": {
+    "Metadata/Terrain/Gallows/Leagues/Expedition/SubArea_Medved_Boss/Graphs/_island_entrance_01.dgr": [
+      "Metadata/Terrain/Gallows/Leagues/Expedition/SubArea_Medved_Boss/Graphs/_island_entrance_01.dgr"
+    ]
+  },
   "file_groups": null
 }

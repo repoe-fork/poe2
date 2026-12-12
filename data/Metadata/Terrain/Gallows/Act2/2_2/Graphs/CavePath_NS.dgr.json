@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act2/2_2/master.tsi"
   },
-  "edge_count": 26,
+  "edge_count": 29,
   "edge_types": {
     "Metadata/Terrain/Dungeon/rooms.et": {
       "id": "rooms",
@@ -104,7 +104,7 @@
       "color": "#FF141414"
     },
     {
-      "from": 5,
+      "from": 29,
       "to": 7,
       "path": [],
       "unknown": [
@@ -654,6 +654,78 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 6,
+      "to": 28,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+      "color": "#ffe2b143"
+    },
+    {
+      "from": 5,
+      "to": 29,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+        0,
+        100,
+        0,
+        "",
+        100,
+        "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+      "color": "#ffe2b143"
+    },
+    {
+      "from": 29,
+      "to": 28,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/cavepath_boss_rooms.et",
+      "color": "#ffe2b143"
     }
   ],
   "fill_tiles": [
@@ -763,7 +835,7 @@
     "MergeInsideWalls": null,
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 28,
+  "node_count": 30,
   "numbers": [
     0
   ],
@@ -889,7 +961,7 @@
     },
     {
       "numbers": [
-        3,
+        27,
         0,
         18
       ],
@@ -914,7 +986,8 @@
     },
     {
       "numbers": [
-        4
+        4,
+        26
       ],
       "room": "boss_entrance",
       "strings": [
@@ -1450,6 +1523,55 @@
       ],
       "x": 81,
       "y": 35
+    },
+    {
+      "numbers": [
+        28,
+        26
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 127,
+      "y": 58
+    },
+    {
+      "numbers": [
+        3,
+        28,
+        27
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 127,
+      "y": 35
     }
   ],
   "room_set": [
@@ -1701,7 +1823,30 @@
     {
       "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/bigstatue_01.arm",
       "prefix": null,
-      "suffix": null,
+      "suffix": [
+        "I",
+        "R180",
+        "R270",
+        "FI",
+        "FR90",
+        "FR270"
+      ],
+      "tile_tag": null,
+      "room_tag": "bigstatue",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/bigstatue_01_reverse.arm",
+      "prefix": null,
+      "suffix": [
+        "R90",
+        "R180",
+        "R270",
+        "FI",
+        "FR90",
+        "FR180"
+      ],
       "tile_tag": null,
       "room_tag": "bigstatue",
       "tile_tgt": null,
@@ -1710,7 +1855,14 @@
     {
       "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/bigstatue_02.arm",
       "prefix": null,
-      "suffix": null,
+      "suffix": [
+        "I",
+        "R180",
+        "R270",
+        "FI",
+        "FR90",
+        "FR270"
+      ],
       "tile_tag": null,
       "room_tag": "bigstatue2",
       "tile_tgt": null,
@@ -1719,9 +1871,16 @@
     {
       "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/bigstatue_02_reverse.arm",
       "prefix": null,
-      "suffix": null,
+      "suffix": [
+        "R90",
+        "R180",
+        "R270",
+        "FI",
+        "FR90",
+        "FR180"
+      ],
       "tile_tag": null,
-      "room_tag": "bigstatue2_reverse",
+      "room_tag": "bigstatue2",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1783,6 +1942,33 @@
     },
     {
       "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/mission_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/mission_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/mission_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_2/Rooms/Unique/mission_04.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,

@@ -196,7 +196,7 @@
     "inventory_width": 1,
     "inherits_from": "Metadata/Items/Staves/AbstractStaff",
     "item_class": "Staff",
-    "name": "Spriggan Staff",
+    "name": "Druidic Staff",
     "properties": {
       "armour": null,
       "energy_shield": null,
@@ -227,6 +227,11 @@
     },
     "release_state": "released",
     "tags": [
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "physical_implicit_skill",
       "staff",
       "twohand",
       "default"
@@ -243,7 +248,7 @@
     },
     "grants_buff": null,
     "skills_granted": [
-      "Metadata/Items/Gems/SkillGemFirebolt"
+      "Metadata/Items/Gems/SkillGemCrushingEarth"
     ]
   },
   "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff5": {
@@ -616,7 +621,7 @@
   },
   "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff11": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 4,
     "inventory_width": 1,
@@ -668,8 +673,8 @@
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 92,
-      "level": 52,
+      "intelligence": 96,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -679,7 +684,7 @@
   },
   "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": {
     "domain": "item",
-    "drop_level": 56,
+    "drop_level": 58,
     "implicits": [],
     "inventory_height": 4,
     "inventory_width": 1,
@@ -726,8 +731,8 @@
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 99,
-      "level": 56,
+      "intelligence": 102,
+      "level": 58,
       "strength": 0
     },
     "grants_buff": null,
@@ -737,7 +742,7 @@
   },
   "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 4,
     "inventory_width": 1,
@@ -784,8 +789,8 @@
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 114,
-      "level": 65,
+      "intelligence": 108,
+      "level": 61,
       "strength": 0
     },
     "grants_buff": null,
@@ -911,13 +916,13 @@
   },
   "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique2": {
     "domain": "item",
-    "drop_level": 11,
+    "drop_level": 65,
     "implicits": [],
     "inventory_height": 4,
     "inventory_width": 1,
     "inherits_from": "Metadata/Items/Staves/AbstractStaff",
     "item_class": "Staff",
-    "name": "[DNT] Cragbreaker Staff",
+    "name": "[DNT-UNUSED] Unused Staff",
     "properties": {
       "armour": null,
       "energy_shield": null,
@@ -958,13 +963,13 @@
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 23,
-      "level": 11,
+      "intelligence": 114,
+      "level": 65,
       "strength": 0
     },
     "grants_buff": null,
     "skills_granted": [
-      "Metadata/Items/Gems/SkillGemCrushingEarth"
+      "Metadata/Items/Gems/SkillGemFirebolt"
     ]
   },
   "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": {
@@ -1091,7 +1096,7 @@
     "inventory_width": 1,
     "inherits_from": "Metadata/Items/Staves/AbstractStaff",
     "item_class": "Staff",
-    "name": "[DNT] Driftwood Oar",
+    "name": "Rotwood Oar",
     "properties": {
       "armour": null,
       "energy_shield": null,

@@ -822,7 +822,7 @@
     "AllowInteriorOverlapFixes": null,
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 25,
+  "node_count": 26,
   "numbers": [
     0
   ],
@@ -860,7 +860,9 @@
       ],
       "room": "sinkhole",
       "strings": [
-        "default"
+        "default",
+        "teleport2-Portal",
+        "telepad3"
       ],
       "transform": "FR270",
       "unknown": [
@@ -1424,6 +1426,30 @@
       ],
       "x": 242,
       "y": 242
+    },
+    {
+      "numbers": [],
+      "room": "hinekora",
+      "strings": [
+        "telepad2",
+        "teleport3-Portal"
+      ],
+      "transform": "I",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 219,
+      "y": 12
     }
   ],
   "room_set": [
@@ -1502,6 +1528,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Sinkhole/Rooms/Unique/hinekora_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "hinekora",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1782,7 +1817,7 @@
     }
   ],
   "size": [
-    12,
+    14,
     11
   ],
   "strings": [

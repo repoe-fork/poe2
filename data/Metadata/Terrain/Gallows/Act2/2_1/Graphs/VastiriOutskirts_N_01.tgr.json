@@ -3,7 +3,7 @@
     "Default%": null,
     "MasterFile": "Metadata/Terrain/Gallows/Act2/2_1/master.tsi"
   },
-  "edge_count": 13,
+  "edge_count": 16,
   "edge_types": {
     "Metadata/Terrain/Desert/UnwalkableDune/desert_dune_stromatolite.et": {
       "id": "DesertDuneStromatolite",
@@ -137,7 +137,7 @@
       "color": null
     },
     {
-      "from": 5,
+      "from": 18,
       "to": 10,
       "path": [],
       "unknown": [
@@ -212,7 +212,7 @@
       "color": "#ffd44ec5"
     },
     {
-      "from": 5,
+      "from": 16,
       "to": 7,
       "path": [],
       "unknown": [
@@ -225,6 +225,51 @@
       ],
       "edge_type": "Metadata/Terrain/Desert/UnwalkableDune/HyenaDunes/hyena_canyon_virtual.et",
       "color": null
+    },
+    {
+      "from": 5,
+      "to": 16,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Desert/UnwalkableDune/HyenaDunes/hyena_canyon_virtual.et",
+        70,
+        90
+      ],
+      "edge_type": "Metadata/Terrain/Desert/UnwalkableDune/HyenaDunes/hyena_canyon_virtual.et",
+      "color": null
+    },
+    {
+      "from": 5,
+      "to": 17,
+      "path": [],
+      "unknown": [
+        100,
+        1,
+        0,
+        "Metadata/Terrain/Desert/UnwalkableDune/desert_dune_stromatolite_virtual.et",
+        40,
+        40
+      ],
+      "edge_type": "Metadata/Terrain/Desert/UnwalkableDune/desert_dune_stromatolite_virtual.et",
+      "color": "#ff8f1008"
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "path": [],
+      "unknown": [
+        100,
+        1,
+        0,
+        "Metadata/Terrain/Desert/UnwalkableDune/desert_dune_stromatolite_virtual.et",
+        40,
+        40
+      ],
+      "edge_type": "Metadata/Terrain/Desert/UnwalkableDune/desert_dune_stromatolite_virtual.et",
+      "color": "#ff8f1008"
     }
   ],
   "fill_tiles": [
@@ -1040,9 +1085,12 @@
     "EnvironmentPreload": null,
     "Critters": "critters.clt",
     "FileGroups": null,
-    "TileMaterialOverrides": "material_overrides_crimson.tmo"
+    "TileMaterialOverrides": "material_overrides_crimson.tmo",
+    "ClientTileActivationDistanceDownscreen": [
+      8
+    ]
   },
-  "node_count": 16,
+  "node_count": 19,
   "numbers": null,
   "nodes": [
     {
@@ -1174,8 +1222,8 @@
       "numbers": [
         11,
         2,
-        12,
-        7
+        13,
+        14
       ],
       "room": "milestone",
       "strings": [],
@@ -1193,8 +1241,8 @@
         1,
         1
       ],
-      "x": 1921,
-      "y": 196
+      "x": 1829,
+      "y": 288
     },
     {
       "numbers": [
@@ -1216,7 +1264,7 @@
         1,
         1
       ],
-      "x": 1944,
+      "x": 1829,
       "y": 12
     },
     {
@@ -1239,8 +1287,8 @@
         1,
         1
       ],
-      "x": 2220,
-      "y": 587
+      "x": 2197,
+      "y": 978
     },
     {
       "numbers": [
@@ -1283,11 +1331,11 @@
         0,
         0,
         0,
-        0,
-        0
+        1,
+        1
       ],
-      "x": 1162,
-      "y": 633
+      "x": 1208,
+      "y": 656
     },
     {
       "numbers": [
@@ -1311,8 +1359,8 @@
         1,
         1
       ],
-      "x": 1806,
-      "y": 955
+      "x": 1760,
+      "y": 932
     },
     {
       "numbers": [
@@ -1334,7 +1382,7 @@
         1,
         1
       ],
-      "x": 1668,
+      "x": 1760,
       "y": 1300
     },
     {
@@ -1383,7 +1431,7 @@
         1,
         1
       ],
-      "x": 1392,
+      "x": 1415,
       "y": 380
     },
     {
@@ -1429,11 +1477,83 @@
         0,
         0,
         0,
+        1,
+        1
+      ],
+      "x": 1484,
+      "y": 725
+    },
+    {
+      "numbers": [
+        12,
+        13
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0
       ],
-      "x": 1599,
-      "y": 748
+      "x": 2036,
+      "y": 288
+    },
+    {
+      "numbers": [
+        14,
+        15
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "x": 1760,
+      "y": 564
+    },
+    {
+      "numbers": [
+        15,
+        7
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "x": 1737,
+      "y": 771
     }
   ],
   "room_set": [

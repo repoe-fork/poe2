@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Chasm/master.tsi"
   },
-  "edge_count": 7,
+  "edge_count": 9,
   "edge_types": {
     "Metadata/Terrain/Maps/Chasm/Graphs/chasm_abyss_rooms.et": {
       "id": "ChasmAbyssRooms",
@@ -92,7 +92,7 @@
       "color": "#ff8f0000"
     },
     {
-      "from": 3,
+      "from": 8,
       "to": 1,
       "path": [],
       "unknown": [
@@ -186,6 +186,54 @@
       ],
       "edge_type": "Metadata/Terrain/Maps/Chasm/Graphs/chasm_abyss_rooms.et",
       "color": "#ffff0000"
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Maps/Chasm/Graphs/chasm_abyss_outer_rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Maps/Chasm/Graphs/chasm_abyss_outer_rooms.et",
+      "color": "#ff8f0000"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Maps/Chasm/Graphs/chasm_abyss_outer_rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Maps/Chasm/Graphs/chasm_abyss_outer_rooms.et",
+      "color": "#ff8f0000"
     }
   ],
   "fill_tiles": [
@@ -395,7 +443,7 @@
     "FileGroups": null,
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 7,
+  "node_count": 9,
   "numbers": [
     1
   ],
@@ -477,7 +525,7 @@
     {
       "numbers": [
         2,
-        3
+        7
       ],
       "room": "",
       "strings": [],
@@ -569,6 +617,54 @@
       ],
       "x": 148,
       "y": 127
+    },
+    {
+      "numbers": [
+        7,
+        8
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 12,
+      "y": 35
+    },
+    {
+      "numbers": [
+        3,
+        8
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 35,
+      "y": 35
     }
   ],
   "room_set": [

@@ -638,7 +638,8 @@
     "Critters": "critters.clt",
     "FileGroups": null,
     "TileMaterialOverrides": "material_overrides.tmo",
-    "BlendMaskOverride": "Art\\Textures\\masks\\TerrainMask01.dds"
+    "BlendMaskOverride": "Art\\Textures\\masks\\TerrainMask01.dds",
+    "ClientTileActivationDistanceUpscreen": null
   },
   "node_count": 20,
   "numbers": [
@@ -1720,9 +1721,20 @@
         "100"
       ],
       "suffix": null,
-      "tile_tag": "forced_blank",
+      "tile_tag": "forcedblank",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Prison/Prison_Fill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/forced_blank.tdt",
+      "prefix": [
+        "100"
+      ],
+      "suffix": null,
+      "tile_tag": "forcedblank",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/ForcedBlank.tgt",
       "tile_parent": null
     },
     {
@@ -1781,6 +1793,24 @@
       "tile_tag": "Warden",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThinWall_Door_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThickWall_St_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThickWall_Cc_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThickWall_Cv_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Prison_Confinement_Fill_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThinWall_St_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThickWall_ThinWall_StSt_01.tgt;Art/Models/Terrain/IncaDungeon/dungeon_blackness_v01_01.tgt;Art/Models/Terrain/Islands/Tiles/Prison/Confinement/Confinement_ThickWall_ThinWall_CvSt_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Prison/Features/LowerPrison/VampireCavern_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "VampireCavern",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Prison/Features/VampireCavern_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Prison/Features/LowerPrison/VampireCavernEntrance_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "Vampire_Entrance",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Prison/Features/Holten_Prison_Entrance_01.tgt",
       "tile_parent": null
     },
     {

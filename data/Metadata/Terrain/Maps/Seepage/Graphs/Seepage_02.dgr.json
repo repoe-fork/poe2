@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Seepage/master.tsi"
   },
-  "edge_count": 9,
+  "edge_count": 11,
   "edge_types": {
     "Metadata/Terrain/Dungeon/rooms.et": {
       "id": "rooms",
@@ -68,7 +68,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 0,
+      "from": 12,
       "to": 2,
       "path": [],
       "unknown": [
@@ -92,7 +92,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 0,
+      "from": 13,
       "to": 1,
       "path": [],
       "unknown": [
@@ -234,6 +234,54 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 0,
+      "to": 12,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        65,
+        0,
+        "",
+        50,
+        "",
+        0,
+        0,
+        "I",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
+    },
+    {
+      "from": 0,
+      "to": 13,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        1,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        65,
+        0,
+        "",
+        50,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     }
   ],
   "fill_tiles": [
@@ -304,15 +352,15 @@
     "RoofFadeMode": "Tile",
     "DefaultKillZone": null
   },
-  "node_count": 12,
+  "node_count": 14,
   "numbers": [
     1
   ],
   "nodes": [
     {
       "numbers": [
-        2,
-        3
+        9,
+        10
       ],
       "room": "map_boss",
       "strings": [],
@@ -521,7 +569,7 @@
         "V",
         0
       ],
-      "x": 35,
+      "x": 12,
       "y": 12
     },
     {
@@ -567,7 +615,7 @@
         "V",
         0
       ],
-      "x": 81,
+      "x": 104,
       "y": 12
     },
     {
@@ -592,6 +640,54 @@
       ],
       "x": 104,
       "y": 12
+    },
+    {
+      "numbers": [
+        2,
+        9
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 35,
+      "y": 150
+    },
+    {
+      "numbers": [
+        3,
+        10
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 81,
+      "y": 150
     }
   ],
   "room_set": [

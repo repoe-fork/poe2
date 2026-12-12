@@ -7,11 +7,11 @@
   "edge_types": {
     "Metadata/Terrain/Woods/Woods/woods.et": {
       "id": "Woods",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     "Metadata/Terrain/Woods/Slash/slash.et": {
       "id": "Slash",
-      "color": "#FF655c58"
+      "color": "#ff815d26"
     },
     "Metadata/Terrain/Woods/Slash_Woods/slash_woods.et": {
       "id": "SlashWoods",
@@ -40,7 +40,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 2,
@@ -55,7 +55,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Slash/slash.et",
-      "color": "#FF655c58"
+      "color": "#ff815d26"
     },
     {
       "from": 1,
@@ -70,7 +70,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 3,
@@ -90,7 +90,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Slash/slash.et",
-      "color": "#FF655c58"
+      "color": "#ff815d26"
     },
     {
       "from": 5,
@@ -120,7 +120,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 14,
@@ -135,7 +135,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Slash/slash.et",
-      "color": "#FF655c58"
+      "color": "#ff815d26"
     },
     {
       "from": 8,
@@ -195,7 +195,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 7,
@@ -245,7 +245,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Slash/slash.et",
-      "color": "#FF655c58"
+      "color": "#ff815d26"
     }
   ],
   "fill_tiles": [
@@ -1551,7 +1551,56 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "bridge",
+      "room_tag": "bridge_slash",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_slash_expedition.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_slash_conquerors.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "bridge_slash_conquerors",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_mid.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "bridge_mid",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_mid_expedition.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_mid_conquerors.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "bridge_mid_conquerors",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1565,11 +1614,22 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_mid.arm",
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_wide_expedition.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_2/Rooms/Unique/bridge_wide_conquerors.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "bridge_mid",
+      "room_tag": "bridge_wide_conquerors",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -3451,6 +3511,15 @@
       "tile_parent": null
     },
     {
+      "file": "Metadata/Terrain/Woods/Slash/Trailside/CcMM_connection.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Woods/Tiles/Slash/CcMM_01.tgt",
+      "tile_parent": null
+    },
+    {
       "file": "Metadata/Terrain/Woods/Slash/Trailside/CvMM_connection.tdt",
       "prefix": null,
       "suffix": null,
@@ -4671,6 +4740,15 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Woods/Tiles/OldForestWoods/StWW_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Woods/Woods/Trailside/CcMM_connection.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Woods/Tiles/OldForestWoods/CcMM_01.tgt",
       "tile_parent": null
     },
     {

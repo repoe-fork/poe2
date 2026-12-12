@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Precipice/master.tsi"
   },
-  "edge_count": 16,
+  "edge_count": 17,
   "edge_types": {
     "Metadata/Terrain/Maps/Precipice/Tiles/precipice_abyss_ledge.et": {
       "id": "PrecipiceAbyssLedge",
@@ -360,7 +360,7 @@
       "color": "#FF5B5969"
     },
     {
-      "from": 15,
+      "from": 18,
       "to": 16,
       "path": [],
       "unknown": [
@@ -406,6 +406,30 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 15,
+      "to": 18,
+      "path": [],
+      "unknown": [
+        100,
+        1,
+        0,
+        "Metadata/Terrain/Maps/Precipice/Tiles/precipice_abyss_cliffs.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "I",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Maps/Precipice/Tiles/precipice_abyss_cliffs.et",
+      "color": "#FF5B5969"
     }
   ],
   "fill_tiles": [
@@ -421,12 +445,166 @@
     {
       "file": "Metadata/Terrain/Blank.tdt",
       "prefix": [
-        "3"
+        "100"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamStack_01.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": "stack",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamStack_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamStack_02.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": "stack",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamStack_02.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamStack_03.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": "stack",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamStack_03.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamVent_01.tdt",
+      "prefix": [
+        "4"
+      ],
+      "suffix": null,
+      "tile_tag": "vent",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamVent_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamVent_02.tdt",
+      "prefix": [
+        "4"
+      ],
+      "suffix": null,
+      "tile_tag": "vent",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamVent_02.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamVent_03.tdt",
+      "prefix": [
+        "3"
+      ],
+      "suffix": null,
+      "tile_tag": "vent",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamVent_03.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SteamVent_04.tdt",
+      "prefix": [
+        "3"
+      ],
+      "suffix": null,
+      "tile_tag": "vent",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Volcano/SteamVent_04.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_01.tdt",
+      "prefix": [
+        "5"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_02.tdt",
+      "prefix": [
+        "5"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_02.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_03.tdt",
+      "prefix": [
+        "5"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_03.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_04.tdt",
+      "prefix": [
+        "5"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_04.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_Small_01.tdt",
+      "prefix": [
+        "7"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_Small_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_Small_02.tdt",
+      "prefix": [
+        "7"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_Small_02.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Tiles/Fills/Precipice_Fill_Small_03.tdt",
+      "prefix": [
+        "7"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Precipice_Fill_Small_03.tgt",
       "tile_parent": null
     },
     {
@@ -506,7 +684,7 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "OverrideSpawns": "Outdoor"
   },
-  "node_count": 18,
+  "node_count": 19,
   "numbers": [
     0
   ],
@@ -874,7 +1052,7 @@
     },
     {
       "numbers": [
-        14,
+        16,
         13
       ],
       "room": "",
@@ -893,8 +1071,8 @@
         "N",
         0
       ],
-      "x": 35,
-      "y": 219
+      "x": 12,
+      "y": 242
     },
     {
       "numbers": [
@@ -942,6 +1120,30 @@
       ],
       "x": 242,
       "y": 242
+    },
+    {
+      "numbers": [
+        14,
+        16
+      ],
+      "room": "sink",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 12,
+      "y": 216
     }
   ],
   "room_set": [
@@ -960,6 +1162,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "Boss",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Precipice/Rooms/Unique/mission_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mission",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1252,6 +1463,15 @@
       "tile_parent": null
     },
     {
+      "file": "Metadata/Terrain/Maps/Precipice/Rooms/OceanCliffs/Ocean_Cliffs_St_01_sink.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "sink",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
       "file": "Metadata/Terrain/Maps/Precipice/Rooms/OceanCliffs/Ocean_Cliffs_St_01.arm",
       "prefix": null,
       "suffix": null,
@@ -1423,7 +1643,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_Cc_01.tgt",
       "tile_parent": null
     },
     {
@@ -1432,7 +1652,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_Cc_02.tgt",
       "tile_parent": null
     },
     {
@@ -1441,7 +1661,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_03.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_Cc_03.tgt",
       "tile_parent": null
     },
     {
@@ -1450,7 +1670,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_Cv_01.tgt",
       "tile_parent": null
     },
     {
@@ -1459,7 +1679,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_Cv_02.tgt",
       "tile_parent": null
     },
     {
@@ -1468,7 +1688,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_03.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_Cv_03.tgt",
       "tile_parent": null
     },
     {
@@ -1513,7 +1733,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_St_01.tgt",
       "tile_parent": null
     },
     {
@@ -1522,7 +1742,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_St_02.tgt",
       "tile_parent": null
     },
     {
@@ -1531,7 +1751,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_03.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_St_03.tgt",
       "tile_parent": null
     },
     {
@@ -1576,7 +1796,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_StoneLedge_CvCv_01.tgt",
       "tile_parent": null
     },
     {
@@ -1630,7 +1850,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_X_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_X_01.tgt",
       "tile_parent": null
     },
     {
@@ -1639,7 +1859,7 @@
       "suffix": null,
       "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_XDoor_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/Cliff_XDoor_01.tgt",
       "tile_parent": null
     },
     {
@@ -1801,7 +2021,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/OceanLedge_Cliff_StCv_01.tgt",
       "tile_parent": null
     },
     {
@@ -1981,7 +2201,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CvCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/OceanUpperLedge_Cliff_CvCv_01.tgt",
       "tile_parent": null
     },
     {
@@ -2062,7 +2282,7 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanLedge_CcCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Precipice/OceanUpperLedge_OceanLedge_CcCv_01.tgt",
       "tile_parent": null
     },
     {

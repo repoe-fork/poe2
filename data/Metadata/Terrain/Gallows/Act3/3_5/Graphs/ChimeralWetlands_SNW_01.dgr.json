@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act3/3_5/master.tsi"
   },
-  "edge_count": 14,
+  "edge_count": 17,
   "edge_types": {
     "Metadata/Terrain/Dungeon/rooms.et": {
       "id": "rooms",
@@ -20,7 +20,7 @@
   },
   "edges": [
     {
-      "from": 3,
+      "from": 14,
       "to": 1,
       "path": [],
       "unknown": [
@@ -337,8 +337,80 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 2,
+      "from": 16,
       "to": 13,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        25,
+        0,
+        "",
+        60,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
+    },
+    {
+      "from": 3,
+      "to": 14,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        25,
+        0,
+        "",
+        60,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 2,
+      "to": 16,
       "path": [],
       "unknown": [
         100,
@@ -855,7 +927,7 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "RoofFadeMode": "BoundingBox"
   },
-  "node_count": 14,
+  "node_count": 17,
   "numbers": [
     0
   ],
@@ -913,7 +985,7 @@
     },
     {
       "numbers": [
-        13,
+        16,
         7
       ],
       "room": "exit",
@@ -941,7 +1013,7 @@
     },
     {
       "numbers": [
-        0,
+        14,
         4,
         12
       ],
@@ -1137,7 +1209,8 @@
     },
     {
       "numbers": [
-        11
+        11,
+        15
       ],
       "room": "",
       "strings": [],
@@ -1156,7 +1229,7 @@
         0
       ],
       "x": 288,
-      "y": 150
+      "y": 104
     },
     {
       "numbers": [
@@ -1204,6 +1277,77 @@
       ],
       "x": 150,
       "y": 127
+    },
+    {
+      "numbers": [
+        14,
+        0
+      ],
+      "room": "waygate2",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 242,
+      "y": 104
+    },
+    {
+      "numbers": [
+        15
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 288,
+      "y": 150
+    },
+    {
+      "numbers": [
+        13,
+        16
+      ],
+      "room": "ritual_landmark",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 173,
+      "y": 150
     }
   ],
   "room_set": [
@@ -1242,7 +1386,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "waygate1",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1251,7 +1395,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "waygate2",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1297,6 +1441,17 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "landmark",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act3/3_5/Rooms/Unique/ritual_landmark_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "ritual_landmark",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1847,6 +2002,15 @@
       "tile_tag": "waygate",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Leagues/Incursion/Tiles/WaygateDevice/WaygateDeviceJungle.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Jungle/JungleExterior/Feature/Chimeral_RitualClearing_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "ritual_site",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Jungle/Tiles/Jungle/Chimeral/RitualClearing01.tgt",
       "tile_parent": null
     },
     {

@@ -3,7 +3,7 @@
     "Default%": null,
     "MasterFile": "Metadata/Terrain/Gallows/Act1/1_5/master.tsi"
   },
-  "edge_count": 24,
+  "edge_count": 25,
   "edge_types": {
     "Metadata/Terrain/Woods/RedvaleRiver/redvaleriver.et": {
       "id": "RedvaleRiver",
@@ -11,7 +11,7 @@
     },
     "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et": {
       "id": "RedvaleWoods",
-      "color": "#FF655c58"
+      "color": "#ffff952e"
     },
     "Metadata/Terrain/Woods/ShallowRiver/shallowriver.et": {
       "id": "ShallowRiver",
@@ -55,7 +55,7 @@
       "color": "#FF1919FF"
     },
     {
-      "from": 18,
+      "from": 22,
       "to": 2,
       "path": [],
       "unknown": [
@@ -67,7 +67,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et",
-      "color": "#FF655c58"
+      "color": "#ffff952e"
     },
     {
       "from": 5,
@@ -172,7 +172,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et",
-      "color": "#FF655c58"
+      "color": "#ffff952e"
     },
     {
       "from": 14,
@@ -232,7 +232,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et",
-      "color": "#FF655c58"
+      "color": "#ffff952e"
     },
     {
       "from": 15,
@@ -307,7 +307,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et",
-      "color": "#FF655c58"
+      "color": "#ffff952e"
     },
     {
       "from": 18,
@@ -403,6 +403,21 @@
       ],
       "edge_type": "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods_rockpile.et",
       "color": "#FF655c58"
+    },
+    {
+      "from": 18,
+      "to": 22,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et",
+        0,
+        0
+      ],
+      "edge_type": "Metadata/Terrain/Woods/RedvaleWoods/redvalewoods.et",
+      "color": "#ffff952e"
     }
   ],
   "fill_tiles": [
@@ -1287,7 +1302,7 @@
     "FileGroups": null,
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 22,
+  "node_count": 23,
   "numbers": null,
   "nodes": [
     {
@@ -1729,7 +1744,7 @@
     },
     {
       "numbers": [
-        1,
+        24,
         18,
         17
       ],
@@ -1826,6 +1841,30 @@
       ],
       "x": 1368,
       "y": 469
+    },
+    {
+      "numbers": [
+        1,
+        24
+      ],
+      "room": "campsite_landmark",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "x": 265,
+      "y": 932
     }
   ],
   "room_set": [
@@ -2222,6 +2261,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "encounter",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_5/Rooms/campsite_landmark.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "campsite_landmark",
       "tile_tgt": null,
       "tile_parent": null
     }

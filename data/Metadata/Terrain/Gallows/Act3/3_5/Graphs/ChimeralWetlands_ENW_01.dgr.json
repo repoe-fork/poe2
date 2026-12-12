@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act3/3_5/master.tsi"
   },
-  "edge_count": 17,
+  "edge_count": 18,
   "edge_types": {
     "Metadata/Terrain/Tools/void.et": {
       "id": "void",
@@ -46,30 +46,6 @@
     {
       "from": 2,
       "to": 5,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        25,
-        0,
-        "",
-        60,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 5,
-      "to": 6,
       "path": [],
       "unknown": [
         100,
@@ -188,7 +164,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 9,
+      "from": 19,
       "to": 10,
       "path": [],
       "unknown": [
@@ -404,24 +380,19 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 6,
-      "to": 18,
-      "path": [
-        [
-          150,
-          104
-        ]
-      ],
+      "from": 5,
+      "to": 8,
+      "path": [],
       "unknown": [
         100,
         0,
         0,
         "Metadata/Terrain/Dungeon/rooms.et",
         0,
-        25,
+        0,
         0,
         "",
-        60,
+        0,
         "",
         0,
         0,
@@ -431,6 +402,54 @@
       ],
       "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
       "color": "#FF5A5A5A"
+    },
+    {
+      "from": 20,
+      "to": 19,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 9,
+      "to": 20,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -927,16 +946,16 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "RoofFadeMode": "BoundingBox"
   },
-  "node_count": 19,
+  "node_count": 21,
   "numbers": [
     0
   ],
   "nodes": [
     {
       "numbers": [
-        6,
-        11,
-        9
+        5,
+        10,
+        8
       ],
       "room": "entrance",
       "strings": [
@@ -962,7 +981,7 @@
     },
     {
       "numbers": [
-        4
+        3
       ],
       "room": "exit",
       "strings": [
@@ -990,7 +1009,7 @@
     {
       "numbers": [
         1,
-        8
+        7
       ],
       "room": "entrance_trial",
       "strings": [
@@ -1061,11 +1080,11 @@
     },
     {
       "numbers": [
-        2,
         15,
+        14,
         1
       ],
-      "room": "",
+      "room": "ritual_landmark",
       "strings": [],
       "transform": "(any)",
       "unknown": [
@@ -1082,18 +1101,16 @@
         0
       ],
       "x": 12,
-      "y": 104
+      "y": 81
     },
     {
       "numbers": [
-        9,
-        16,
         8,
-        2
+        7
       ],
-      "room": "",
+      "room": "waygate2",
       "strings": [],
-      "transform": "(any)",
+      "transform": "(best)",
       "unknown": [
         100,
         0,
@@ -1107,14 +1124,14 @@
         "N",
         0
       ],
-      "x": 127,
+      "x": 104,
       "y": 58
     },
     {
       "numbers": [
-        3,
-        11,
-        5
+        2,
+        10,
+        4
       ],
       "room": "landmark",
       "strings": [],
@@ -1137,8 +1154,9 @@
     },
     {
       "numbers": [
-        6,
-        5
+        5,
+        4,
+        15
       ],
       "room": "",
       "strings": [],
@@ -1161,7 +1179,7 @@
     },
     {
       "numbers": [
-        7
+        17
       ],
       "room": "",
       "strings": [],
@@ -1180,12 +1198,12 @@
         0
       ],
       "x": 12,
-      "y": 81
+      "y": 58
     },
     {
       "numbers": [
-        13,
-        7
+        12,
+        6
       ],
       "room": "",
       "strings": [],
@@ -1208,8 +1226,8 @@
     },
     {
       "numbers": [
-        10,
-        4
+        9,
+        3
       ],
       "room": "",
       "strings": [],
@@ -1232,7 +1250,7 @@
     },
     {
       "numbers": [
-        12
+        11
       ],
       "room": "",
       "strings": [],
@@ -1255,7 +1273,7 @@
     },
     {
       "numbers": [
-        12
+        11
       ],
       "room": "",
       "strings": [],
@@ -1278,7 +1296,7 @@
     },
     {
       "numbers": [
-        13
+        12
       ],
       "room": "",
       "strings": [],
@@ -1301,7 +1319,7 @@
     },
     {
       "numbers": [
-        14
+        13
       ],
       "room": "",
       "strings": [],
@@ -1324,7 +1342,7 @@
     },
     {
       "numbers": [
-        14
+        13
       ],
       "room": "",
       "strings": [],
@@ -1347,8 +1365,8 @@
     },
     {
       "numbers": [
-        15,
-        10
+        14,
+        9
       ],
       "room": "",
       "strings": [],
@@ -1371,8 +1389,7 @@
     },
     {
       "numbers": [
-        16,
-        3
+        2
       ],
       "room": "encampment",
       "strings": [],
@@ -1392,6 +1409,54 @@
       ],
       "x": 127,
       "y": 104
+    },
+    {
+      "numbers": [
+        6,
+        16
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 81,
+      "y": 35
+    },
+    {
+      "numbers": [
+        16,
+        17
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 81,
+      "y": 58
     }
   ],
   "room_set": [
@@ -1430,7 +1495,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "waygate1",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1439,7 +1504,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "waygate2",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1485,6 +1550,17 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "landmark",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act3/3_5/Rooms/Unique/ritual_landmark_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "ritual_landmark",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -2035,6 +2111,15 @@
       "tile_tag": "waygate",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Leagues/Incursion/Tiles/WaygateDevice/WaygateDeviceJungle.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Jungle/JungleExterior/Feature/Chimeral_RitualClearing_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "ritual_site",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Jungle/Tiles/Jungle/Chimeral/RitualClearing01.tgt",
       "tile_parent": null
     },
     {

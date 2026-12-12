@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act4/4_3_1/master.tsi"
   },
-  "edge_count": 44,
+  "edge_count": 46,
   "edge_types": {
     "Metadata/Terrain/Gallows/Act4/4_3_1/Rooms/tropical_shoreline.et": {
       "id": "TropicalShoreline",
@@ -824,7 +824,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 5,
+      "from": 36,
       "to": 4,
       "path": [],
       "unknown": [
@@ -848,7 +848,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 32,
+      "from": 35,
       "to": 18,
       "path": [],
       "unknown": [
@@ -873,30 +873,6 @@
     },
     {
       "from": 14,
-      "to": 4,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 22,
       "to": 4,
       "path": [],
       "unknown": [
@@ -1086,6 +1062,83 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 32,
+      "to": 35,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
+    },
+    {
+      "from": 5,
+      "to": 36,
+      "path": [
+        [
+          219,
+          127
+        ]
+      ],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
+    },
+    {
+      "from": 36,
+      "to": 22,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     }
   ],
   "fill_tiles": [
@@ -1782,9 +1835,10 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "OverrideMonsterSpawns": "Outdoor",
     "ExtendActivationDistance": "Client",
-    "EnvironmentSector": "G4_3_1_boat\" \"ShipEnvironment"
+    "EnvironmentSector": "G4_3_1_boat\" \"ShipEnvironment",
+    "ClientTileActivationDistanceUpscreen": null
   },
-  "node_count": 35,
+  "node_count": 37,
   "numbers": [
     0
   ],
@@ -1894,15 +1948,12 @@
     },
     {
       "numbers": [
-        36,
+        33,
         27,
-        35,
-        33
+        35
       ],
       "room": "settlement3",
-      "strings": [
-        "shuffle1"
-      ],
+      "strings": [],
       "transform": "FR90",
       "unknown": [
         100,
@@ -1922,7 +1973,7 @@
     },
     {
       "numbers": [
-        33,
+        44,
         12
       ],
       "room": "settlement2",
@@ -1970,9 +2021,9 @@
     },
     {
       "numbers": [
-        39,
+        38,
         13,
-        37,
+        36,
         32
       ],
       "room": "settlement1",
@@ -1998,7 +2049,7 @@
       "numbers": [
         7,
         18,
-        41
+        40
       ],
       "room": "boss",
       "strings": [],
@@ -2072,8 +2123,8 @@
       "numbers": [
         3,
         5,
-        39,
-        38
+        38,
+        37
       ],
       "room": "",
       "strings": [],
@@ -2269,8 +2320,8 @@
     },
     {
       "numbers": [
-        42,
-        40,
+        41,
+        39,
         15,
         16
       ],
@@ -2345,7 +2396,7 @@
       "numbers": [
         22,
         21,
-        36,
+        45,
         20
       ],
       "room": "",
@@ -2514,7 +2565,7 @@
     {
       "numbers": [
         31,
-        37
+        36
       ],
       "room": "",
       "strings": [],
@@ -2537,7 +2588,7 @@
     },
     {
       "numbers": [
-        38,
+        37,
         4
       ],
       "room": "",
@@ -2562,7 +2613,7 @@
     {
       "numbers": [
         18,
-        40
+        39
       ],
       "room": "",
       "strings": [],
@@ -2585,9 +2636,9 @@
     },
     {
       "numbers": [
+        40,
         41,
-        42,
-        34
+        43
       ],
       "room": "",
       "strings": [],
@@ -2610,7 +2661,7 @@
     },
     {
       "numbers": [
-        43
+        42
       ],
       "room": "",
       "strings": [],
@@ -2633,7 +2684,7 @@
     },
     {
       "numbers": [
-        43
+        42
       ],
       "room": "",
       "strings": [],
@@ -2653,6 +2704,58 @@
       ],
       "x": 311,
       "y": 242
+    },
+    {
+      "numbers": [
+        43,
+        34
+      ],
+      "room": "map_piece",
+      "strings": [
+        "shuffle1",
+        "unique"
+      ],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 265,
+      "y": 288
+    },
+    {
+      "numbers": [
+        45,
+        33,
+        44
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 242,
+      "y": 127
     }
   ],
   "room_set": [
@@ -2773,7 +2876,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "map_piece",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -2810,6 +2913,17 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "settlement3",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act4/4_3_1/Rooms/Unique/remnant_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "remnant",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -4718,7 +4832,7 @@
       "file": "Metadata/Terrain/Islands/Tiles/TropicalIsland/UnwalkableCliff_Cv_Combo_02.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "blocked",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/UnwalkableCliff_Cv_Combo_01.tgt",
       "tile_parent": null
@@ -6269,6 +6383,15 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/TropicalCliff_groundfill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/TropicalIsland/Features/Shoreline_CarcassBomb_StOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "WhaleBomb",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/Shoreline_CarcassBomb_StOverlay_01.tgt",
       "tile_parent": null
     }
   ],

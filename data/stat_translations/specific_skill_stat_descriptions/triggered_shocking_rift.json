@@ -1,47 +1,6 @@
 [
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 10,
-            "max": 10,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Shocking Rift radius is {0} metre",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Shocking Rift radius is {0} metres",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_base_area_of_effect_radius"
     ],
@@ -58,48 +17,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 10,
-            "max": 10,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Shocking Rift pull radius is {0} metre",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Shocking Rift pull radius is {0} metres",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_base_secondary_area_of_effect_radius"
     ],
@@ -116,44 +34,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": 1,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[Limit] {0} Shocking Rift",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 2,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[Limit] {0} Shocking Rifts",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "number_of_shocking_rifts_allowed"
     ],
@@ -170,44 +51,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "{0}% more Damage per pulse performed",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": -1,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "{0}% less Damage per pulse performed",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "shocking_rift_damage_+%_final_per_pulse_performed"
     ],
@@ -224,48 +68,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds"
-          ]
-        ],
-        "string": "Pulses apply [Hinder] for {0} second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds"
-          ]
-        ],
-        "string": "Pulses apply [Hinder] for {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "shocking_rift_hinder_ms"
     ],
@@ -282,60 +85,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          },
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore",
-          "#"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "Shocking Rift pulses every second, up to {1} times",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds"
-          ],
-          []
-        ],
-        "string": "Shocking Rift pulses every {0} seconds, up to {1} times",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "shocking_rift_pulse_interval_ms",
       "shocking_rift_number_of_pulses"
@@ -353,44 +103,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "{0}% increased pulse speed for each [Shock] [Consume|Consumed] by the rift",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": -1,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "{0}% reduced pulse speed for each [Shock] [Consume|Consumed] by the rift",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "shocking_rift_speed_+%_per_shock_consumed"
     ],
@@ -407,26 +120,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Shocking Rift [Limit]@{0}",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "virtual_shocking_rift_limit"
     ],

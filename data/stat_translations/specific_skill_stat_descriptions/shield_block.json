@@ -1,45 +1,6 @@
 [
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Shield Bash causes {0}% more [HeavyStun|Heavy Stun] buildup",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": -1,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "negate"
-          ]
-        ],
-        "string": "Shield Bash causes {0}% less [HeavyStun|Heavy Stun] buildup",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_hit_damage_stun_multiplier_+%_final"
     ],
@@ -56,26 +17,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Shield Bash always [LightStun|Light Stuns]\nShield Bash [Daze|Dazes] if holding a Tower Shield",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "always_light_stun"
     ],
@@ -92,104 +34,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "+#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[ParriedDebuff|Parried] [Debuff] lasts for an additional {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[ParriedDebuff|Parried] [Debuff] duration is {0} second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[ParriedDebuff|Parried] [Debuff] duration is {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
-    "ids": [
-      "base_parry_duration_ms"
-    ],
-    "trade_stats": null,
-    "hidden": null,
-    "French": null,
-    "German": null,
-    "Japanese": null,
-    "Korean": null,
-    "Portuguese": null,
-    "Russian": null,
-    "Spanish": null,
-    "Thai": null,
-    "Traditional Chinese": null
-  },
-  {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Shield Bash can't be [Evasion|Evaded]",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "global_always_hit"
     ],
@@ -206,33 +51,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "#"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "Shield Bash deals {0} to {1} [Physical|Physical] Damage per 5 [Armour|Armour] on [Shield|Shield]",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "off_hand_minimum_added_physical_damage_per_5_shield_armour",
       "off_hand_maximum_added_physical_damage_per_5_shield_armour"
@@ -250,26 +69,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "More [Attack] damage taken inflicted@{0}%",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "parry_buff_attack_damage_taken_+%_final_magnitude_to_apply"
     ],
@@ -286,26 +86,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "More [Spell] damage taken inflicted@{0}%",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "parry_buff_spell_damage_taken_+%_final_magnitude_to_apply"
     ],
@@ -322,28 +103,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[ParriedDebuff|Parried] duration@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "virtual_parry_duration_ms"
     ],

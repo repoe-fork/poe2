@@ -1,109 +1,6 @@
 [
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "ignore"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "[Mark|Marked] enemy more [Freeze] buildup@{0}%",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": 0,
-            "max": 0,
-            "negated": null
-          }
-        ],
-        "format": [
-          "+#",
-          "ignore"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "[Hit|Hits] against [Mark|Marked] enemy cause {0}% more [Freeze] buildup",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "ignore"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "[Hit|Hits] against [Mark|Marked] enemy cause {0}% more [Freeze] buildup",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": -1,
-            "negated": null
-          },
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "ignore"
-        ],
-        "index_handlers": [
-          [
-            "negate"
-          ],
-          []
-        ],
-        "string": "[Hit|Hits] against [Mark|Marked] enemy cause {0}% less [Freeze] buildup",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "freezing_mark_hit_damage_freeze_multiplier_+%_final",
       "quality_display_freezing_mark_is_gem"
@@ -121,26 +18,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[Mark|Marked] enemy becomes [Frozen] when\n[Hit] while [PrimedFreeze|Primed for Freeze]",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_show_freeze_range_from_freezing_mark"
     ],
@@ -157,48 +35,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Mark] duration is {0} second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Mark] duration is {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "base_skill_effect_duration"
     ],
@@ -215,26 +52,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[Buff] grants {0}% of damage [Gain|Gained] as [Cold] damage",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "freezing_mark_damage_buff_damage_%_to_gain_as_cold"
     ],
@@ -251,28 +69,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Buff] duration@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "secondary_skill_effect_duration"
     ],
@@ -289,28 +86,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Mark] duration@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "skill_effect_duration"
     ],
@@ -327,48 +103,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Buff] duration is {0} second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Buff] duration is {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "base_secondary_skill_effect_duration"
     ],

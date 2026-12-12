@@ -7,74 +7,22 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Flotsam/master.tsi"
   },
-  "edge_count": 18,
+  "edge_count": 9,
   "edge_types": {
-    "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et": {
-      "id": "IslandCliffEdge",
-      "color": "#FFBCBCFF"
-    },
     "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et": {
       "id": "IslandUnwalkableCliffDryOcean",
       "color": "#ff666596"
     },
-    "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et": {
-      "id": "IslandUnwalkableCliff",
-      "color": "#ff2d8130"
-    },
     "Metadata/Terrain/Dungeon/rooms.et": {
       "id": "rooms",
       "color": "#FF5A5A5A"
+    },
+    "Metadata/Terrain/Tools/void.et": {
+      "id": "void",
+      "color": "#FF141414"
     }
   },
   "edges": [
-    {
-      "from": 12,
-      "to": 0,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
-    },
-    {
-      "from": 1,
-      "to": 2,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et",
-      "color": "#ff666596"
-    },
     {
       "from": 3,
       "to": 0,
@@ -100,38 +48,62 @@
       "color": "#ff666596"
     },
     {
-      "from": 11,
+      "from": 2,
+      "to": 3,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et",
+      "color": "#ff666596"
+    },
+    {
+      "from": 0,
       "to": 4,
       "path": [],
       "unknown": [
         100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
         0,
         0,
+        "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et",
         0,
-        "",
+        0,
         0,
         "",
         0,
+        "",
         0,
-        "I",
+        0,
+        "P",
         "N",
         1
       ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
+      "edge_type": "Metadata/Terrain/Maps/Flotsam/Tiles/island_unwalkable_cliff_dry_ocean.et",
+      "color": "#ff666596"
     },
     {
-      "from": 7,
+      "from": 1,
       "to": 5,
       "path": [],
       "unknown": [
         100,
         0,
         0,
-        "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
+        "Metadata/Terrain/Dungeon/rooms.et",
         0,
         0,
         0,
@@ -144,18 +116,18 @@
         "N",
         1
       ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
-      "color": "#ff2d8130"
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     },
     {
       "from": 5,
-      "to": 1,
+      "to": 0,
       "path": [],
       "unknown": [
         100,
         0,
         0,
-        "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
+        "Metadata/Terrain/Dungeon/rooms.et",
         0,
         0,
         0,
@@ -168,18 +140,18 @@
         "N",
         1
       ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
-      "color": "#ff2d8130"
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     },
     {
-      "from": 0,
+      "from": 7,
       "to": 6,
       "path": [],
       "unknown": [
         100,
         0,
         0,
-        "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
+        "Metadata/Terrain/Tools/void.et",
         0,
         0,
         0,
@@ -189,275 +161,83 @@
         0,
         0,
         "P",
-        "N",
+        "V",
         1
       ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
-      "color": "#ff2d8130"
-    },
-    {
-      "from": 6,
-      "to": 7,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/island_unwalkable_cliff.et",
-      "color": "#ff2d8130"
-    },
-    {
-      "from": 1,
-      "to": 8,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
-    },
-    {
-      "from": 9,
-      "to": 4,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
-    },
-    {
-      "from": 9,
-      "to": 13,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     },
     {
       "from": 8,
-      "to": 11,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
-    },
-    {
-      "from": 10,
-      "to": 8,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        0,
-        0,
-        "",
-        60,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 14,
-      "to": 12,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
-    },
-    {
-      "from": 13,
-      "to": 14,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_2/Rooms/island_cliffedge.et",
-      "color": "#FFBCBCFF"
-    },
-    {
-      "from": 10,
-      "to": 15,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        0,
-        0,
-        "",
-        60,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 15,
-      "to": 11,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        0,
-        0,
-        "",
-        60,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 15,
       "to": 9,
       "path": [],
       "unknown": [
         100,
         0,
         0,
-        "Metadata/Terrain/Dungeon/rooms.et",
+        "Metadata/Terrain/Tools/void.et",
         0,
         0,
         0,
         "",
-        60,
+        0,
         "",
         0,
         0,
         "P",
-        "N",
+        "V",
         1
       ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 10,
+      "to": 7,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -473,144 +253,12 @@
     {
       "file": "Metadata/Terrain/Blank.tdt",
       "prefix": [
-        "500"
+        "50"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Blank.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_01.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_02.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_03.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_04.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling04",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_04.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_05.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling05",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_05.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_06.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling06",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_06.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_07.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling07",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_07.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_08.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling08",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_08.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/Features/DwellingFill_09.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": "dwelling09",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/DwellingFill_09.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Fills/fill_barrel_01.arm",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Fills/fill_barrel_02.arm",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Fills/fill_barrel_03.arm",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
       "tile_parent": null
     },
     {
@@ -671,7 +319,7 @@
     {
       "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Fills/fill_junk_04.arm",
       "prefix": [
-        "5"
+        "1"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -682,7 +330,7 @@
     {
       "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Fills/fill_junk_05.arm",
       "prefix": [
-        "5"
+        "1"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -788,157 +436,25 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_SmallFill_01.tdt",
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Flotsam_small_fill.tdt",
       "prefix": [
         "1"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_SmallFill_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Flotsam/Flotsam_small_fill.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_Fill_01.tdt",
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Flotsam_large_fill.tdt",
       "prefix": [
-        "100"
+        "1000"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_Fill_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Stack_01.tdt",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Stack_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Stack_02.tdt",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Stack_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Ridge_01.tdt",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Ridge_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Ridge_02.tdt",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Ridge_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Mountain_01.tdt",
-      "prefix": [
-        "400"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Mountain_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Mountain_02.tdt",
-      "prefix": [
-        "400"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillTall_Mountain_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Pit_01.tdt",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Pit_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Pit_02.tdt",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Pit_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Crevice_01.tdt",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Crevice_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Crevice_02.tdt",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Crevice_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Valley_01.tdt",
-      "prefix": [
-        "400"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Valley_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Valley_02.tdt",
-      "prefix": [
-        "400"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableCliff/UnwalkableCliff_FillLow_Valley_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Flotsam/Flotsam_large_fill.tgt",
       "tile_parent": null
     },
     {
@@ -1066,7 +582,7 @@
     "OuterBufferSize": null,
     "EdgePoints": null,
     "Decals": null,
-    "Overlays": null,
+    "Overlays": "overlays.toy",
     "RestrictedGTs": null,
     "EnvironmentPreload": null,
     "Critters": "critters.clt",
@@ -1074,16 +590,16 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "OverrideMonsterSpawns": "Outdoor"
   },
-  "node_count": 16,
+  "node_count": 11,
   "numbers": [
     0
   ],
   "nodes": [
     {
       "numbers": [
-        6,
-        0,
-        2
+        4,
+        2,
+        0
       ],
       "room": "map_boss",
       "strings": [],
@@ -1101,14 +617,12 @@
         "N",
         0
       ],
-      "x": 196,
-      "y": 242
+      "x": 219,
+      "y": 311
     },
     {
       "numbers": [
-        1,
-        8,
-        5
+        3
       ],
       "room": "entrance",
       "strings": [
@@ -1128,7 +642,7 @@
         "N",
         0
       ],
-      "x": 12,
+      "x": 35,
       "y": 35
     },
     {
@@ -1137,7 +651,7 @@
       ],
       "room": "end_st",
       "strings": [],
-      "transform": "R90",
+      "transform": "R180",
       "unknown": [
         100,
         0,
@@ -1152,7 +666,31 @@
         0
       ],
       "x": 12,
-      "y": 12
+      "y": 334
+    },
+    {
+      "numbers": [
+        0,
+        1
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 196,
+      "y": 334
     },
     {
       "numbers": [
@@ -1174,15 +712,15 @@
         "N",
         0
       ],
-      "x": 12,
-      "y": 265
+      "x": 311,
+      "y": 311
     },
     {
       "numbers": [
-        9,
+        4,
         3
       ],
-      "room": "",
+      "room": "checkpoint",
       "strings": [],
       "transform": "(best)",
       "unknown": [
@@ -1198,17 +736,16 @@
         "N",
         0
       ],
-      "x": 219,
+      "x": 242,
       "y": 35
     },
     {
       "numbers": [
-        5,
-        4
+        5
       ],
       "room": "",
       "strings": [],
-      "transform": "(any)",
+      "transform": "(best)",
       "unknown": [
         100,
         0,
@@ -1219,11 +756,58 @@
         0,
         0,
         0,
-        "N",
+        "V",
         0
       ],
-      "x": 58,
-      "y": 104
+      "x": 219,
+      "y": 288
+    },
+    {
+      "numbers": [
+        8,
+        5
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 12,
+      "y": 288
+    },
+    {
+      "numbers": [
+        6
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 311,
+      "y": 288
     },
     {
       "numbers": [
@@ -1232,7 +816,7 @@
       ],
       "room": "",
       "strings": [],
-      "transform": "(any)",
+      "transform": "(best)",
       "unknown": [
         100,
         0,
@@ -1243,69 +827,19 @@
         0,
         0,
         0,
-        "N",
+        "V",
         0
       ],
-      "x": 196,
-      "y": 173
+      "x": 311,
+      "y": 12
     },
     {
       "numbers": [
-        4,
-        7
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 58,
-      "y": 173
-    },
-    {
-      "numbers": [
-        11,
-        12,
+        7,
         8
       ],
       "room": "",
       "strings": [],
-      "transform": "I",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 81,
-      "y": 35
-    },
-    {
-      "numbers": [
-        9,
-        10,
-        17
-      ],
-      "room": "",
-      "strings": [],
       "transform": "(best)",
       "unknown": [
         100,
@@ -1317,157 +851,11 @@
         0,
         0,
         0,
-        "N",
+        "V",
         0
       ],
-      "x": 219,
-      "y": 104
-    },
-    {
-      "numbers": [
-        12,
-        15
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 81,
-      "y": 104
-    },
-    {
-      "numbers": [
-        3,
-        16,
-        11
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 150,
-      "y": 35
-    },
-    {
-      "numbers": [
-        13,
-        0
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 288,
-      "y": 242
-    },
-    {
-      "numbers": [
-        14,
-        10
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 288,
-      "y": 104
-    },
-    {
-      "numbers": [
-        14,
-        13
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 288,
-      "y": 173
-    },
-    {
-      "numbers": [
-        16,
-        17,
-        15
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 150,
-      "y": 104
+      "x": 12,
+      "y": 12
     }
   ],
   "room_set": [
@@ -1481,29 +869,11 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Unique/no_boss_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "no_boss",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
       "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Unique/entrance_01.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": "entrance",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Unique/rare_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "rare",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1537,8 +907,118 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Border/border_cc_01.arm",
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_cnr_mm.arm",
       "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_cnr_ms.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_cnr_mw.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_cnr_ss.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_cnr_sw.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_cnr_ww.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_st_mm.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_st_ms.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_st_mw.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_st_ss.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_st_sw.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/checkpoint/checkpoint_st_ww.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_mm_01.arm",
+      "prefix": [
+        "1000"
+      ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
@@ -1546,8 +1026,10 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Border/border_cv_01.arm",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_mm_02.arm",
+      "prefix": [
+        "1000"
+      ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
@@ -1555,17 +1037,384 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Border/border_end_01.arm",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_mm_03.arm",
+      "prefix": [
+        "1000"
+      ],
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "end",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Border/border_st_01.arm",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ms_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ms_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ms_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_mw_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_mw_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_mw_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ss_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ss_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ss_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_sw_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_sw_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_sw_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ww_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ww_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/cnr_ww_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_mm_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_mm_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_mm_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ms_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ms_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ms_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_mw_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_mw_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_mw_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ss_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ss_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ss_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_sw_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_sw_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_sw_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ww_01.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ww_02.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/st_ww_03.arm",
+      "prefix": [
+        "1000"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Cavern/open_01.arm",
+      "prefix": [
+        "1"
+      ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
@@ -1577,7 +1426,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "end_cc",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1586,7 +1435,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "end_cv",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1595,818 +1444,23 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/OceanCliff/oceancliff_end_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
       "room_tag": "end_st",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/OuterCliff/outercliff_cc_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/OuterCliff/outercliff_cv_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/OuterCliff/outercliff_end_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "end",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/OuterCliff/outercliff_st_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cc_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cc_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cc_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cv_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cv_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cv_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_st_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_st_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_st_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccms_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccms_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccms_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccmm_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccmm_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccmm_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccmw_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccmw_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccmw_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccss_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccss_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccss_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccsw_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccsw_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccsw_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccww_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_ccww_02.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvmm_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvmm_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvmm_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvms_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvms_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvms_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvmw_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvmw_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvmw_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvss_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvsw_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvsw_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvsw_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvww_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvww_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_cvww_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stms_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stms_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stms_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stmm_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stmm_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stmm_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stmw_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stmw_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stmw_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stss_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stss_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stss_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stsw_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stsw_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stsw_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stww_01.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stww_02.arm",
-      "prefix": [
-        "50"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/CliffEdge/cliffedge_stww_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/1x1_2open_st_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/1x1_4open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/1x1_4open_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_4open_v_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_4open_bend_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_4open_longcorner_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_4open_longx_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_5open_longx_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_10open_cv_01.arm",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_10open_c_01.arm",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_10open_c_02.arm",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Flotsam/Rooms/Inland/3x3_12open_01.arm",
-      "prefix": [
-        "200"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     }
   ],
   "size": [
-    16,
-    15
+    14,
+    18
   ],
   "strings": [
     "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/island_dune_sand.gt",
@@ -2502,12 +1556,152 @@
       }
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/Clifftop_BendOverlay_01.tdt",
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/CliffTop_CvMM_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_CvMM_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/UnwalkableLedge_CvMM_01.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_CvMM_01.tdt",
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": {
+        "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_CvMM_01.tdt",
+        "tile_parent": null,
+        "tile_tag": null,
+        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_CvMM_01.tgt"
+      }
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/UnwalkableLedge_StMM_01.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_StMM_01.tdt",
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": {
+        "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_StMM_01.tdt",
+        "tile_parent": null,
+        "tile_tag": null,
+        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_StMM_01.tgt"
+      }
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/UnwalkableLedge/UnwalkableLedge_hut_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_Walkable_CcSt_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/UnwalkableLedge/UnwalkableLedge_hut_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/UnwalkableLedge/UnwalkableLedge_hut_03.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/Clifftop_BendOverlay_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_BendOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/Clifftop_CcOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_CcOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/Clifftop_CvOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_CvOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/Clifftop_StOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_StOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/CliffTop_XMM_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_XMM_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/UnwalkableLedge_BendOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/Shipwrecks/UnwalkableLedge_BendOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/UnwalkableLedge_CcOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/Shipwrecks/UnwalkableLedge_CcOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/UnwalkableLedge_CvOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/Shipwrecks/UnwalkableLedge_CvOverlay_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Shipwrecks/UnwalkableLedge_StOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/Shipwrecks/UnwalkableLedge_StOverlay_01.tgt",
       "tile_parent": null
     },
     {
@@ -2538,15 +1732,6 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/Clifftop_CcOverlay_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_CcOverlay_01.tgt",
-      "tile_parent": null
-    },
-    {
       "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_CvMM_01.tdt",
       "prefix": null,
       "suffix": null,
@@ -2565,15 +1750,6 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/Clifftop_CvOverlay_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_CvOverlay_01.tgt",
-      "tile_parent": null
-    },
-    {
       "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_01.tdt",
       "prefix": null,
       "suffix": null,
@@ -2589,51 +1765,6 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_04.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_05.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_StMM_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/Clifftop_StOverlay_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/JourneysEnd/ExplodingDwelling_StOverlay_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_XMM_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_XMM_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_XMM_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/CliffTop/Shipwrecks/CliffTop_XMM_02.tgt",
       "tile_parent": null
     },
     {
@@ -2680,34 +1811,6 @@
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_CvMM_01.tgt",
       "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/JourneysEnd/LowerLedge_DuneCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneCv_01.tdt",
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneCv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": "door",
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneCv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/JourneysEnd/LowerLedge_DuneSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneSt_01.tdt",
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneSt_01.tdt",
-        "tile_parent": null,
-        "tile_tag": "door",
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneSt_01.tgt"
-      }
     },
     {
       "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/JourneysEnd/LowerLedge_StMM_01.tdt",
@@ -2827,6 +1930,20 @@
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_X_01.tgt",
       "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/LowerLedge/LowerLedge_DuneCv_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneCv_01.tdt",
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": {
+        "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneCv_01.tdt",
+        "tile_parent": null,
+        "tile_tag": "door",
+        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneCv_01.tgt"
+      }
     },
     {
       "file": "Metadata/Terrain/Maps/Flotsam/Tiles/OceanLedge/OceanLedge_CcMM_01.tdt",
@@ -3437,7 +2554,9 @@
     },
     {
       "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/JourneysEnd/UnwalkableLedge_CvMM_01.tdt",
-      "prefix": null,
+      "prefix": [
+        "2"
+      ],
       "suffix": null,
       "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_CvMM_01.tdt",
       "room_tag": null,
@@ -3460,7 +2579,9 @@
     },
     {
       "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/JourneysEnd/UnwalkableLedge_StMM_01.tdt",
-      "prefix": null,
+      "prefix": [
+        "2"
+      ],
       "suffix": null,
       "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_StMM_01.tdt",
       "room_tag": null,
@@ -3591,15 +2712,6 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_Walkable_CcSt_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_Walkable_CcSt_01.tgt",
-      "tile_parent": null
-    },
-    {
       "file": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_Walkable_StSt_01.tdt",
       "prefix": null,
       "suffix": null,
@@ -3625,6 +2737,20 @@
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/UnwalkableLedge/UnwalkableLedge_XMM_01.tgt",
       "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/UnwalkableLedge/LowerLedge_DuneSt_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneSt_01.tdt",
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": {
+        "file": "Metadata/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneSt_01.tdt",
+        "tile_parent": null,
+        "tile_tag": "door",
+        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/LowerLedge/LowerLedge_DuneSt_01.tgt"
+      }
     },
     {
       "file": "Metadata/Terrain/Islands/Tiles/Island/WalkableCliff/WalkableCliff_CcMM_01.tdt",
@@ -3819,6 +2945,69 @@
         "tile_tag": null,
         "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/WalkableCliffOcean/WalkableCliffOcean_XMM_01.tgt"
       }
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/Cv_to_LowerLedge_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/Cv_to_LowerLedge_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/Cv_to_LowerLedge_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/Cv_to_LowerLedge_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/Slope_UnwalkableLedge_UnwalkableCliff_CvCv_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/Slope_UnwalkableLedge_UnwalkableCliff_CvCv_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/St_to_LowerLedge_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/St_to_LowerLedge_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/St_to_LowerLedge_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/St_to_LowerLedge_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/Cc_to_LowerLedge_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/Cc_to_LowerLedge_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Flotsam/Tiles/Slope/Cc_to_LowerLedge_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Island/Slope/Blank/Cc_to_LowerLedge_01.tgt",
+      "tile_parent": null
     }
   ],
   "version": 25,

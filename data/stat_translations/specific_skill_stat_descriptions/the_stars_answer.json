@@ -1,25 +1,6 @@
 [
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Cannot be cast if you have less than {0} Mana\nCannot be cast if already active",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "mana_required_to_activate_skill"
     ],
@@ -36,48 +17,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Targeting radius is {0} metre",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Targeting radius is {0} metres",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_base_area_of_effect_radius"
     ],
@@ -94,66 +34,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "Starfall [Trigger] interval@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[Trigger|Triggers] Starfall every second, targeting enemies if able",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Trigger|Triggers] Starfall every {0} seconds, targeting enemies if able",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "walking_calamity_spawn_meteor_every_ms"
     ],
@@ -170,58 +51,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "#"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "[Trigger] frequency per extra enemy in radius (max)@{0}% ({1}%)",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          },
-          {
-            "min": 1,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#",
-          "#"
-        ],
-        "index_handlers": [
-          [],
-          []
-        ],
-        "string": "{0}% increased Starfall [Trigger] frequency per enemy in radius after the first, up to a maximum of {1}%",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "walking_calamity_meteor_frequency_+%_per_enemy_in_walking_calamity_radius",
       "walking_calamity_meteor_frequency_+%_cap"
@@ -239,62 +69,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Starfall [Trigger|Triggers] required per large star@{0}",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "+#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "{0} Starfall [Trigger|Triggers] required per large star",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 2,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Starfall creates a large star every {0} times [Trigger|Triggered]",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "walking_calamity_large_meteor_every"
     ],
@@ -311,28 +86,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Targeting radius@{0}m",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_area_of_effect_radius"
     ],
@@ -349,68 +103,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "Large star retarget interval@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "Cannot [Trigger] Starfall for more than one large star per target every {0} second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "Starfall cannot cannot target the same enemy with large stars more than once every {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "walking_calamity_large_meteor_same_target_prevention_duration_ms"
     ],

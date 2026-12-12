@@ -21,18 +21,18 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Blank.tdt",
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_Blank_01.tdt",
       "prefix": [
-        "5"
+        "1"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_Blank_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "BlackInsideWall",
+      "file": "BlackInsideWallFade",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -41,14 +41,14 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/blackinsidewall_generic.tdt",
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_InsideWall_01.tdt",
       "prefix": [
         "1"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/blackinsidewall_generic.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_InsideWall_01.tgt",
       "tile_parent": null
     },
     {
@@ -183,22 +183,27 @@
   ],
   "tile_set": [
     {
-      "file": "Metadata/Terrain/Blank.tdt",
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_Blank_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_Blank_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/forced_blank.tdt",
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ForcedBlank.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "forcedblank",
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/ForcedBlank.tgt",
-      "tile_parent": null
+      "tile_tgt": null,
+      "tile_parent": {
+        "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_Blank_01.tdt",
+        "tile_parent": null,
+        "tile_tag": null,
+        "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_Blank_01.tgt"
+      }
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Features/AbyssBridge_01.tdt",
@@ -273,6 +278,15 @@
       "tile_parent": null
     },
     {
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/BridgeWall_Cc_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/BridgeWall_Cc_02.tgt",
+      "tile_parent": null
+    },
+    {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/BridgeWall_Cc_Door_01.tdt",
       "prefix": null,
       "suffix": null,
@@ -312,7 +326,7 @@
       "file": "Metadata/Terrain/Maps/Karst/Tiles/BridgeWall_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "narrow",
+      "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Maps/Karst/BridgeWall_Cv_01.tgt",
       "tile_parent": null
@@ -378,6 +392,15 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Maps/Karst/BridgeWall_St_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/BridgeWall_St_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/BridgeWall_St_02.tgt",
       "tile_parent": null
     },
     {
@@ -546,57 +569,37 @@
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Cc_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Cc_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Cc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Cc_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Cc_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Chest_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Chest_01.tdt",
+      "tile_tag": "chest",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Chest_01.tdt",
-        "tile_parent": null,
-        "tile_tag": "chest",
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Chest_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Chest_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Chest_02.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Chest_02.tdt",
+      "tile_tag": "chest",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Chest_02.tdt",
-        "tile_parent": null,
-        "tile_tag": "chest",
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Chest_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Chest_02.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Cv_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Cv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Cv_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Cv_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Cv_LedgeAbyss_01.tdt",
@@ -622,13 +625,8 @@
       "suffix": null,
       "tile_tag": "figure",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_02.tdt",
@@ -636,69 +634,44 @@
       "suffix": null,
       "tile_tag": "figure",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_02.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_03.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_03.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_03.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_03.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_04.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_04.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_04.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_04.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_04.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_05.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_05.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_05.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_05.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_05.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_06.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_06.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_06.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_06.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_06.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_07.tdt",
@@ -706,13 +679,8 @@
       "suffix": null,
       "tile_tag": "figure",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_07.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_07.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_07.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_08.tdt",
@@ -720,13 +688,8 @@
       "suffix": null,
       "tile_tag": "nodes",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_08.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_08.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_08.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_DownscreenAntichest.tdt",
@@ -734,18 +697,8 @@
       "suffix": null,
       "tile_tag": "chest",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_12_DownscreenAntichest.tdt",
-        "tile_parent": {
-          "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_St_12.tdt",
-          "tile_parent": null,
-          "tile_tag": null,
-          "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_St_12.tgt"
-        },
-        "tile_tag": "chest",
-        "tile_tgt": null
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_St_12.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_St_LedgeAbyss_01.tdt",
@@ -760,169 +713,127 @@
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Thin_CvCr_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Thin_CvCr_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Thin_CvCr_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Thin_CvCr_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Thin_CvCr_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Thin_CvSt_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Thin_CvSt_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Thin_CvSt_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Thin_CvSt_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Thin_CvSt_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_Thin_StSt_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Thin_StSt_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_Thin_StSt_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_Thin_StSt_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_Thin_StSt_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThickWall_X_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_X_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThickWall_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThickWall/Precursor_LowThickWall_X_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThickWall_X_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_Cr_01.tdt",
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_Cnr_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Cr_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Cr_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_Cr_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_Cnr_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_Door_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Door_01.tdt",
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Door_01.tdt",
-        "tile_parent": null,
-        "tile_tag": "door",
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_Door_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_Door_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_End_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_End_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_End_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_End_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_End_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_Quad_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Quad_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Quad_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_Quad_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_Quad_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_St_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_St_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_St_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_St_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_St_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_St_02.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_St_02.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_St_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_St_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_St_02.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_St_03.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_St_03.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_St_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_St_03.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_St_03.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_St_04.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_St_04.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_St_05.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_St_05.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Maps/Karst/Tiles/Interior/KarstInterior_ThinWall_Tri_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Tri_01.tdt",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/Precursor/LowWall/Precursor_LowThinWall_Tri_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/Precursor/LowThinWall/Precursor_LowThinWall_Tri_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Maps/Karst/KarstInterior_ThinWall_Tri_01.tgt",
+      "tile_parent": null
     }
   ],
   "version": 25,

@@ -3,11 +3,11 @@
     "Default%": null,
     "MasterFile": "Metadata/Terrain/Gallows/Act1/1_4/master.tsi"
   },
-  "edge_count": 10,
+  "edge_count": 11,
   "edge_types": {
     "Metadata/Terrain/Woods/Woods/woods.et": {
       "id": "Woods",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     "Metadata/Terrain/Woods/Woods_WideRiver/woods_wideriver.et": {
       "id": "Woods_WoodsWideRiver",
@@ -44,7 +44,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 4,
@@ -74,7 +74,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 3,
@@ -104,7 +104,7 @@
         0
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 10,
@@ -137,7 +137,7 @@
       "color": "#FF1919FF"
     },
     {
-      "from": 0,
+      "from": 23,
       "to": 1,
       "path": [],
       "unknown": [
@@ -149,7 +149,7 @@
         90
       ],
       "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
-      "color": "#b3cf17"
+      "color": "#ffb3cf17"
     },
     {
       "from": 11,
@@ -180,6 +180,21 @@
       ],
       "edge_type": "Metadata/Terrain/Woods/RedvaleRiver/wideriver_redvaleriver_virtual.et",
       "color": "#FF1919FF"
+    },
+    {
+      "from": 0,
+      "to": 23,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Woods/Woods/woods.et",
+        15,
+        90
+      ],
+      "edge_type": "Metadata/Terrain/Woods/Woods/woods.et",
+      "color": "#ffb3cf17"
     }
   ],
   "fill_tiles": [
@@ -1090,12 +1105,12 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "RoofFadeMode": "BoundingBox"
   },
-  "node_count": 18,
+  "node_count": 26,
   "numbers": null,
   "nodes": [
     {
       "numbers": [
-        7,
+        10,
         4
       ],
       "room": "",
@@ -1114,8 +1129,8 @@
         1,
         1
       ],
-      "x": 38,
-      "y": 448
+      "x": 127,
+      "y": 748
     },
     {
       "numbers": [
@@ -1165,8 +1180,8 @@
         1,
         1
       ],
-      "x": 1162,
-      "y": 1576
+      "x": 1024,
+      "y": 1553
     },
     {
       "numbers": [
@@ -1478,8 +1493,8 @@
         1,
         1
       ],
-      "x": 242,
-      "y": 863
+      "x": 311,
+      "y": 932
     },
     {
       "numbers": [],
@@ -1524,7 +1539,178 @@
         1,
         1
       ],
-      "x": 1185,
+      "x": 1070,
+      "y": 1001
+    },
+    {
+      "numbers": [],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 794,
+      "y": 1392
+    },
+    {
+      "numbers": [],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 1323,
+      "y": 1185
+    },
+    {
+      "numbers": [],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 1277,
+      "y": 656
+    },
+    {
+      "numbers": [],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 679,
+      "y": 426
+    },
+    {
+      "numbers": [],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "x": 311,
+      "y": 587
+    },
+    {
+      "numbers": [
+        7,
+        10
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "x": 380,
+      "y": 311
+    },
+    {
+      "numbers": [],
+      "room": "dead_scout",
+      "strings": [],
+      "transform": "I",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "x": 748,
+      "y": 909
+    },
+    {
+      "numbers": [],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "x": 288,
       "y": 1047
     }
   ],
@@ -1710,6 +1896,17 @@
       ],
       "tile_tag": null,
       "room_tag": "soultree",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_4/Rooms/dead_scout_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "dead_scout",
       "tile_tgt": null,
       "tile_parent": null
     }

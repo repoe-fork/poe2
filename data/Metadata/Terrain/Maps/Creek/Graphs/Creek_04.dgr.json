@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Creek/master.tsi"
   },
-  "edge_count": 7,
+  "edge_count": 9,
   "edge_types": {
     "Metadata/Terrain/Woods/Rockpile/woods_rockpile_facingvirtual.et": {
       "id": "WoodsRockpileFacingVirtual",
@@ -24,7 +24,7 @@
   },
   "edges": [
     {
-      "from": 0,
+      "from": 9,
       "to": 1,
       "path": [],
       "unknown": [
@@ -48,7 +48,7 @@
       "color": null
     },
     {
-      "from": 1,
+      "from": 10,
       "to": 2,
       "path": [],
       "unknown": [
@@ -195,6 +195,54 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 0,
+      "to": 9,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Woods/Rockpile/woods_rockpile_facingvirtual.et",
+        0,
+        50,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        50,
+        "",
+        0,
+        0,
+        "I",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Woods/Rockpile/woods_rockpile_facingvirtual.et",
+      "color": null
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Woods/Rockpile/woods_rockpile_facingvirtual.et",
+        0,
+        50,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        50,
+        "",
+        0,
+        0,
+        "I",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Woods/Rockpile/woods_rockpile_facingvirtual.et",
+      "color": null
     }
   ],
   "fill_tiles": [
@@ -1195,14 +1243,14 @@
     "OverrideSpawns": "Outdoor",
     "DefaultKillZone": null
   },
-  "node_count": 9,
+  "node_count": 11,
   "numbers": [
     0
   ],
   "nodes": [
     {
       "numbers": [
-        0
+        7
       ],
       "room": "stream_start",
       "strings": [
@@ -1228,7 +1276,7 @@
     {
       "numbers": [
         0,
-        1
+        8
       ],
       "room": "checkpoint",
       "strings": [],
@@ -1413,6 +1461,54 @@
       ],
       "x": 35,
       "y": 150
+    },
+    {
+      "numbers": [
+        7,
+        0
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 35,
+      "y": 58
+    },
+    {
+      "numbers": [
+        1,
+        8
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 58,
+      "y": 81
     }
   ],
   "room_set": [

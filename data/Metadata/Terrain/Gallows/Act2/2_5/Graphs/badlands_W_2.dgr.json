@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act2/2_5/master.tsi"
   },
-  "edge_count": 23,
+  "edge_count": 27,
   "edge_types": {
     "Metadata/Terrain/Desert/Badlands/bones_edge.et": {
       "id": "BonesEdge",
@@ -20,11 +20,15 @@
     "Metadata/Terrain/Gallows/Act2/2_5/Rooms/AbyssTrail/AbyssTrail.et": {
       "id": "AbyssTrail",
       "color": null
+    },
+    "Metadata/Terrain/Tools/void.et": {
+      "id": "void",
+      "color": "#FF141414"
     }
   },
   "edges": [
     {
-      "from": 3,
+      "from": 24,
       "to": 1,
       "path": [],
       "unknown": [
@@ -574,6 +578,102 @@
       ],
       "edge_type": "Metadata/Terrain/Gallows/Act2/2_5/Rooms/AbyssTrail/AbyssTrail.et",
       "color": null
+    },
+    {
+      "from": 3,
+      "to": 24,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Desert/Badlands/bones_edge.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "I",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Desert/Badlands/bones_edge.et",
+      "color": "#FFFFFFAA"
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 26,
+      "to": 27,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 28,
+      "to": 29,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -850,7 +950,7 @@
     "OverrideSpawns": "Outdoor",
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 24,
+  "node_count": 30,
   "numbers": [
     0
   ],
@@ -882,7 +982,7 @@
         0
       ],
       "x": 12,
-      "y": 104
+      "y": 127
     },
     {
       "numbers": [
@@ -906,7 +1006,7 @@
         0
       ],
       "x": 104,
-      "y": 196
+      "y": 219
     },
     {
       "numbers": [
@@ -930,12 +1030,12 @@
         0
       ],
       "x": 242,
-      "y": 150
+      "y": 173
     },
     {
       "numbers": [
         4,
-        0
+        23
       ],
       "room": "",
       "strings": [],
@@ -954,7 +1054,7 @@
         0
       ],
       "x": 196,
-      "y": 196
+      "y": 219
     },
     {
       "numbers": [
@@ -979,7 +1079,7 @@
         0
       ],
       "x": 104,
-      "y": 104
+      "y": 127
     },
     {
       "numbers": [
@@ -989,7 +1089,7 @@
       "strings": [
         "entrance3"
       ],
-      "transform": "R180",
+      "transform": "R90",
       "unknown": [
         100,
         0,
@@ -1003,7 +1103,7 @@
         "N",
         0
       ],
-      "x": 196,
+      "x": 127,
       "y": 12
     },
     {
@@ -1031,7 +1131,7 @@
         0
       ],
       "x": 104,
-      "y": 58
+      "y": 81
     },
     {
       "numbers": [
@@ -1055,7 +1155,7 @@
         0
       ],
       "x": 81,
-      "y": 58
+      "y": 81
     },
     {
       "numbers": [
@@ -1080,7 +1180,7 @@
         0
       ],
       "x": 196,
-      "y": 81
+      "y": 104
     },
     {
       "numbers": [
@@ -1103,8 +1203,8 @@
         "N",
         0
       ],
-      "x": 219,
-      "y": 58
+      "x": 196,
+      "y": 35
     },
     {
       "numbers": [
@@ -1128,7 +1228,7 @@
         0
       ],
       "x": 127,
-      "y": 104
+      "y": 127
     },
     {
       "numbers": [
@@ -1152,7 +1252,7 @@
         0
       ],
       "x": 196,
-      "y": 58
+      "y": 81
     },
     {
       "numbers": [
@@ -1176,7 +1276,7 @@
         0
       ],
       "x": 196,
-      "y": 150
+      "y": 173
     },
     {
       "numbers": [
@@ -1201,7 +1301,7 @@
         0
       ],
       "x": 127,
-      "y": 150
+      "y": 173
     },
     {
       "numbers": [
@@ -1225,7 +1325,7 @@
         0
       ],
       "x": 104,
-      "y": 150
+      "y": 173
     },
     {
       "numbers": [],
@@ -1249,7 +1349,7 @@
         0
       ],
       "x": 150,
-      "y": 173
+      "y": 196
     },
     {
       "numbers": [],
@@ -1273,7 +1373,7 @@
         0
       ],
       "x": 127,
-      "y": 173
+      "y": 196
     },
     {
       "numbers": [
@@ -1297,7 +1397,7 @@
         0
       ],
       "x": 196,
-      "y": 104
+      "y": 127
     },
     {
       "numbers": [
@@ -1321,7 +1421,7 @@
         0
       ],
       "x": 81,
-      "y": 150
+      "y": 173
     },
     {
       "numbers": [
@@ -1345,7 +1445,7 @@
         0
       ],
       "x": 35,
-      "y": 81
+      "y": 104
     },
     {
       "numbers": [
@@ -1369,7 +1469,7 @@
         0
       ],
       "x": 242,
-      "y": 81
+      "y": 104
     },
     {
       "numbers": [
@@ -1393,7 +1493,7 @@
         0
       ],
       "x": 242,
-      "y": 104
+      "y": 127
     },
     {
       "numbers": [
@@ -1417,7 +1517,7 @@
         0
       ],
       "x": 81,
-      "y": 81
+      "y": 104
     },
     {
       "numbers": [
@@ -1440,7 +1540,147 @@
         0
       ],
       "x": 81,
-      "y": 127
+      "y": 150
+    },
+    {
+      "numbers": [
+        23,
+        0
+      ],
+      "room": "og",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 150,
+      "y": 219
+    },
+    {
+      "numbers": [
+        24
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 265,
+      "y": 104
+    },
+    {
+      "numbers": [
+        25,
+        24
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 288,
+      "y": 104
+    },
+    {
+      "numbers": [
+        25
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 288,
+      "y": 81
+    },
+    {
+      "numbers": [
+        26
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 150,
+      "y": 58
+    },
+    {
+      "numbers": [
+        26
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 104,
+      "y": 58
     }
   ],
   "room_set": [
@@ -1989,7 +2229,7 @@
   ],
   "size": [
     13,
-    9
+    12
   ],
   "strings": [
     "",

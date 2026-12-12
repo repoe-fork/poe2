@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/WaywardIsle/master.tsi"
   },
-  "edge_count": 17,
+  "edge_count": 18,
   "edge_types": {
     "Metadata/Terrain/Gallows/Act4/4_2_1/Rooms/island_shoreline.et": {
       "id": "IslandShoreline",
@@ -72,7 +72,7 @@
       "color": "#ff666596"
     },
     {
-      "from": 12,
+      "from": 16,
       "to": 4,
       "path": [],
       "unknown": [
@@ -410,6 +410,30 @@
     {
       "from": 2,
       "to": 15,
+      "path": [],
+      "unknown": [
+        100,
+        1,
+        1,
+        "Metadata/Terrain/Gallows/Act4/4_2_1/Rooms/island_shoreline.et",
+        0,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        "",
+        0,
+        0,
+        "I",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Gallows/Act4/4_2_1/Rooms/island_shoreline.et",
+      "color": "#ffe4cf92"
+    },
+    {
+      "from": 12,
+      "to": 16,
       "path": [],
       "unknown": [
         100,
@@ -916,9 +940,10 @@
     "Critters": "critters.clt",
     "FileGroups": null,
     "TileMaterialOverrides": "material_overrides.tmo",
-    "OverrideSpawns": "Outdoor"
+    "OverrideSpawns": "Outdoor",
+    "ClientTileActivationDistanceUpscreen": null
   },
-  "node_count": 16,
+  "node_count": 17,
   "numbers": [
     0
   ],
@@ -1217,7 +1242,7 @@
     },
     {
       "numbers": [
-        2,
+        17,
         13
       ],
       "room": "",
@@ -1310,6 +1335,30 @@
       ],
       "x": 357,
       "y": 35
+    },
+    {
+      "numbers": [
+        2,
+        17
+      ],
+      "room": "checkpoint4",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 127,
+      "y": 81
     }
   ],
   "room_set": [
@@ -1400,6 +1449,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "checkpoint3",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/WaywardIsle/Rooms/Unique/checkpoint_shoreline_st_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint4",
       "tile_tgt": null,
       "tile_parent": null
     },

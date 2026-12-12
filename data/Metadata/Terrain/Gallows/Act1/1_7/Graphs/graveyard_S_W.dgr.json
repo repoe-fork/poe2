@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act1/1_7/master.tsi"
   },
-  "edge_count": 18,
+  "edge_count": 20,
   "edge_types": {
     "Metadata/Terrain/Woods/Graveyard/Roomkeys/RK_thick.et": {
       "id": "RK_Thick",
@@ -19,11 +19,15 @@
     },
     "Metadata/Terrain/Woods/Graveyard/Roomkeys/RK_graveyard_walkways.et": {
       "id": "RK_GraveyardWalkways",
-      "color": "#FF666666"
+      "color": "#ffffe400"
     },
     "Metadata/Terrain/Woods/Graveyard/Roomkeys/RK_gravestones_walkways.et": {
       "id": "RK_GravestonesWalkways",
       "color": "#FFFF6030"
+    },
+    "Metadata/Terrain/Tools/void.et": {
+      "id": "void",
+      "color": "#FF141414"
     }
   },
   "edges": [
@@ -121,7 +125,7 @@
         1
       ],
       "edge_type": "Metadata/Terrain/Woods/Graveyard/Roomkeys/RK_graveyard_walkways.et",
-      "color": "#FF666666"
+      "color": "#ffffe400"
     },
     {
       "from": 15,
@@ -241,7 +245,7 @@
         1
       ],
       "edge_type": "Metadata/Terrain/Woods/Graveyard/Roomkeys/RK_graveyard_walkways.et",
-      "color": "#FF666666"
+      "color": "#ffffe400"
     },
     {
       "from": 7,
@@ -458,6 +462,54 @@
       ],
       "edge_type": "Metadata/Terrain/Woods/Graveyard/Roomkeys/RK_gravestones_thickwall.et",
       "color": "#FF884020"
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -1070,7 +1122,7 @@
     "FileGroups": "filegroups.fgp",
     "OverrideMonsterSpawns": "Outdoor"
   },
-  "node_count": 19,
+  "node_count": 25,
   "numbers": [
     0
   ],
@@ -1100,8 +1152,8 @@
         "N",
         0
       ],
-      "x": 104,
-      "y": 104
+      "x": 127,
+      "y": 150
     },
     {
       "numbers": [
@@ -1128,8 +1180,8 @@
         "N",
         0
       ],
-      "x": 150,
-      "y": 58
+      "x": 173,
+      "y": 104
     },
     {
       "numbers": [
@@ -1153,8 +1205,8 @@
         "N",
         0
       ],
-      "x": 104,
-      "y": 150
+      "x": 127,
+      "y": 196
     },
     {
       "numbers": [
@@ -1178,8 +1230,8 @@
         "N",
         0
       ],
-      "x": 104,
-      "y": 35
+      "x": 127,
+      "y": 81
     },
     {
       "numbers": [
@@ -1202,8 +1254,8 @@
         "N",
         0
       ],
-      "x": 81,
-      "y": 35
+      "x": 104,
+      "y": 81
     },
     {
       "numbers": [
@@ -1231,8 +1283,8 @@
         "N",
         0
       ],
-      "x": 150,
-      "y": 150
+      "x": 173,
+      "y": 196
     },
     {
       "numbers": [
@@ -1255,8 +1307,8 @@
         "N",
         0
       ],
-      "x": 150,
-      "y": 104
+      "x": 173,
+      "y": 150
     },
     {
       "numbers": [
@@ -1279,8 +1331,8 @@
         "N",
         0
       ],
-      "x": 265,
-      "y": 12
+      "x": 288,
+      "y": 58
     },
     {
       "numbers": [
@@ -1303,8 +1355,8 @@
         "N",
         0
       ],
-      "x": 265,
-      "y": 58
+      "x": 288,
+      "y": 104
     },
     {
       "numbers": [
@@ -1327,8 +1379,8 @@
         "N",
         0
       ],
-      "x": 219,
-      "y": 12
+      "x": 242,
+      "y": 58
     },
     {
       "numbers": [
@@ -1351,8 +1403,8 @@
         "N",
         0
       ],
-      "x": 81,
-      "y": 173
+      "x": 104,
+      "y": 219
     },
     {
       "numbers": [
@@ -1380,8 +1432,8 @@
         "N",
         0
       ],
-      "x": 150,
-      "y": 35
+      "x": 173,
+      "y": 58
     },
     {
       "numbers": [
@@ -1409,129 +1461,7 @@
         "N",
         0
       ],
-      "x": 104,
-      "y": 58
-    },
-    {
-      "numbers": [],
-      "room": "entrance_mausoleum",
-      "strings": [
-        "unique5",
-        "entrance2",
-        "entrance4",
-        "killzone=4"
-      ],
-      "transform": "I",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 196,
-      "y": 127
-    },
-    {
-      "numbers": [
-        13,
-        15
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 242,
-      "y": 127
-    },
-    {
-      "numbers": [
-        14,
-        4
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 104,
-      "y": 173
-    },
-    {
-      "numbers": [
-        15,
-        6
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 196,
-      "y": 150
-    },
-    {
-      "numbers": [
-        17,
-        16
-      ],
-      "room": "arena",
-      "strings": [],
-      "transform": "R90",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 12,
+      "x": 127,
       "y": 104
     },
     {
@@ -1557,8 +1487,267 @@
         "N",
         0
       ],
-      "x": 242,
-      "y": 35
+      "x": 219,
+      "y": 173
+    },
+    {
+      "numbers": [
+        13,
+        15
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(any)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 265,
+      "y": 173
+    },
+    {
+      "numbers": [
+        14,
+        4
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(any)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 127,
+      "y": 219
+    },
+    {
+      "numbers": [
+        15,
+        6
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(any)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 219,
+      "y": 196
+    },
+    {
+      "numbers": [
+        17,
+        16
+      ],
+      "room": "arena",
+      "strings": [],
+      "transform": "R90",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 35,
+      "y": 150
+    },
+    {
+      "numbers": [],
+      "room": "entrance_mausoleum",
+      "strings": [
+        "unique5",
+        "entrance2",
+        "entrance4",
+        "killzone=4"
+      ],
+      "transform": "I",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 265,
+      "y": 81
+    },
+    {
+      "numbers": [],
+      "room": "shadow_crypt",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 12,
+      "y": 12
+    },
+    {
+      "numbers": [
+        18
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 81,
+      "y": 12
+    },
+    {
+      "numbers": [
+        18,
+        19
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 81,
+      "y": 81
+    },
+    {
+      "numbers": [
+        19
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 12,
+      "y": 81
+    },
+    {
+      "numbers": [],
+      "room": "soldier_grave_landmark",
+      "strings": [
+        "shuffle1"
+      ],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 150,
+      "y": 127
+    },
+    {
+      "numbers": [],
+      "room": "secret_entrance_landmark",
+      "strings": [
+        "shuffle1"
+      ],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 265,
+      "y": 127
     }
   ],
   "room_set": [
@@ -1590,6 +1779,53 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "special",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/landmark_02.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/grave_secret_1.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/grave_secret_2.arm",
+      "prefix": null,
+      "suffix": [
+        "I",
+        "R270",
+        "FI",
+        "FR270"
+      ],
+      "tile_tag": null,
+      "room_tag": "secret_entrance_landmark",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/shadow_crypt_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "shadow_crypt",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -2025,24 +2261,6 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/grave_secret_1.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "grave_secret",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/grave_secret_2.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "grave_secret",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
       "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/gravestone_cv_mission.arm",
       "prefix": null,
       "suffix": null,
@@ -2147,6 +2365,17 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act1/1_7/Rooms/Unique/soldier_grave.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "soldier_grave_landmark",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -3034,8 +3263,8 @@
     }
   ],
   "size": [
-    12,
-    9
+    14,
+    11
   ],
   "strings": [
     "",
@@ -3200,6 +3429,33 @@
       "tile_tag": "bossgate",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Woods/Tiles/Graveyard/walkway_St_thinwall_BossGate_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Woods/Graveyard/Feature/crypt_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "crypt_transition",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Woods/Tiles/Graveyard/Transitions/crypt_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Woods/Graveyard/Feature/shadow_crypt_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "shadow_crypt_02",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/IncaDungeon/dungeon_blackness_v01_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Tombs/ThickWall/Fill_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_Cc_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_St_09.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_St_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_St_10.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_Cv_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/Pillars/Pillar_03.tgt;Art/Models/Terrain/Woods/Tiles/Manor/Blank_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/AreaTransitions/mausoleum_to_graveyard_01_nolight.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_St_11.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/Thick_St_12.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickThin/Thick_Cv_Thin_Cc_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThinWall/Thin_End_02.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThinWall/Thin_End_01.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/Features/Unique03NoLight_03.tgt;Art/Models/Terrain/Woods/Tiles/GraveyardDungeons/Mausoleum/ThickWall/ThickLight_Cv_03.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Woods/Graveyard/Feature/AccessibleFence_KnightGrave_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "knight_grave",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Woods/Tiles/Graveyard/WalkwayTrims/AccessibleFence_01.tgt",
       "tile_parent": null
     },
     {

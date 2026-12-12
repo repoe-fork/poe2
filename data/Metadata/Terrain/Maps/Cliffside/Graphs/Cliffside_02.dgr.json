@@ -7,51 +7,51 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Cliffside/master.tsi"
   },
-  "edge_count": 38,
+  "edge_count": 6,
   "edge_types": {
-    "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et": {
-      "id": "TwilightOceanCliffs",
-      "color": "#FF5B5969"
-    },
-    "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et": {
-      "id": "TwilightBuildingOceanCliffs",
-      "color": null
-    },
-    "Metadata/Terrain/Dungeon/rooms.et": {
-      "id": "rooms",
-      "color": "#FF5A5A5A"
-    },
-    "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et": {
-      "id": "TwilightRavine",
-      "color": "#FF92ACE2"
-    },
-    "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et": {
-      "id": "TwilightBuildingFillEdge",
-      "color": null
+    "Metadata/Terrain/Maps/Cliffside/Graphs/Cliffside_Rooms.et": {
+      "id": "CliffsideRooms",
+      "color": "#FF6B649F"
     },
     "Metadata/Terrain/Tools/void.et": {
       "id": "void",
       "color": "#FF141414"
-    },
-    "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et": {
-      "id": "TwilightCliffsidePath",
-      "color": "#FF6B649F"
-    },
-    "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et": {
-      "id": "TwilightGorgePath",
-      "color": "#FF9F8664"
     }
   },
   "edges": [
     {
-      "from": 25,
+      "from": 2,
+      "to": 1,
+      "path": [],
+      "unknown": [
+        100,
+        1,
+        0,
+        "Metadata/Terrain/Maps/Cliffside/Graphs/Cliffside_Rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Maps/Cliffside/Graphs/Cliffside_Rooms.et",
+      "color": "#FF6B649F"
+    },
+    {
+      "from": 0,
       "to": 2,
       "path": [],
       "unknown": [
         100,
         1,
         0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
+        "Metadata/Terrain/Maps/Cliffside/Graphs/Cliffside_Rooms.et",
         0,
         0,
         0,
@@ -60,190 +60,22 @@
         "",
         0,
         0,
-        "I",
+        "P",
         "N",
-        0
+        1
       ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-      "color": "#FF5B5969"
+      "edge_type": "Metadata/Terrain/Maps/Cliffside/Graphs/Cliffside_Rooms.et",
+      "color": "#FF6B649F"
     },
     {
-      "from": 20,
+      "from": 3,
       "to": 4,
       "path": [],
       "unknown": [
         100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
         0,
         0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-      "color": null
-    },
-    {
-      "from": 4,
-      "to": 7,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        100,
-        1,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 22,
-      "to": 5,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        0
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-      "color": "#FF92ACE2"
-    },
-    {
-      "from": 21,
-      "to": 5,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        0
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-      "color": "#FF92ACE2"
-    },
-    {
-      "from": 1,
-      "to": 10,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-      "color": null
-    },
-    {
-      "from": 28,
-      "to": 12,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-      "color": "#FF5B5969"
-    },
-    {
-      "from": 31,
-      "to": 0,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        50,
-        0,
-        "",
-        75,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 17,
-      "to": 12,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
+        "Metadata/Terrain/Tools/void.et",
         0,
         0,
         0,
@@ -253,111 +85,15 @@
         0,
         0,
         "P",
-        "N",
+        "V",
         1
       ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     },
     {
-      "from": 13,
-      "to": 14,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 14,
-      "to": 10,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 37,
-      "to": 15,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 16,
-      "to": 17,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 18,
-      "to": 19,
+      "from": 5,
+      "to": 6,
       "path": [],
       "unknown": [
         100,
@@ -378,250 +114,10 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
-    },
-    {
-      "from": 12,
-      "to": 20,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-      "color": null
-    },
-    {
-      "from": 8,
-      "to": 22,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        0
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-      "color": "#FF92ACE2"
-    },
-    {
-      "from": 9,
-      "to": 21,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        0
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_ravine.et",
-      "color": "#FF92ACE2"
-    },
-    {
-      "from": 39,
-      "to": 24,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Tools/void.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "V",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Tools/void.et",
-      "color": "#FF141414"
-    },
-    {
-      "from": 10,
-      "to": 25,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        0
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-      "color": "#FF5B5969"
-    },
-    {
-      "from": 0,
-      "to": 26,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_ocean_cliffs.et",
-      "color": null
     },
     {
       "from": 3,
-      "to": 28,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/twilight_ocean_cliffs.et",
-      "color": "#FF5B5969"
-    },
-    {
-      "from": 29,
-      "to": 30,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Tools/void.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "V",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Tools/void.et",
-      "color": "#FF141414"
-    },
-    {
-      "from": 33,
-      "to": 11,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et",
-      "color": "#FF6B649F"
-    },
-    {
-      "from": 11,
-      "to": 0,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et",
-      "color": "#FF6B649F"
-    },
-    {
-      "from": 38,
-      "to": 27,
+      "to": 7,
       "path": [],
       "unknown": [
         100,
@@ -645,295 +141,7 @@
     },
     {
       "from": 7,
-      "to": 31,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Dungeon/rooms.et",
-        0,
-        50,
-        0,
-        "",
-        75,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
-    },
-    {
-      "from": 1,
-      "to": 33,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_cliffside_path.et",
-      "color": "#FF6B649F"
-    },
-    {
-      "from": 34,
-      "to": 14,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et",
-      "color": "#FF9F8664"
-    },
-    {
-      "from": 5,
-      "to": 34,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et",
-      "color": "#FF9F8664"
-    },
-    {
-      "from": 5,
-      "to": 6,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Gallows/Act4/4_8b/Rooms/twilight_gorge_path.et",
-      "color": "#FF9F8664"
-    },
-    {
-      "from": 13,
-      "to": 35,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 0,
-      "to": 36,
-      "path": [],
-      "unknown": [
-        100,
-        1,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "I",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 16,
-      "to": 36,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 37,
-      "to": 35,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "N",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/twilight_building_fill_edge.et",
-      "color": null
-    },
-    {
-      "from": 32,
-      "to": 38,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Tools/void.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "V",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Tools/void.et",
-      "color": "#FF141414"
-    },
-    {
-      "from": 23,
-      "to": 39,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Tools/void.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "V",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Tools/void.et",
-      "color": "#FF141414"
-    },
-    {
-      "from": 40,
-      "to": 41,
-      "path": [],
-      "unknown": [
-        100,
-        0,
-        0,
-        "Metadata/Terrain/Tools/void.et",
-        0,
-        0,
-        0,
-        "",
-        0,
-        "",
-        0,
-        0,
-        "P",
-        "V",
-        1
-      ],
-      "edge_type": "Metadata/Terrain/Tools/void.et",
-      "color": "#FF141414"
-    },
-    {
-      "from": 41,
-      "to": 42,
+      "to": 8,
       "path": [],
       "unknown": [
         100,
@@ -969,7 +177,7 @@
     {
       "file": "Metadata/Terrain/Blank.tdt",
       "prefix": [
-        "3"
+        "60"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -978,29 +186,20 @@
       "tile_parent": null
     },
     {
-      "file": "IslandTown",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/TownGround.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/Fill_Generic_01.arm",
       "prefix": [
         "1"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_bigfill_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/Fill_Generic_02.arm",
       "prefix": [
-        "350"
+        "1"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -1009,113 +208,69 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_bigfill_02.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/KarstFill_01.tdt",
       "prefix": [
-        "350"
+        "3"
       ],
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "karst",
       "room_tag": null,
-      "tile_tgt": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/KarstFill_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_bigfill_03.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/KarstFill_02.tdt",
       "prefix": [
-        "350"
+        "3"
       ],
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "karst",
       "room_tag": null,
-      "tile_tgt": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/KarstFill_02.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_bigfill_04.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/KarstFill_03.tdt",
       "prefix": [
-        "350"
+        "3"
       ],
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "karst",
       "room_tag": null,
-      "tile_tgt": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/KarstFill_03.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_bigfill_05.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/KarstFill_04.tdt",
       "prefix": [
-        "350"
+        "3"
       ],
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "karst",
       "room_tag": null,
-      "tile_tgt": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/KarstFill_04.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_bigfill_06.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/KarstFill_05.tdt",
       "prefix": [
-        "350"
+        "3"
       ],
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "karst",
       "room_tag": null,
-      "tile_tgt": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/KarstFill_05.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_fill_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/KarstFill_06.tdt",
       "prefix": [
-        "10"
+        "3"
       ],
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "karst",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_fill_02.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_fill_03.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_fill_04.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/town_fill_05.arm",
-      "prefix": [
-        "10"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/KarstFill_06.tgt",
       "tile_parent": null
     },
     {
@@ -1128,25 +283,47 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Cliff_Fill_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_01a.tdt",
       "prefix": [
-        "10"
+        "110"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliff_Fill_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Fill_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Cliff_Fill_Small_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_01.tdt",
       "prefix": [
-        "1"
+        "100"
       ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliff_Fill_Small_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Fill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_02.tdt",
+      "prefix": [
+        "//10"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_Small_01.tdt",
+      "prefix": [
+        "//1"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
       "tile_parent": null
     },
     {
@@ -1167,73 +344,6 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Ocean_Fill_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "IslandRavine",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Ravine_Fill_01.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Ocean_Fill_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Ocean_Fill_01.tgt"
-      }
-    },
-    {
-      "file": "IslandTownUnwalkableFill",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Building_Fill_01.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/Building_Fill_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Building_Fill_02.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/Building_Fill_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Building_Fill_03.tdt",
-      "prefix": [
-        "1"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/Building_Fill_03.tgt",
       "tile_parent": null
     }
   ],
@@ -1261,117 +371,20 @@
     "FileGroups": null,
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 43,
+  "node_count": 9,
   "numbers": [
     0
   ],
   "nodes": [
     {
       "numbers": [
-        7,
-        31,
-        23,
-        19
-      ],
-      "room": "TownGate",
-      "strings": [],
-      "transform": "I",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 81,
-      "y": 242
-    },
-    {
-      "numbers": [
-        5,
-        26
-      ],
-      "room": "OverlookGate",
-      "strings": [],
-      "transform": "I",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 265,
-      "y": 219
-    },
-    {
-      "numbers": [
-        0
-      ],
-      "room": "end",
-      "strings": [],
-      "transform": "FR270",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 380,
-      "y": 380
-    },
-    {
-      "numbers": [
-        20
-      ],
-      "room": "end",
-      "strings": [],
-      "transform": "R270",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 219,
-      "y": 12
-    },
-    {
-      "numbers": [
-        1,
-        2
+        1
       ],
       "room": "Entrance",
       "strings": [
         "default"
       ],
-      "transform": "I",
+      "transform": "(best)",
       "unknown": [
         100,
         0,
@@ -1390,275 +403,9 @@
     },
     {
       "numbers": [
-        29,
-        4,
-        28,
-        3
-      ],
-      "room": "Bridge",
-      "strings": [],
-      "transform": "FR90",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
         0
-      ],
-      "x": 357,
-      "y": 150
-    },
-    {
-      "numbers": [
-        29
       ],
       "room": "map_boss",
-      "strings": [],
-      "transform": "R270",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 426,
-      "y": 104
-    },
-    {
-      "numbers": [
-        2,
-        25
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        1
-      ],
-      "x": 58,
-      "y": 173
-    },
-    {
-      "numbers": [
-        15
-      ],
-      "room": "source",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 311,
-      "y": 12
-    },
-    {
-      "numbers": [
-        16
-      ],
-      "room": "sink",
-      "strings": [],
-      "transform": "R270",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 518,
-      "y": 173
-    },
-    {
-      "numbers": [
-        5,
-        10,
-        18
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 334,
-      "y": 265
-    },
-    {
-      "numbers": [
-        23,
-        22
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 127,
-      "y": 334
-    },
-    {
-      "numbers": [
-        6,
-        8,
-        14
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(any)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 127,
-      "y": 81
-    },
-    {
-      "numbers": [
-        9,
-        30
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 334,
-      "y": 196
-    },
-    {
-      "numbers": [
-        9,
-        27,
-        10
-      ],
-      "room": "connect",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 334,
-      "y": 219
-    },
-    {
-      "numbers": [
-        11
-      ],
-      "room": "end",
-      "strings": [],
-      "transform": "I",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 242,
-      "y": 242
-    },
-    {
-      "numbers": [
-        12,
-        32
-      ],
-      "room": "",
       "strings": [],
       "transform": "(best)",
       "unknown": [
@@ -1675,84 +422,14 @@
         0
       ],
       "x": 173,
-      "y": 150
-    },
-    {
-      "numbers": [
-        8,
-        12
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 127,
-      "y": 127
-    },
-    {
-      "numbers": [
-        13
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 104,
-      "y": 127
-    },
-    {
-      "numbers": [
-        13
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 104,
       "y": 104
     },
     {
       "numbers": [
         1,
-        14
+        0
       ],
-      "room": "",
+      "room": "Bridge",
       "strings": [],
       "transform": "(best)",
       "unknown": [
@@ -1769,12 +446,12 @@
         0
       ],
       "x": 104,
-      "y": 81
+      "y": 58
     },
     {
       "numbers": [
-        4,
-        16
+        2,
+        4
       ],
       "room": "",
       "strings": [],
@@ -1789,15 +466,37 @@
         0,
         0,
         0,
-        "N",
+        "V",
         0
       ],
-      "x": 403,
-      "y": 173
+      "x": 127,
+      "y": 127
     },
     {
       "numbers": [
-        15,
+        2
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 12,
+      "y": 58
+    },
+    {
+      "numbers": [
         3
       ],
       "room": "",
@@ -1813,225 +512,15 @@
         0,
         0,
         0,
-        "N",
-        0
-      ],
-      "x": 311,
-      "y": 150
-    },
-    {
-      "numbers": [
-        35
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         "V",
         0
-      ],
-      "x": 357,
-      "y": 127
-    },
-    {
-      "numbers": [
-        17
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 518,
-      "y": 81
-    },
-    {
-      "numbers": [
-        0,
-        18
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 380,
-      "y": 265
-    },
-    {
-      "numbers": [
-        19
-      ],
-      "room": "end",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 12,
-      "y": 242
-    },
-    {
-      "numbers": [
-        24
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 35,
-      "y": 173
-    },
-    {
-      "numbers": [
-        20,
-        6
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 219,
-      "y": 81
-    },
-    {
-      "numbers": [
-        21
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 127,
-      "y": 265
-    },
-    {
-      "numbers": [
-        21
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 127,
-      "y": 288
-    },
-    {
-      "numbers": [
-        25,
-        7
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        1
       ],
       "x": 104,
-      "y": 196
+      "y": 12
     },
     {
       "numbers": [
-        34
+        3
       ],
       "room": "",
       "strings": [],
@@ -2047,182 +536,15 @@
         0,
         0,
         "V",
-        0
-      ],
-      "x": 81,
-      "y": 219
-    },
-    {
-      "numbers": [
-        26,
-        22
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 242,
-      "y": 265
-    },
-    {
-      "numbers": [
-        28,
-        27
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 357,
-      "y": 196
-    },
-    {
-      "numbers": [
-        30,
-        33
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 219,
-      "y": 196
-    },
-    {
-      "numbers": [
-        32,
-        31
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
         0
       ],
       "x": 173,
-      "y": 242
-    },
-    {
-      "numbers": [
-        33,
-        11
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "N",
-        0
-      ],
-      "x": 219,
-      "y": 242
-    },
-    {
-      "numbers": [
-        24,
-        34
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 35,
-      "y": 219
-    },
-    {
-      "numbers": [
-        17,
-        35
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 357,
       "y": 81
     },
     {
       "numbers": [
-        36
+        4,
+        5
       ],
       "room": "",
       "strings": [],
@@ -2240,13 +562,12 @@
         "V",
         0
       ],
-      "x": 104,
+      "x": 127,
       "y": 150
     },
     {
       "numbers": [
-        36,
-        37
+        5
       ],
       "room": "",
       "strings": [],
@@ -2265,30 +586,7 @@
         0
       ],
       "x": 150,
-      "y": 196
-    },
-    {
-      "numbers": [
-        37
-      ],
-      "room": "",
-      "strings": [],
-      "transform": "(best)",
-      "unknown": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        "V",
-        0
-      ],
-      "x": 150,
-      "y": 219
+      "y": 150
     }
   ],
   "room_set": [
@@ -2311,43 +609,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/Fill_Town_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Cliff_Gate_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "TownGate",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/CliffsidePath_Cv_Mission.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/CliffsidePath_St_Mission.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Entrance_Town_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Entrance_01.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -2356,79 +618,210 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Exit_Gate_01.arm",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Mission_01.arm",
+      "prefix": [
+        "//"
+      ],
       "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Mission_02.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Mission_03.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Boss_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
       "tile_tag": null,
       "room_tag": "map_boss",
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Exit_Gate_no_boss_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Boss_02.arm",
       "prefix": null,
-      "suffix": null,
+      "suffix": [
+        "R90"
+      ],
       "tile_tag": null,
-      "room_tag": "no_boss",
+      "room_tag": "map_boss",
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/GorgePath_1Open_Mission.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Boss_03.arm",
       "prefix": null,
-      "suffix": null,
+      "suffix": [
+        "R270"
+      ],
       "tile_tag": null,
-      "room_tag": "mission",
+      "room_tag": "map_boss",
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/GorgePath_6Open_Mission_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Boss_04.arm",
       "prefix": null,
-      "suffix": null,
+      "suffix": [
+        "R180"
+      ],
       "tile_tag": null,
-      "room_tag": "mission",
+      "room_tag": "map_boss",
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/GorgePath_8Open_Mission_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cc_01.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "mission",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Overlook_Gate_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cc_02.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "OverlookGate",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Overlook_Lighthouse_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cc_03.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "OverlookLighthouse",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Path_to_Town_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cc_04.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "connect",
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Ravine_Bridge_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cc_05.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cv_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cv_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cv_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cv_04.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Cv_05.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/St_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/St_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/St_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/St_04.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/St_05.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -2437,288 +830,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/town_bottleneck_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "bottleneck",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Town_4Open_Mission.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Town_6Open_Mission_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Town_6Open_Mission_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Town_6Open_Mission_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Unique/Town_8Open_Mission_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "mission",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CapLargeInner_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CapLargeOuter_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cc_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cc_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cc_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cc_04.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CcEnd_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CcLargeBend_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CcLargeInner_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CcLargeOuter_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cv_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cv_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_Cv_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CvEnd_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CvLargeBend_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CvLargeInner_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_CvLargeOuter_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_St_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_St_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_St_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_St_04.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_StEnd_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_StLargeBend_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_StLargeInner_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/CliffsidePath/CliffsidePath_StLargeOuter_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_1Open_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_Cc_01.arm",
       "prefix": [
-        "3"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2727,9 +841,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_2Open_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_Cc_02.arm",
       "prefix": [
-        "2"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2738,9 +852,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_2Open_02.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_Cc_03.arm",
       "prefix": [
-        "2"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2749,9 +863,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_2Open_03.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_Cv_01.arm",
       "prefix": [
-        "2"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2760,36 +874,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_3Open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_3Open_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_4Open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_4OpenSide_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_Cv_02.arm",
       "prefix": [
-        "200"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2798,9 +885,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_4OpenSide_02.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_Cv_03.arm",
       "prefix": [
-        "200"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2809,9 +896,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_6OpenT_01.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_St_01.arm",
       "prefix": [
-        "500"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -2820,565 +907,9 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_6OpenT_02.arm",
+      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Upper_St_02.arm",
       "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/GorgePath/GorgePath_8Open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_Cc_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_Cc_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_Cv_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_Cv_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_End_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "end",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_St_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_St_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Cliffs_St_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_Cc_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_Cc_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_Cv_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_Cv_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_End_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "end",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_St_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_St_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/OceanCliffs/Ocean_Building_Cliffs_St_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_cc.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_cc_rooms.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_cv.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_cv_rooms.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_st.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_tri.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_tri_2.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Fills/InnerCliffEdge_end.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "end",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_CrBend_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_CrInner_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_CrOuter_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_St_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_St_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_2Open_StBend_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_4Open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_Source_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "source",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Ravine/Ravine_Sink_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": "sink",
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_1Open_01.arm",
-      "prefix": [
-        "3"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_1Open_02.arm",
-      "prefix": [
-        "3"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_2Open_01.arm",
-      "prefix": [
-        "2"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_2Open_02.arm",
-      "prefix": [
-        "2"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_2Open_03.arm",
-      "prefix": [
-        "2"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_01.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_02.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_03.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_04.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_05.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_06.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_07.arm",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_LargeCv_01.arm",
-      "prefix": [
-        "420"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_LargeCv_02.arm",
-      "prefix": [
-        "420"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_LargeX_01.arm",
-      "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_4Open_LargeX_02.arm",
-      "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_6Open_LargeT_01.arm",
-      "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_6Open_LargeT_02.arm",
-      "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_6Open_LargeT_03.arm",
-      "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_6Open_LargeT_04.arm",
-      "prefix": [
-        "500"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_8Open_01.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": [
-        "I"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_8Open_02.arm",
-      "prefix": [
-        "100"
-      ],
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Maps/Cliffside/Rooms/Town/Town_8Open_03.arm",
-      "prefix": [
-        "100"
+        "//"
       ],
       "suffix": null,
       "tile_tag": null,
@@ -3388,8 +919,8 @@
     }
   ],
   "size": [
-    23,
-    17
+    10,
+    7
   ],
   "strings": [
     "",
@@ -3418,62 +949,36 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/TwilightDocks_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/TwilightDocks_02.tdt",
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/TwilightDocks_02.tdt",
-        "tile_parent": null,
-        "tile_tag": "docks2",
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Features/TwilightDocks_02.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/BuildingWallFill_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "garden",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWallFill_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/TownGround.tdt",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_01.tdt",
+      "prefix": [
+        "100"
+      ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Fill_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/TownGround_blank.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "forcedblank",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Cliff_Fill_01.tdt",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_02.tdt",
+      "prefix": [
+        "10"
+      ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliff_Fill_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Fill_02.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Cliff_Fill_Small_01.tdt",
-      "prefix": null,
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Fill/Cliff_Fill_Small_01.tdt",
+      "prefix": [
+        "1"
+      ],
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliff_Fill_Small_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Fill_Small_01.tgt",
       "tile_parent": null
     },
     {
@@ -3486,7 +991,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/TwilightArena.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/TwilightArena.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "Arena",
@@ -3495,7 +1000,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/TwilightExit_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/TwilightExit_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "Area_Transition",
@@ -3504,1399 +1009,115 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/TwilightLighthouse.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge_Bridge_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": "lighthouse",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Features/TwilightLighthouse.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_Bridge_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/TwilightOverlook.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "overlook",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Features/TwilightOverlook.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Feature/bell_feature_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "BellFeature",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Features/bell_feature_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_CcDoor_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_XDoor_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_CcDoor_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_XDoor_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_CcDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_CcDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_Cc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Cc_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cv_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_Cc_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cv_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Cc_02.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cv_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "R270",
-        "FI"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cv_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_CvDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_CvDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_St_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_St_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_Cc_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_St_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Cc_03.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_St_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_St_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_05.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_StDoor_05.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "R90",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR180"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_X_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "R90",
-        "R270",
-        "FI",
-        "FR180"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_X_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_X_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "R90",
-        "R270",
-        "FI",
-        "FR180"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_X_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_XDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_XDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_03.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Cv_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_04.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_04.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_05.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_05.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_06.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingLedge/BuildingLedge_Cc_06.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "R270",
-        "FI"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "R270",
-        "FI"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_03_short.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door_short",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_04.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R180",
-        "FR90",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_XDoor_04.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCc_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCc_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_Cv_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Cv_02.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCv_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CcCv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_Cliffs_CcCc_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_Cliffs_CcCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_Cv_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCc_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_Cv_03.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCc_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCcDoor_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCcDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCcDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCcDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCv_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCv_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_St_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCv_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_St_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCvDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCvDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCvDoor_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_CvCvDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StSt_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StSt_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_St_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StSt_02.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_St_02.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StStDoor_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StStDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StStDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_StStDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_St_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_X_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_St_03.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_X_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_X_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_X_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R180",
-        "FR90",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_X_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_XDoor_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "R90",
-        "FR180"
-      ],
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_XDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_XDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_BuildingLedge_XDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_03_blank.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": "blank",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_04.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_04.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_05.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_05.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_06.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_06.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_07.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_07.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/Cliff_X_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_09.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_09.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_10.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_10.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_11.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cc_11.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_CcCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_CcCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_CvCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_CvCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_CvCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_CvCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_StSt_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedge_StSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedgeCc_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedgeCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedgeCv_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_BuildingLedgeCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvCv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvCv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvCv_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvCv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_StSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_StSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_X_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_XDoor_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R180",
-        "FR90",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_XDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "R270",
-        "FI"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "R270",
-        "FI"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_05.tdt",
-      "prefix": null,
-      "suffix": [
-        "R270",
-        "FI"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_05.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_06.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R180",
-        "R270",
-        "FI",
-        "FR90",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cv_06.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_OceanCliffs_X_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_OceanCliffs_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_OceanCliffsUpper_X_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_OceanCliffsUpper_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_03.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R270",
-        "FI",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_04.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_04.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_05.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_05.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_06.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_St_06.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_X_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "R90",
-        "R270",
-        "FI",
-        "FR180"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_X_02.tdt",
-      "prefix": null,
-      "suffix": [
-        "R90",
-        "R270",
-        "FI",
-        "FR180"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_X_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_X_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_X_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliffs_BuildingWall_BuildingLedge_CvCc_01.tdt",
-      "prefix": null,
-      "suffix": [
-        "I",
-        "R90",
-        "R270",
-        "FI",
-        "FR180",
-        "FR270"
-      ],
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliffs_BuildingWall_BuildingLedge_CvCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliffs_BuildingWall_BuildingLedge_CvCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliffs_BuildingWall_BuildingLedge_CvCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliffs_BuildingWall_BuildingLedge_StSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliffs_BuildingWall_BuildingLedge_StSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cc_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Cv_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_Cv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_Y_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_Outcrop_Y_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_St_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CcCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CcCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CcCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CcCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCcDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCcDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCvDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCvDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_StSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_StSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_StStDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_StStDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_XDoor_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_XDoor_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "door",
@@ -4905,154 +1126,85 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_CcCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_X_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CcCc_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_XDoor_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_CcCv_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CcCv_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_CvCc_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCc_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_CvCcDoor_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_XDoor_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCcDoor_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_Cc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_CvCv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_Cc_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCv_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_Cc_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_Cc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_Cc_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_Cc_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_CcDoor_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_CvCvDoor_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_CcDoor_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_CvCvDoor_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_Cv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_StSt_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_Cv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_StSt_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_Cv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_St_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_St_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_St_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_St_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/TownBorder/TownBorder_StDoor_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_StStDoor_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/TownBorder_StDoor_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_StStDoor_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanDeepWater/Ocean_DeepWater_Cc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/Cliffs/Cliff_StoneLedge_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Ocean_Fill_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Ocean_Fill_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanDeepWater/Ocean_DeepWater_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Ocean_Fill_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Ocean_Fill_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanDeepWater/Ocean_DeepWater_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/Fills/Ocean_Fill_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Ocean_Fill_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/Cliffs/Cliff_StoneLedge_X_01.tgt",
+      "tile_parent": null
     },
     {
       "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_01.tdt",
@@ -5145,132 +1297,6 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_Cc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_Cc_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_Cc_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_Cv_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_St_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_St_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/OceanCliff_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/InnerFillEdge_cc.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/Building_Fill_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/InnerFillEdge_connect.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/BuildingWall_Cliffs_CvSt_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/InnerFillEdge_cv.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/Building_Fill_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/BuildingCliffs/InnerFillEdge_st.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/BuildingWall/Building_Fill_03.tgt",
-      "tile_parent": null
-    },
-    {
       "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Tri_01.tdt",
       "prefix": null,
       "suffix": null,
@@ -5280,7 +1306,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5289,7 +1315,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cc_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5298,7 +1324,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cc_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5307,25 +1333,25 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CcCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cliff_CcCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CcCc_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_Cliff_CcCc_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CvCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cliff_CvCv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CvCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_Cliff_CvCv_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_Outcrop_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cliff_Outcrop_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5334,34 +1360,34 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cliff_StCv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StCv_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_Cliff_StCv_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StSt_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cliff_StSt_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StSt_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_Cliff_StSt_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cliff_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_X_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_Cliff_X_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5370,7 +1396,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cv_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5379,7 +1405,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Cv_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5388,16 +1414,16 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_OceanCliff_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_OceanCliff_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_OceanCliff_X_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanLedge_OceanCliff_X_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Outcrop_Cv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Outcrop_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5406,7 +1432,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Outcrop_St_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_Outcrop_St_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5415,7 +1441,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_St_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5424,7 +1450,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_St_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5433,7 +1459,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_St_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5442,34 +1468,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_Cliff_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_Cliff_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Switchback_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_Switchback_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanLedge/OceanLedge_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5478,7 +1477,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5487,7 +1486,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cc_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5496,7 +1495,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cc_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5505,7 +1504,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CcCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cliff_CcCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5514,7 +1513,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CvCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cliff_CvCv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5523,7 +1522,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_StCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cliff_StCv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5532,7 +1531,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_StSt_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cliff_StSt_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5541,16 +1540,16 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cliff_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_X_01.tgt",
+      "tile_tgt": "Art/Models/Terrain/Maps/Cliffside/OceanUpperLedge_Cliff_X_01.tgt",
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_XCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cliff_XCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5559,7 +1558,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5568,7 +1567,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cv_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5577,7 +1576,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_Cv_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5586,7 +1585,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanCliff_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_OceanCliff_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5595,7 +1594,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanLedge_CcCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_OceanLedge_CcCv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5604,7 +1603,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_St_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5613,7 +1612,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_St_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5622,7 +1621,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_St_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5631,7 +1630,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5640,7 +1639,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvSt_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvSt_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5649,7 +1648,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_StCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_StoneLedge_StCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5658,7 +1657,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_StoneLedge_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5667,7 +1666,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_XCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_StoneLedge_XCc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5676,7 +1675,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/OceanUpperLedge/OceanUpperLedge_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -5685,151 +1684,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CcDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CcDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CcDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CcDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CvDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CvDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_02.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": "door",
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_03.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_X_01.tgt",
-      "tile_parent": null
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_XDoor_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_XDoor_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": "door",
@@ -5838,746 +1693,148 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_Cc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_Cc_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_Cc_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_Cc_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_02.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_Cc_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_Cc_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cc_03.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cc_03.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_Cv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_CcDoor_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CcDoor_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_Cv_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_CcDoor_02.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CcDoor_02.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_Cv_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_Cv_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_Cv_03.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_St_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_Cv_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_02.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_St_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_Cv_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_Cv_03.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_St_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_CvDoor_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_St_03.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_CvDoor_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineCliffs/RavineCliff_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_St_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanCliffs/OceanCliff_X_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_St_02.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_02.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cc_02.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_St_03.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_02.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_St_03.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cc_03.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_StDoor_01.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cc_03.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_01.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cliff_CcCc_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_StDoor_02.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CcCc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CcCc_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_02.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cliff_Crossing_X_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_StDoor_03.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "door",
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_Crossing_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_Crossing_X_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_StDoor_03.tgt",
+      "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cliff_CvCv_01.tdt",
+      "file": "Metadata/Terrain/Maps/Cliffside/Tiles/StoneLedge/StoneLedge_X_01.tdt",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CvCv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_CvCv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cliff_StCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StCv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StCv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cliff_StSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StSt_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_StSt_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cliff_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_02.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Cv_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cv_03.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_RavineCliff_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_OceanCliff_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_OceanCliff_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_St_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_02.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_St_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_St_03.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_StoneLedge_Cliff_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_Cliff_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_Cliff_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_StoneLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_StoneLedge_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_Switchback_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Switchback_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_Cliff_Switchback_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineLedge/RavineLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanLedge/OceanLedge_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cc_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_02.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cc_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cc_03.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cliff_CcCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CcCc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CcCc_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cliff_CvCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CvCv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_CvCv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cliff_StCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_StCv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_StCv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cliff_StSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_StSt_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_StSt_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cliff_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cliff_XCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_XCc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cliff_XCc_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cv_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_02.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_Cv_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_Cv_03.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_RavineCliff_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanCliff_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanCliff_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_RavineLedge_CcCv_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanLedge_CcCv_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_OceanLedge_CcCv_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_St_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_St_02.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_02.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_02.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_St_03.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_03.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_St_03.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_StoneLedge_CvCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvCc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvCc_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_StoneLedge_CvSt_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvSt_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_CvSt_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_StoneLedge_StCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_StCc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_StCc_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_StoneLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_X_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_StoneLedge_XCc_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_XCc_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_StoneLedge_XCc_01.tgt"
-      }
-    },
-    {
-      "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/RavineUpperLedge/RavineUpperLedge_X_01.tdt",
-      "prefix": null,
-      "suffix": null,
-      "tile_tag": null,
-      "room_tag": null,
-      "tile_tgt": null,
-      "tile_parent": {
-        "file": "Metadata/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_X_01.tdt",
-        "tile_parent": null,
-        "tile_tag": null,
-        "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/OceanUpperLedge/OceanUpperLedge_X_01.tgt"
-      }
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TwilightIsland/StoneLedge/StoneLedge_X_01.tgt",
+      "tile_parent": null
     }
   ],
   "version": 25,

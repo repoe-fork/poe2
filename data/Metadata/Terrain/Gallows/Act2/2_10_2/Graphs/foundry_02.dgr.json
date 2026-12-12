@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act2/2_10_2/master.tsi"
   },
-  "edge_count": 14,
+  "edge_count": 15,
   "edge_types": {
     "Metadata/Terrain/Gallows/Act2/2_10_2/Rooms/rail_rooms.et": {
       "id": "FoundryRailRooms",
@@ -358,6 +358,30 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 16,
+      "to": 12,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Gallows/Act2/2_10_2/Rooms/rail_rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Gallows/Act2/2_10_2/Rooms/rail_rooms.et",
+      "color": null
     }
   ],
   "fill_tiles": [
@@ -469,7 +493,7 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "RoofFadeMode": "Tile"
   },
-  "node_count": 16,
+  "node_count": 17,
   "numbers": [
     0
   ],
@@ -772,7 +796,8 @@
       "numbers": [
         10,
         12,
-        11
+        11,
+        14
       ],
       "room": "",
       "strings": [],
@@ -863,6 +888,29 @@
       ],
       "x": 12,
       "y": 12
+    },
+    {
+      "numbers": [
+        14
+      ],
+      "room": "vampire",
+      "strings": [],
+      "transform": "I",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 12,
+      "y": 150
     }
   ],
   "room_set": [
@@ -901,6 +949,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "landmark_2",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_10_2/Rooms/Unique/landmark_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "vampire",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -2136,6 +2193,15 @@
       "tile_parent": null
     },
     {
+      "file": "Metadata/Terrain/Desert/CavePath/Forced_Blank_01_02.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "forcedblank",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Desert/CavePath/Blank_01_01.tgt",
+      "tile_parent": null
+    },
+    {
       "file": "Metadata/Terrain/Desert/CavePath/Features/Cavepassage_blacknessNoFog_v01_01_feature.tdt",
       "prefix": null,
       "suffix": null,
@@ -2241,6 +2307,15 @@
       "tile_tag": "CaveIn",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Desert/Foundry/cave_in_st_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Desert/Foundry/Features/VampChamber_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "Vampire",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Desert/Foundry/VampChamber_01.tgt",
       "tile_parent": null
     },
     {

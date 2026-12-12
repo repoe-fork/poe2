@@ -427,7 +427,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsStr7": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -436,8 +436,8 @@
     "name": "Monument Greaves",
     "properties": {
       "armour": {
-        "max": 199,
-        "min": 199
+        "max": 206,
+        "min": 206
       },
       "energy_shield": null,
       "evasion": null,
@@ -468,26 +468,27 @@
     "release_state": "released",
     "tags": [
       "str_armour",
+      "oriath_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr07.dds",
       "id": "FourBootsStr7"
     },
     "requirements": {
       "dexterity": 0,
       "intelligence": 0,
-      "level": 52,
-      "strength": 69
+      "level": 54,
+      "strength": 72
     },
     "grants_buff": null,
     "skills_granted": null
   },
   "Metadata/Items/Armours/Boots/FourBootsStr8": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -496,8 +497,8 @@
     "name": "Totemic Greaves",
     "properties": {
       "armour": {
-        "max": 244,
-        "min": 244
+        "max": 230,
+        "min": 230
       },
       "energy_shield": null,
       "evasion": null,
@@ -528,6 +529,7 @@
     "release_state": "released",
     "tags": [
       "str_armour",
+      "thebeast_basetype",
       "boots",
       "armour",
       "default"
@@ -539,8 +541,8 @@
     "requirements": {
       "dexterity": 0,
       "intelligence": 0,
-      "level": 65,
-      "strength": 86
+      "level": 61,
+      "strength": 81
     },
     "grants_buff": null,
     "skills_granted": null
@@ -736,7 +738,7 @@
     "inventory_width": 2,
     "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
     "item_class": "Boots",
-    "name": "Steeltoe Boots",
+    "name": "Studded Boots",
     "properties": {
       "armour": null,
       "energy_shield": null,
@@ -913,7 +915,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDex7": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -924,8 +926,8 @@
       "armour": null,
       "energy_shield": null,
       "evasion": {
-        "max": 180,
-        "min": 180
+        "max": 186,
+        "min": 186
       },
       "ward": null,
       "movement_speed": null,
@@ -954,18 +956,19 @@
     "release_state": "released",
     "tags": [
       "dex_armour",
+      "oriath_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex07.dds",
       "id": "FourBootsDex7"
     },
     "requirements": {
-      "dexterity": 69,
+      "dexterity": 72,
       "intelligence": 0,
-      "level": 52,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -973,7 +976,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDex8": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -984,9 +987,67 @@
       "armour": null,
       "energy_shield": null,
       "evasion": {
-        "max": 222,
-        "min": 222
+        "max": 209,
+        "min": 209
       },
+      "ward": null,
+      "movement_speed": null,
+      "block": null,
+      "description": null,
+      "directions": null,
+      "stack_size": null,
+      "stack_size_currency_tab": null,
+      "full_stack_turns_into": null,
+      "charges_max": null,
+      "charges_per_use": null,
+      "duration": null,
+      "life_per_use": null,
+      "mana_per_use": null,
+      "attack_time": null,
+      "critical_strike_chance": null,
+      "physical_damage_max": null,
+      "physical_damage_min": null,
+      "range": null,
+      "mana_burn_ms": null,
+      "cooldown_ms": null,
+      "monster_id": null,
+      "monster_ability_text": null,
+      "monster_category": null
+    },
+    "release_state": "released",
+    "tags": [
+      "dex_armour",
+      "thebeast_basetype",
+      "boots",
+      "armour",
+      "default"
+    ],
+    "visual_identity": {
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex08.dds",
+      "id": "FourBootsDex8"
+    },
+    "requirements": {
+      "dexterity": 81,
+      "intelligence": 0,
+      "level": 61,
+      "strength": 0
+    },
+    "grants_buff": null,
+    "skills_granted": null
+  },
+  "Metadata/Items/Armours/Boots/FourBootsDexUnique1": {
+    "domain": "item",
+    "drop_level": 1,
+    "implicits": [],
+    "inventory_height": 2,
+    "inventory_width": 2,
+    "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
+    "item_class": "Boots",
+    "name": "Featherweight Boots",
+    "properties": {
+      "armour": null,
+      "energy_shield": null,
+      "evasion": null,
       "ward": null,
       "movement_speed": null,
       "block": null,
@@ -1019,13 +1080,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex08.dds",
       "id": "FourBootsDex8"
     },
     "requirements": {
-      "dexterity": 86,
+      "dexterity": 0,
       "intelligence": 0,
-      "level": 65,
+      "level": 1,
       "strength": 0
     },
     "grants_buff": null,
@@ -1399,7 +1460,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsInt7": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -1409,8 +1470,8 @@
     "properties": {
       "armour": null,
       "energy_shield": {
-        "max": 57,
-        "min": 57
+        "max": 58,
+        "min": 58
       },
       "evasion": null,
       "ward": null,
@@ -1440,18 +1501,19 @@
     "release_state": "released",
     "tags": [
       "int_armour",
+      "oriath_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt07.dds",
       "id": "FourBootsInt7"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 69,
-      "level": 52,
+      "intelligence": 72,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -1459,7 +1521,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsInt8": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -1469,8 +1531,8 @@
     "properties": {
       "armour": null,
       "energy_shield": {
-        "max": 68,
-        "min": 68
+        "max": 64,
+        "min": 64
       },
       "evasion": null,
       "ward": null,
@@ -1500,18 +1562,19 @@
     "release_state": "released",
     "tags": [
       "int_armour",
+      "thebeast_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt08.dds",
       "id": "FourBootsInt8"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 86,
-      "level": 65,
+      "intelligence": 81,
+      "level": 61,
       "strength": 0
     },
     "grants_buff": null,
@@ -1775,7 +1838,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsStrDex5": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -1784,13 +1847,13 @@
     "name": "Flexile Sabatons",
     "properties": {
       "armour": {
-        "max": 109,
-        "min": 109
+        "max": 113,
+        "min": 113
       },
       "energy_shield": null,
       "evasion": {
-        "max": 99,
-        "min": 99
+        "max": 102,
+        "min": 102
       },
       "ward": null,
       "movement_speed": null,
@@ -1819,26 +1882,27 @@
     "release_state": "released",
     "tags": [
       "str_dex_armour",
+      "oriath_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex05.dds",
       "id": "FourBootsStrDex5"
     },
     "requirements": {
-      "dexterity": 38,
+      "dexterity": 40,
       "intelligence": 0,
-      "level": 52,
-      "strength": 38
+      "level": 54,
+      "strength": 40
     },
     "grants_buff": null,
     "skills_granted": null
   },
   "Metadata/Items/Armours/Boots/FourBootsStrDex6": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -1847,13 +1911,13 @@
     "name": "Bold Sabatons",
     "properties": {
       "armour": {
-        "max": 134,
-        "min": 134
+        "max": 126,
+        "min": 126
       },
       "energy_shield": null,
       "evasion": {
-        "max": 122,
-        "min": 122
+        "max": 115,
+        "min": 115
       },
       "ward": null,
       "movement_speed": null,
@@ -1882,6 +1946,7 @@
     "release_state": "released",
     "tags": [
       "str_dex_armour",
+      "thebeast_basetype",
       "boots",
       "armour",
       "default"
@@ -1891,10 +1956,10 @@
       "id": "FourBootsStrDex6"
     },
     "requirements": {
-      "dexterity": 47,
+      "dexterity": 45,
       "intelligence": 0,
-      "level": 65,
-      "strength": 47
+      "level": 61,
+      "strength": 45
     },
     "grants_buff": null,
     "skills_granted": null
@@ -2157,7 +2222,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsStrInt5": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -2166,12 +2231,12 @@
     "name": "Gilt Leggings",
     "properties": {
       "armour": {
-        "max": 109,
-        "min": 109
+        "max": 113,
+        "min": 113
       },
       "energy_shield": {
-        "max": 31,
-        "min": 31
+        "max": 32,
+        "min": 32
       },
       "evasion": null,
       "ward": null,
@@ -2201,26 +2266,27 @@
     "release_state": "released",
     "tags": [
       "str_int_armour",
+      "oriath_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr05.dds",
       "id": "FourBootsStrInt5_"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 38,
-      "level": 52,
-      "strength": 38
+      "intelligence": 40,
+      "level": 54,
+      "strength": 40
     },
     "grants_buff": null,
     "skills_granted": null
   },
   "Metadata/Items/Armours/Boots/FourBootsStrInt6": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -2229,12 +2295,12 @@
     "name": "Pious Leggings",
     "properties": {
       "armour": {
-        "max": 134,
-        "min": 134
+        "max": 126,
+        "min": 126
       },
       "energy_shield": {
-        "max": 37,
-        "min": 37
+        "max": 35,
+        "min": 35
       },
       "evasion": null,
       "ward": null,
@@ -2264,19 +2330,20 @@
     "release_state": "released",
     "tags": [
       "str_int_armour",
+      "thebeast_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.dds",
       "id": "FourBootsStrInt6_"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 47,
-      "level": 65,
-      "strength": 47
+      "intelligence": 45,
+      "level": 61,
+      "strength": 45
     },
     "grants_buff": null,
     "skills_granted": null
@@ -2332,7 +2399,7 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.dds",
       "id": "FourBootsStrInt6_"
     },
     "requirements": {
@@ -2602,7 +2669,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDexInt5": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -2612,12 +2679,12 @@
     "properties": {
       "armour": null,
       "energy_shield": {
-        "max": 31,
-        "min": 31
+        "max": 32,
+        "min": 32
       },
       "evasion": {
-        "max": 99,
-        "min": 99
+        "max": 102,
+        "min": 102
       },
       "ward": null,
       "movement_speed": null,
@@ -2646,18 +2713,19 @@
     "release_state": "released",
     "tags": [
       "dex_int_armour",
+      "oriath_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.dds",
       "id": "FourBootsDexInt5"
     },
     "requirements": {
-      "dexterity": 38,
-      "intelligence": 38,
-      "level": 52,
+      "dexterity": 40,
+      "intelligence": 40,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -2665,7 +2733,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDexInt6": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -2675,12 +2743,12 @@
     "properties": {
       "armour": null,
       "energy_shield": {
-        "max": 37,
-        "min": 37
+        "max": 35,
+        "min": 35
       },
       "evasion": {
-        "max": 122,
-        "min": 122
+        "max": 115,
+        "min": 115
       },
       "ward": null,
       "movement_speed": null,
@@ -2709,18 +2777,19 @@
     "release_state": "released",
     "tags": [
       "dex_int_armour",
+      "thebeast_basetype",
       "boots",
       "armour",
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt06.dds",
       "id": "FourBootsDexInt6"
     },
     "requirements": {
-      "dexterity": 47,
-      "intelligence": 47,
-      "level": 65,
+      "dexterity": 45,
+      "intelligence": 45,
+      "level": 61,
       "strength": 0
     },
     "grants_buff": null,
@@ -6009,7 +6078,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsStr7Verisium": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -6017,12 +6086,15 @@
     "item_class": "Boots",
     "name": "Runeforged Monument Greaves",
     "properties": {
-      "armour": null,
+      "armour": {
+        "max": 206,
+        "min": 206
+      },
       "energy_shield": null,
       "evasion": null,
       "ward": {
-        "max": 175,
-        "min": 175
+        "max": 45,
+        "min": 45
       },
       "movement_speed": null,
       "block": null,
@@ -6056,21 +6128,21 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStr07.dds",
       "id": "FourBootsStr7"
     },
     "requirements": {
       "dexterity": 0,
       "intelligence": 0,
-      "level": 52,
-      "strength": 69
+      "level": 54,
+      "strength": 72
     },
     "grants_buff": null,
     "skills_granted": null
   },
   "Metadata/Items/Armours/Boots/FourBootsStr8Verisium": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -6078,12 +6150,15 @@
     "item_class": "Boots",
     "name": "Runeforged Totemic Greaves",
     "properties": {
-      "armour": null,
+      "armour": {
+        "max": 207,
+        "min": 207
+      },
       "energy_shield": null,
       "evasion": null,
       "ward": {
-        "max": 211,
-        "min": 211
+        "max": 70,
+        "min": 70
       },
       "movement_speed": null,
       "block": null,
@@ -6123,8 +6198,8 @@
     "requirements": {
       "dexterity": 0,
       "intelligence": 0,
-      "level": 65,
-      "strength": 86
+      "level": 61,
+      "strength": 81
     },
     "grants_buff": null,
     "skills_granted": null
@@ -6332,7 +6407,7 @@
     "inventory_width": 2,
     "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
     "item_class": "Boots",
-    "name": "Runeforged Steeltoe Boots",
+    "name": "Runeforged Studded Boots",
     "properties": {
       "armour": null,
       "energy_shield": null,
@@ -6521,7 +6596,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDex7Verisium": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -6531,10 +6606,13 @@
     "properties": {
       "armour": null,
       "energy_shield": null,
-      "evasion": null,
+      "evasion": {
+        "max": 186,
+        "min": 186
+      },
       "ward": {
-        "max": 175,
-        "min": 175
+        "max": 45,
+        "min": 45
       },
       "movement_speed": null,
       "block": null,
@@ -6568,13 +6646,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex07.dds",
       "id": "FourBootsDex7"
     },
     "requirements": {
-      "dexterity": 69,
+      "dexterity": 72,
       "intelligence": 0,
-      "level": 52,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -6582,7 +6660,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDex8Verisium": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -6592,10 +6670,13 @@
     "properties": {
       "armour": null,
       "energy_shield": null,
-      "evasion": null,
+      "evasion": {
+        "max": 188,
+        "min": 188
+      },
       "ward": {
-        "max": 211,
-        "min": 211
+        "max": 70,
+        "min": 70
       },
       "movement_speed": null,
       "block": null,
@@ -6629,13 +6710,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDex08.dds",
       "id": "FourBootsDex8"
     },
     "requirements": {
-      "dexterity": 86,
+      "dexterity": 81,
       "intelligence": 0,
-      "level": 65,
+      "level": 61,
       "strength": 0
     },
     "grants_buff": null,
@@ -7033,7 +7114,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsInt7Verisium": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -7042,11 +7123,14 @@
     "name": "Runeforged Studded Sandals",
     "properties": {
       "armour": null,
-      "energy_shield": null,
+      "energy_shield": {
+        "max": 58,
+        "min": 58
+      },
       "evasion": null,
       "ward": {
-        "max": 175,
-        "min": 175
+        "max": 45,
+        "min": 45
       },
       "movement_speed": null,
       "block": null,
@@ -7080,13 +7164,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt07.dds",
       "id": "FourBootsInt7"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 69,
-      "level": 52,
+      "intelligence": 72,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -7094,7 +7178,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsInt8Verisium": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -7103,11 +7187,14 @@
     "name": "Runeforged Elaborate Sandals",
     "properties": {
       "armour": null,
-      "energy_shield": null,
+      "energy_shield": {
+        "max": 58,
+        "min": 58
+      },
       "evasion": null,
       "ward": {
-        "max": 211,
-        "min": 211
+        "max": 70,
+        "min": 70
       },
       "movement_speed": null,
       "block": null,
@@ -7141,13 +7228,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsInt08.dds",
       "id": "FourBootsInt8"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 86,
-      "level": 65,
+      "intelligence": 81,
+      "level": 61,
       "strength": 0
     },
     "grants_buff": null,
@@ -7427,7 +7514,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsStrDex5Verisium": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -7435,12 +7522,18 @@
     "item_class": "Boots",
     "name": "Runeforged Flexile Sabatons",
     "properties": {
-      "armour": null,
+      "armour": {
+        "max": 113,
+        "min": 113
+      },
       "energy_shield": null,
-      "evasion": null,
+      "evasion": {
+        "max": 102,
+        "min": 102
+      },
       "ward": {
-        "max": 175,
-        "min": 175
+        "max": 45,
+        "min": 45
       },
       "movement_speed": null,
       "block": null,
@@ -7474,21 +7567,21 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsStrDex05.dds",
       "id": "FourBootsStrDex5"
     },
     "requirements": {
-      "dexterity": 38,
+      "dexterity": 40,
       "intelligence": 0,
-      "level": 52,
-      "strength": 38
+      "level": 54,
+      "strength": 40
     },
     "grants_buff": null,
     "skills_granted": null
   },
   "Metadata/Items/Armours/Boots/FourBootsStrDex6Verisium": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -7496,12 +7589,18 @@
     "item_class": "Boots",
     "name": "Runeforged Bold Sabatons",
     "properties": {
-      "armour": null,
+      "armour": {
+        "max": 114,
+        "min": 114
+      },
       "energy_shield": null,
-      "evasion": null,
+      "evasion": {
+        "max": 103,
+        "min": 103
+      },
       "ward": {
-        "max": 211,
-        "min": 211
+        "max": 70,
+        "min": 70
       },
       "movement_speed": null,
       "block": null,
@@ -7539,10 +7638,10 @@
       "id": "FourBootsStrDex6"
     },
     "requirements": {
-      "dexterity": 47,
+      "dexterity": 45,
       "intelligence": 0,
-      "level": 65,
-      "strength": 47
+      "level": 61,
+      "strength": 45
     },
     "grants_buff": null,
     "skills_granted": null
@@ -7821,7 +7920,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsStrInt5Verisium": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -7829,12 +7928,18 @@
     "item_class": "Boots",
     "name": "Runeforged Gilt Leggings",
     "properties": {
-      "armour": null,
-      "energy_shield": null,
+      "armour": {
+        "max": 113,
+        "min": 113
+      },
+      "energy_shield": {
+        "max": 32,
+        "min": 32
+      },
       "evasion": null,
       "ward": {
-        "max": 175,
-        "min": 175
+        "max": 45,
+        "min": 45
       },
       "movement_speed": null,
       "block": null,
@@ -7868,21 +7973,21 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr05.dds",
       "id": "FourBootsStrInt5_"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 38,
-      "level": 52,
-      "strength": 38
+      "intelligence": 40,
+      "level": 54,
+      "strength": 40
     },
     "grants_buff": null,
     "skills_granted": null
   },
   "Metadata/Items/Armours/Boots/FourBootsStrInt6Verisium": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -7890,12 +7995,18 @@
     "item_class": "Boots",
     "name": "Runeforged Pious Leggings",
     "properties": {
-      "armour": null,
-      "energy_shield": null,
+      "armour": {
+        "max": 114,
+        "min": 114
+      },
+      "energy_shield": {
+        "max": 32,
+        "min": 32
+      },
       "evasion": null,
       "ward": {
-        "max": 211,
-        "min": 211
+        "max": 70,
+        "min": 70
       },
       "movement_speed": null,
       "block": null,
@@ -7929,14 +8040,14 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.dds",
       "id": "FourBootsStrInt6_"
     },
     "requirements": {
       "dexterity": 0,
-      "intelligence": 47,
-      "level": 65,
-      "strength": 47
+      "intelligence": 45,
+      "level": 61,
+      "strength": 45
     },
     "grants_buff": null,
     "skills_granted": null
@@ -8215,7 +8326,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDexInt5Verisium": {
     "domain": "item",
-    "drop_level": 52,
+    "drop_level": 54,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -8224,11 +8335,17 @@
     "name": "Runeforged Velour Shoes",
     "properties": {
       "armour": null,
-      "energy_shield": null,
-      "evasion": null,
+      "energy_shield": {
+        "max": 32,
+        "min": 32
+      },
+      "evasion": {
+        "max": 102,
+        "min": 102
+      },
       "ward": {
-        "max": 175,
-        "min": 175
+        "max": 45,
+        "min": 45
       },
       "movement_speed": null,
       "block": null,
@@ -8262,13 +8379,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.dds",
       "id": "FourBootsDexInt5"
     },
     "requirements": {
-      "dexterity": 38,
-      "intelligence": 38,
-      "level": 52,
+      "dexterity": 40,
+      "intelligence": 40,
+      "level": 54,
       "strength": 0
     },
     "grants_buff": null,
@@ -8276,7 +8393,7 @@
   },
   "Metadata/Items/Armours/Boots/FourBootsDexInt6Verisium": {
     "domain": "item",
-    "drop_level": 65,
+    "drop_level": 61,
     "implicits": [],
     "inventory_height": 2,
     "inventory_width": 2,
@@ -8285,11 +8402,17 @@
     "name": "Runeforged Bladed Shoes",
     "properties": {
       "armour": null,
-      "energy_shield": null,
-      "evasion": null,
+      "energy_shield": {
+        "max": 32,
+        "min": 32
+      },
+      "evasion": {
+        "max": 103,
+        "min": 103
+      },
       "ward": {
-        "max": 211,
-        "min": 211
+        "max": 70,
+        "min": 70
       },
       "movement_speed": null,
       "block": null,
@@ -8323,13 +8446,13 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt06.dds",
       "id": "FourBootsDexInt6"
     },
     "requirements": {
-      "dexterity": 47,
-      "intelligence": 47,
-      "level": 65,
+      "dexterity": 45,
+      "intelligence": 45,
+      "level": 61,
       "strength": 0
     },
     "grants_buff": null,
@@ -11043,7 +11166,7 @@
     "inventory_width": 2,
     "inherits_from": "Metadata/Items/Armours/Boots/AbstractBoots",
     "item_class": "Boots",
-    "name": "Runemastered Steeltoe Boots",
+    "name": "Runemastered Studded Boots",
     "properties": {
       "armour": null,
       "energy_shield": null,
@@ -11963,7 +12086,7 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsIntStr06.dds",
       "id": "FourBootsStrInt6_"
     },
     "requirements": {
@@ -12168,7 +12291,7 @@
       "default"
     ],
     "visual_identity": {
-      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt01.dds",
+      "dds_file": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt05.dds",
       "id": "FourBootsDexInt5"
     },
     "requirements": {
@@ -12191,20 +12314,20 @@
     "name": "Runemastered Grand Cuisses",
     "properties": {
       "armour": {
-        "max": 45,
-        "min": 45
+        "max": 67,
+        "min": 67
       },
       "energy_shield": {
-        "max": 12,
-        "min": 12
+        "max": 19,
+        "min": 19
       },
       "evasion": {
-        "max": 41,
-        "min": 41
+        "max": 61,
+        "min": 61
       },
       "ward": {
-        "max": 106,
-        "min": 106
+        "max": 148,
+        "min": 148
       },
       "movement_speed": null,
       "block": null,

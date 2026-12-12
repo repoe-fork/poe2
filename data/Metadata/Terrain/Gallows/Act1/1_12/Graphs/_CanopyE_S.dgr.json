@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act1/1_12/canopy_master.tsi"
   },
-  "edge_count": 16,
+  "edge_count": 17,
   "edge_types": {
     "Metadata/Terrain/Tools/void.et": {
       "id": "void",
@@ -68,7 +68,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 7,
+      "from": 16,
       "to": 0,
       "path": [],
       "unknown": [
@@ -402,6 +402,30 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 7,
+      "to": 16,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     }
   ],
   "fill_tiles": [
@@ -654,9 +678,11 @@
     "RestrictedGTs": null,
     "EnvironmentPreload": null,
     "Critters": "critters.clt",
-    "FileGroups": null
+    "FileGroups": null,
+    "ClientTileActivationDistanceUpscreen": null,
+    "ClientTileActivationDistanceDownscreen": null
   },
-  "node_count": 16,
+  "node_count": 17,
   "numbers": [
     0
   ],
@@ -840,7 +866,7 @@
     },
     {
       "numbers": [
-        2,
+        16,
         6
       ],
       "room": "highhut",
@@ -1053,6 +1079,30 @@
       ],
       "x": 219,
       "y": 196
+    },
+    {
+      "numbers": [
+        2,
+        16
+      ],
+      "room": "longhut",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 196,
+      "y": 81
     }
   ],
   "room_set": [
@@ -1225,7 +1275,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "longhut",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1234,7 +1284,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "longhut",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1243,7 +1293,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "longhut",
       "tile_tgt": null,
       "tile_parent": null
     },

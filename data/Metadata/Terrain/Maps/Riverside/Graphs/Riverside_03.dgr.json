@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Riverside/master.tsi"
   },
-  "edge_count": 14,
+  "edge_count": 15,
   "edge_types": {
     "Metadata/Terrain/Maps/Riverside/jungle_unwalkable_cliff.et": {
       "id": "JungleUnwalkableCliff",
@@ -24,7 +24,7 @@
   },
   "edges": [
     {
-      "from": 5,
+      "from": 14,
       "to": 1,
       "path": [],
       "unknown": [
@@ -358,6 +358,30 @@
       ],
       "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
       "color": "#FF5A5A5A"
+    },
+    {
+      "from": 5,
+      "to": 14,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Maps/Riverside/jungle_unwalkable_cliff.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Maps/Riverside/jungle_unwalkable_cliff.et",
+      "color": "#FF0000FF"
     }
   ],
   "fill_tiles": [
@@ -743,7 +767,7 @@
     "RoofFadeMode": "Tile",
     "DefaultKillZone": null
   },
-  "node_count": 14,
+  "node_count": 15,
   "numbers": [
     0
   ],
@@ -873,7 +897,7 @@
     {
       "numbers": [
         5,
-        0
+        14
       ],
       "room": "sink",
       "strings": [],
@@ -1085,6 +1109,30 @@
       ],
       "x": 58,
       "y": 196
+    },
+    {
+      "numbers": [
+        14,
+        0
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 173,
+      "y": 104
     }
   ],
   "room_set": [

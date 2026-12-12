@@ -2114,7 +2114,8 @@
     "TileMaterialOverrides": "material_overrides.tmo",
     "OverrideMonsterSpawns": "Outdoor",
     "ExtendActivationDistance": "Client",
-    "EnvironmentSector": "G4_3_1_boat\" \"ShipEnvironment"
+    "EnvironmentSector": "G4_3_1_boat\" \"ShipEnvironment",
+    "ClientTileActivationDistanceUpscreen": null
   },
   "node_count": 46,
   "numbers": [
@@ -2672,13 +2673,13 @@
     },
     {
       "numbers": [
+        18,
         20,
-        21,
-        18
+        21
       ],
-      "room": "",
+      "room": "map_piece",
       "strings": [],
-      "transform": "(best)",
+      "transform": "I",
       "unknown": [
         100,
         0,
@@ -2693,7 +2694,7 @@
         0
       ],
       "x": 334,
-      "y": 173
+      "y": 196
     },
     {
       "numbers": [
@@ -3373,7 +3374,7 @@
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
-      "room_tag": "special1",
+      "room_tag": "map_piece",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -3410,6 +3411,17 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "settlement3",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act4/4_3_1/Rooms/Unique/remnant_01.arm",
+      "prefix": null,
+      "suffix": [
+        "I"
+      ],
+      "tile_tag": null,
+      "room_tag": "remnant",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -5318,7 +5330,7 @@
       "file": "Metadata/Terrain/Islands/Tiles/TropicalIsland/UnwalkableCliff_Cv_Combo_02.tdt",
       "prefix": null,
       "suffix": null,
-      "tile_tag": null,
+      "tile_tag": "blocked",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/UnwalkableCliff_Cv_Combo_01.tgt",
       "tile_parent": null
@@ -6869,6 +6881,15 @@
       "tile_tag": null,
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/TropicalCliff_groundfill_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Islands/Tiles/TropicalIsland/Features/Shoreline_CarcassBomb_StOverlay_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "WhaleBomb",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Islands/Tiles/TropicalIsland/Shoreline_CarcassBomb_StOverlay_01.tgt",
       "tile_parent": null
     }
   ],

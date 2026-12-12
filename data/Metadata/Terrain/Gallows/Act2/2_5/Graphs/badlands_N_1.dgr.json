@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act2/2_5/master.tsi"
   },
-  "edge_count": 23,
+  "edge_count": 25,
   "edge_types": {
     "Metadata/Terrain/Desert/Badlands/bones_edge.et": {
       "id": "BonesEdge",
@@ -20,6 +20,10 @@
     "Metadata/Terrain/Gallows/Act2/2_5/Rooms/AbyssTrail/AbyssTrail.et": {
       "id": "AbyssTrail",
       "color": null
+    },
+    "Metadata/Terrain/Tools/void.et": {
+      "id": "void",
+      "color": "#FF141414"
     }
   },
   "edges": [
@@ -48,7 +52,7 @@
       "color": "#FFFFFFAA"
     },
     {
-      "from": 20,
+      "from": 25,
       "to": 3,
       "path": [],
       "unknown": [
@@ -574,6 +578,54 @@
       ],
       "edge_type": "Metadata/Terrain/Gallows/Act2/2_5/Rooms/AbyssTrail/AbyssTrail.et",
       "color": null
+    },
+    {
+      "from": 20,
+      "to": 25,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Desert/Badlands/bones_edge.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Desert/Badlands/bones_edge.et",
+      "color": "#FFFFFFAA"
+    },
+    {
+      "from": 26,
+      "to": 27,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -850,7 +902,7 @@
     "OverrideSpawns": "Outdoor",
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 25,
+  "node_count": 28,
   "numbers": [
     0
   ],
@@ -931,8 +983,8 @@
         "N",
         0
       ],
-      "x": 288,
-      "y": 173
+      "x": 265,
+      "y": 150
     },
     {
       "numbers": [
@@ -1031,7 +1083,7 @@
         0
       ],
       "x": 196,
-      "y": 150
+      "y": 127
     },
     {
       "numbers": [
@@ -1086,9 +1138,9 @@
     },
     {
       "numbers": [
-        17,
         11,
-        12
+        12,
+        17
       ],
       "room": "",
       "strings": [],
@@ -1107,7 +1159,7 @@
         0
       ],
       "x": 196,
-      "y": 104
+      "y": 81
     },
     {
       "numbers": [
@@ -1132,7 +1184,7 @@
         0
       ],
       "x": 242,
-      "y": 150
+      "y": 127
     },
     {
       "numbers": [
@@ -1156,7 +1208,7 @@
         0
       ],
       "x": 219,
-      "y": 173
+      "y": 150
     },
     {
       "numbers": [],
@@ -1204,7 +1256,7 @@
         0
       ],
       "x": 242,
-      "y": 127
+      "y": 104
     },
     {
       "numbers": [],
@@ -1351,7 +1403,7 @@
     },
     {
       "numbers": [
-        1,
+        23,
         18
       ],
       "room": "",
@@ -1468,6 +1520,76 @@
       ],
       "x": 104,
       "y": 58
+    },
+    {
+      "numbers": [
+        23,
+        1
+      ],
+      "room": "og",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 150,
+      "y": 150
+    },
+    {
+      "numbers": [
+        24
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 219,
+      "y": 173
+    },
+    {
+      "numbers": [
+        24
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 242,
+      "y": 173
     }
   ],
   "room_set": [

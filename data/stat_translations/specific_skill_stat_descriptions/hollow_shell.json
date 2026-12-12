@@ -1,61 +1,6 @@
 [
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[Ward|Runic Ward] spent\n% of spent [Ward|Runic Ward] granted as [Guard]@100%\n{0}%",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Pulse grants [Guard] equal to an additional {0}% of [Ward|Runic Ward] spent",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Pulse spends 100% of your [Ward|Runic Ward] to grant [Allies]\n[Guard] equal to {0}% of [Ward|Runic Ward] spent",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "skill_hollow_shell_spent_ward_%_to_grant_as_guard"
     ],
@@ -72,28 +17,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Pulse radius@{0}m",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_area_of_effect_radius"
     ],
@@ -110,48 +34,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": 10,
-            "max": 10,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Pulse radius is {0} metre",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "divide_by_ten_1dp_if_required"
-          ]
-        ],
-        "string": "Pulse radius is {0} metres",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "active_skill_base_area_of_effect_radius"
     ],
@@ -168,68 +51,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "+#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "{0} seconds to [Guard] duration",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Guard] duration is {0} second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Guard] duration is {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "base_skill_effect_duration"
     ],
@@ -246,66 +68,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "Per-target lockout time@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": 1000,
-            "max": 1000,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Cannot affect the same target more than once per second",
-        "reminder_text": null,
-        "is_markup": null
-      },
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "Cannot affect the same target more than once every {0} seconds",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "hollow_shell_per_target_cooldown_ms"
     ],
@@ -322,28 +85,7 @@
     "Traditional Chinese": null
   },
   {
-    "English": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          [
-            "milliseconds_to_seconds_2dp_if_required"
-          ]
-        ],
-        "string": "[Guard] duration@{0}s",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
+    "English": [],
     "ids": [
       "skill_effect_duration"
     ],

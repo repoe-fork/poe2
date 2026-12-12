@@ -1,0 +1,180 @@
+{
+  "data": {
+    "Default%": [
+      0,
+      0,
+      0
+    ],
+    "MasterFile": "Metadata/Terrain/Gallows/Act6/6_6_2/EndgameTransition/endgame_transition.tsi"
+  },
+  "edge_count": 0,
+  "edge_types": {},
+  "edges": [],
+  "fill_tiles": [
+    {
+      "file": "default",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Blank.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "BlackInsideWall",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/blackinsidewall_invisible.tdt",
+      "prefix": [
+        "1"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Blank_invisible.tgt",
+      "tile_parent": null
+    }
+  ],
+  "master": {
+    "ChestData": null,
+    "Doodads": null,
+    "EdgeCombination": null,
+    "FillTiles": "endgame_transition_fill_tiles.gft",
+    "MaterialsList": "endgame_transition_materials.mtd",
+    "OuterGroundType": "Metadata/Terrain/black_inside_wall.gt",
+    "Reskin": null,
+    "RoomSet": "endgame_transition_generate.rs",
+    "TileSet": "endgame_transition_tiles.tst",
+    "version": null,
+    "StoreyHeight": null,
+    "RoomUnitSize": null,
+    "RoomOverlap": null,
+    "OuterBufferSize": null,
+    "EdgePoints": null,
+    "Decals": null,
+    "Overlays": null,
+    "RestrictedGTs": null,
+    "EnvironmentPreload": null,
+    "Critters": null,
+    "FileGroups": null,
+    "EnvMargin": null,
+    "TileMaterialOverrides": "endgame_transition_material_overrides.tmo"
+  },
+  "node_count": 1,
+  "numbers": [
+    0
+  ],
+  "nodes": [
+    {
+      "numbers": [],
+      "room": "wakeup_scene",
+      "strings": [
+        "telepad10",
+        "entrance2"
+      ],
+      "transform": "R270",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 35,
+      "y": 35
+    }
+  ],
+  "room_set": [
+    {
+      "file": "Metadata/Terrain/Gallows/Act6/6_6_2/EndgameTransition/Rooms/wakeup_scene_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "wakeup_scene",
+      "tile_tgt": null,
+      "tile_parent": null
+    }
+  ],
+  "size": [
+    9,
+    8
+  ],
+  "strings": [
+    "",
+    "",
+    ""
+  ],
+  "tile_set": [
+    {
+      "file": "Metadata/Terrain/Blank.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Blank.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/forced_blank.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "forcedblank",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/ForcedBlank.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/blackinsidewall_invisible.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Blank_invisible.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Nightmare/EndgameTransition/wakeup_scene_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "WakeUp",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Nightmare/Tiles/EndgameTransition/wakeup_scene_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Nightmare/EndgameTransition/large_wakeup_scene_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "large_wakeup_scene",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Blank_invisible.tgt;Art/Models/Terrain/Nightmare/Tiles/EndgameTransition/wakeup_scene_01.tgt",
+      "tile_parent": null
+    }
+  ],
+  "version": 25,
+  "subgraphs": null,
+  "file_groups": null
+}

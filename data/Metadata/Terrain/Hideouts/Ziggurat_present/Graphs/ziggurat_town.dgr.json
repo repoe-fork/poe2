@@ -76,9 +76,10 @@
     "EnvironmentPreload": null,
     "Critters": null,
     "FileGroups": null,
-    "TileMaterialOverrides": "material_overrides.tmo"
+    "TileMaterialOverrides": "material_overrides.tmo",
+    "ClientTileActivationDistanceUpscreen": null
   },
-  "node_count": 1,
+  "node_count": 2,
   "numbers": [
     0
   ],
@@ -87,7 +88,8 @@
       "numbers": [],
       "room": "town",
       "strings": [
-        "default"
+        "default",
+        "telepad1"
       ],
       "transform": "I",
       "unknown": [
@@ -105,6 +107,31 @@
       ],
       "x": 12,
       "y": 12
+    },
+    {
+      "numbers": [],
+      "room": "graph",
+      "strings": [
+        "Metadata/Terrain/Hideouts/Ziggurat_present/ZigguratEntrance/Graphs/_ziggurat_entrance_01.dgr",
+        "6",
+        "6"
+      ],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 242,
+      "y": 12
     }
   ],
   "room_set": [
@@ -119,7 +146,7 @@
     }
   ],
   "size": [
-    9,
+    16,
     9
   ],
   "strings": [
@@ -2081,6 +2108,10 @@
     }
   ],
   "version": 25,
-  "subgraphs": null,
+  "subgraphs": {
+    "Metadata/Terrain/Hideouts/Ziggurat_present/ZigguratEntrance/Graphs/_ziggurat_entrance_01.dgr": [
+      "Metadata/Terrain/Hideouts/Ziggurat_present/ZigguratEntrance/Graphs/_ziggurat_entrance_01.dgr"
+    ]
+  },
   "file_groups": null
 }

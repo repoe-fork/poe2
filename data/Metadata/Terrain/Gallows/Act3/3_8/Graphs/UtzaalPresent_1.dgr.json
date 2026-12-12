@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act3/3_8/master.tsi"
   },
-  "edge_count": 45,
+  "edge_count": 46,
   "edge_types": {
     "Metadata/Terrain/Gallows/Act3/3_8/Rooms/flooded_canal.et": {
       "id": "SunkenCityCanal",
@@ -676,7 +676,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 33,
+      "from": 49,
       "to": 34,
       "path": [],
       "unknown": [
@@ -1106,6 +1106,30 @@
       ],
       "edge_type": "Metadata/Terrain/Tools/void.et",
       "color": "#FF141414"
+    },
+    {
+      "from": 33,
+      "to": 49,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     }
   ],
   "fill_tiles": [
@@ -1292,9 +1316,10 @@
     "DisableDoors": null,
     "//OverrideSpawns": "Outdoor",
     "TileMaterialOverrides": "material_overrides.tmo",
-    "UniqueMeshOverrideSet1": "5"
+    "UniqueMeshOverrideSet1": "5",
+    "ClientTileActivationDistanceDownscreen": null
   },
-  "node_count": 49,
+  "node_count": 50,
   "numbers": [
     0
   ],
@@ -1810,7 +1835,7 @@
       "numbers": [],
       "room": "graph",
       "strings": [
-        "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_1.dgr",
+        "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_1.dgr",
         "3",
         "3"
       ],
@@ -1835,7 +1860,7 @@
       "numbers": [],
       "room": "graph",
       "strings": [
-        "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_2.dgr",
+        "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_2.dgr",
         "3",
         "3"
       ],
@@ -1860,7 +1885,7 @@
       "numbers": [],
       "room": "graph",
       "strings": [
-        "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_3.dgr",
+        "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_3.dgr",
         "3",
         "3"
       ],
@@ -2106,7 +2131,7 @@
     },
     {
       "numbers": [
-        27,
+        45,
         26
       ],
       "room": "",
@@ -2483,6 +2508,30 @@
       ],
       "x": 127,
       "y": 150
+    },
+    {
+      "numbers": [
+        45,
+        27
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 196,
+      "y": 81
     }
   ],
   "room_set": [
@@ -2514,7 +2563,7 @@
       "tile_parent": null
     },
     {
-      "file": "Metadata/Terrain/Gallows/Act3/3_8/Rooms/Unique/Canel_Blockade_01.arm",
+      "file": "Metadata/Terrain/Gallows/Act3/3_8/Rooms/Unique/Canal_Blockade_01.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,
@@ -2591,6 +2640,17 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "interior_entrance_03",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act3/3_8/Rooms/Unique/Canal_Nest_01.arm",
+      "prefix": [
+        "//"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -3534,6 +3594,15 @@
       "tile_tag": "ViperRuined",
       "room_tag": null,
       "tile_tgt": "Art/Models/Terrain/Jungle/Tiles/SunkenCity/Present/Features/ViperRuined_01.tgt",
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Jungle/VaalExterior/Features/CanalNest_01.tdt",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": "Nest",
+      "room_tag": null,
+      "tile_tgt": "Art/Models/Terrain/Jungle/Tiles/SunkenCity/Present/Features/WaterWall_St_01.tgt",
       "tile_parent": null
     },
     {
@@ -5892,14 +5961,14 @@
   ],
   "version": 25,
   "subgraphs": {
-    "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_1.dgr": [
-      "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_1.dgr"
+    "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_1.dgr": [
+      "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_1.dgr"
     ],
-    "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_2.dgr": [
-      "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_2.dgr"
+    "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_2.dgr": [
+      "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_2.dgr"
     ],
-    "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_3.dgr": [
-      "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/Sunken_Interior_3.dgr"
+    "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_3.dgr": [
+      "Metadata/Terrain/Gallows/Act3/3_8/Subarea/Graphs/_Sunken_Interior_3.dgr"
     ]
   },
   "file_groups": null

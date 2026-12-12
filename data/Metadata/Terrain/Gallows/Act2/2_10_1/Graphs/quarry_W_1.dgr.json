@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Gallows/Act2/2_10_1/master.tsi"
   },
-  "edge_count": 30,
+  "edge_count": 32,
   "edge_types": {
     "Metadata/Terrain/Gallows/Act2/2_10_1/Rooms/cavern_room_thickwall.et": {
       "id": "CavernRoomThickWall",
@@ -360,7 +360,7 @@
       "color": "#FF5A5A5A"
     },
     {
-      "from": 7,
+      "from": 35,
       "to": 5,
       "path": [],
       "unknown": [
@@ -742,6 +742,54 @@
       ],
       "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
       "color": "#FF5A5A5A"
+    },
+    {
+      "from": 29,
+      "to": 34,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 7,
+      "to": 35,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        1,
+        "Metadata/Terrain/Dungeon/rooms.et",
+        0,
+        25,
+        0,
+        "",
+        50,
+        "",
+        0,
+        0,
+        "P",
+        "N",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
+      "color": "#FF5A5A5A"
     }
   ],
   "fill_tiles": [
@@ -878,12 +926,12 @@
     {
       "file": "Metadata/Terrain/Desert/Quarry/CartAssembly/Assembly_Long_01.tdt",
       "prefix": [
-        "15"
+        "//15"
       ],
       "suffix": null,
-      "tile_tag": "cart_lng_01",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Desert/Quarry/Assembly_Long_01.tgt",
+      "tile_tgt": null,
       "tile_parent": null
     },
     {
@@ -900,12 +948,34 @@
     {
       "file": "Metadata/Terrain/Desert/Quarry/CartAssembly/Assembly_Long_03.tdt",
       "prefix": [
+        "//15"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_10_1/Rooms/Fills/Assembly_Long_01.arm",
+      "prefix": [
         "15"
       ],
       "suffix": null,
-      "tile_tag": "cart_lng_03",
+      "tile_tag": null,
       "room_tag": null,
-      "tile_tgt": "Art/Models/Terrain/Desert/Quarry/Assembly_Long_03.tgt",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_10_1/Rooms/Fills/Assembly_Long_03.arm",
+      "prefix": [
+        "15"
+      ],
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
       "tile_parent": null
     },
     {
@@ -1126,7 +1196,7 @@
     "ExtendActivationDistance": "Client",
     "TileMaterialOverrides": "material_overrides.tmo"
   },
-  "node_count": 34,
+  "node_count": 36,
   "numbers": [
     0
   ],
@@ -1308,7 +1378,7 @@
     },
     {
       "numbers": [
-        14
+        31
       ],
       "room": "entrance2",
       "strings": [
@@ -1328,7 +1398,7 @@
         "N",
         0
       ],
-      "x": 58,
+      "x": 12,
       "y": 219
     },
     {
@@ -1836,7 +1906,8 @@
     },
     {
       "numbers": [
-        26
+        26,
+        30
       ],
       "room": "",
       "strings": [],
@@ -1908,9 +1979,9 @@
       "numbers": [
         29
       ],
-      "room": "jamanra",
+      "room": "mining_beasts",
       "strings": [],
-      "transform": "(best)",
+      "transform": "FR270",
       "unknown": [
         100,
         0,
@@ -1924,7 +1995,7 @@
         "N",
         0
       ],
-      "x": 104,
+      "x": 127,
       "y": 81
     },
     {
@@ -1951,6 +2022,53 @@
       ],
       "x": 127,
       "y": 58
+    },
+    {
+      "numbers": [
+        30
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 58,
+      "y": 35
+    },
+    {
+      "numbers": [
+        14,
+        31
+      ],
+      "room": "jamanra",
+      "strings": [],
+      "transform": "FI",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "N",
+        0
+      ],
+      "x": 81,
+      "y": 219
     }
   ],
   "room_set": [
@@ -2117,6 +2235,15 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "pit",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Gallows/Act2/2_10_1/Rooms/Unique/landmark_beasts_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "mining_beasts",
       "tile_tgt": null,
       "tile_parent": null
     },
