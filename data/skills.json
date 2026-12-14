@@ -524575,6 +524575,11 @@
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ]
         },
@@ -544415,7 +544420,13 @@
         },
         "static": {
           "damage_multiplier": 130,
-          "stats": []
+          "stats": [
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
+            }
+          ]
         },
         "translation_file": "skill_stat_descriptions.txt"
       }
@@ -544460,6 +544471,11 @@
             },
             {
               "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -544508,6 +544524,11 @@
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ]
         },
@@ -544549,6 +544570,11 @@
           "stats": [
             {
               "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -544743,6 +544769,11 @@
               "id": "voll_slam_damage_+%_final_at_centre",
               "type": "constant",
               "value": 33
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ]
         },
@@ -607511,18 +607542,18 @@
           "crit_chance": 500,
           "stat_text": {
             "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 40% of [Physical|Physical] damage to [Fire|Fire] damage",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 30 to 45 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 21 to 32 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 30
+              "value": 21
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 45
+              "value": 32
             },
             {
               "id": "active_skill_base_physical_damage_%_to_convert_to_fire",
@@ -608134,18 +608165,18 @@
           "stat_text": {
             "active_skill_ignite_chance_+%_final": "Inflicts 166% more [Flammability] [BuffMagnitude|Magnitude]",
             "active_skill_ignite_effect_+%_final": "3500% more [Ignite] [BuffMagnitude|Magnitude]",
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 3 to 5 [Fire] Damage"
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 2 to 3 [Fire] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 3
+              "value": 2
             },
             {
               "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 5
+              "value": 3
             },
             {
               "id": "active_skill_ignite_chance_+%_final",
@@ -608228,18 +608259,18 @@
           "stat_text": {
             "active_skill_ignite_chance_+%_final": "Inflicts 166% more [Flammability] [BuffMagnitude|Magnitude]",
             "active_skill_ignite_effect_+%_final": "3500% more [Ignite] [BuffMagnitude|Magnitude]",
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 3 to 5 [Fire] Damage"
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 2 to 3 [Fire] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 3
+              "value": 2
             },
             {
               "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 5
+              "value": 3
             },
             {
               "id": "active_skill_ignite_chance_+%_final",
@@ -608321,18 +608352,18 @@
           "crit_chance": 550,
           "stat_text": {
             "active_skill_shock_as_though_damage_+%_final": "[Shock|Shocks] Enemies as though dealing 50% more Damage",
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 24 to 44 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 35 to 66 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 24
+              "value": 35
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 44
+              "value": 66
             },
             {
               "id": "active_skill_shock_as_though_damage_+%_final",
@@ -608388,18 +608419,18 @@
           "crit_chance": 550,
           "stat_text": {
             "active_skill_shock_as_though_damage_+%_final": "[Shock|Shocks] Enemies as though dealing 100% more Damage",
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 34 to 64 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 35 to 66 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 34
+              "value": 35
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 64
+              "value": 66
             },
             {
               "id": "active_skill_shock_as_though_damage_+%_final",
@@ -608457,18 +608488,18 @@
             "active_skill_shock_duration_+%_final": "200% more [Shock] duration",
             "active_skill_shock_effect_+%_final": "100% more [BuffMagnitude|Magnitude] of [Shock|Shock] inflicted",
             "always_shock": "Hits always Shock",
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 51 to 94 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 35 to 66 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 51
+              "value": 35
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 94
+              "value": 66
             },
             {
               "id": "active_skill_shock_effect_+%_final",
@@ -615519,6 +615550,11 @@
             },
             {
               "id": "base_is_projectile",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -630233,6 +630269,11 @@
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -630293,6 +630334,11 @@
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -630351,6 +630397,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -630710,6 +630761,11 @@
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -630771,6 +630827,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -630891,6 +630952,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -631097,6 +631163,11 @@
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -631155,6 +631226,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -631217,6 +631293,11 @@
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -631275,6 +631356,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -631345,6 +631431,11 @@
             },
             {
               "id": "action_do_not_face_target",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -631606,6 +631697,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -641192,18 +641288,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 39 to 117 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 10 to 29 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 39
+              "value": 10
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 117
+              "value": 29
             },
             {
               "id": "is_area_damage",
@@ -798714,7 +798810,7 @@
         },
         "static": {
           "crit_chance": 500,
-          "damage_multiplier": 135,
+          "damage_multiplier": 95,
           "stat_text": {
             "skill_can_fire_arrows": ""
           },
@@ -798795,7 +798891,7 @@
         },
         "static": {
           "crit_chance": 500,
-          "damage_multiplier": 95,
+          "damage_multiplier": 73,
           "stat_text": {
             "skill_can_fire_arrows": ""
           },
@@ -857511,6 +857607,11 @@
               "id": "projectiles_travel_at_fixed_height",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -857638,6 +857739,11 @@
               "id": "projectiles_travel_at_fixed_height",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -857763,6 +857869,11 @@
             },
             {
               "id": "projectiles_travel_at_fixed_height",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -1115581,7 +1115692,7 @@
     "active_skill": {
       "description": "Dash to your target and gut them to [InflictWeakness|Inflict a Weakness], with [HeavyStun|Heavy Stunned] targets having more of their Life affected. Enemies which have had a [RevealWeakness|Weakness] applied this way are immune to additional [InflictWeakness|Inflicted Weaknesses] until they are [HeavyStun|Heavy Stunned]. Apply an additional [RevealWeakness|Weakness] if used while [DualWield|dual-wielding]. ",
       "display_name": "Skewer",
-      "id": "Skewer",
+      "id": "skewer",
       "is_manually_casted": true,
       "is_skill_totem": false,
       "stat_conversions": {},
@@ -1116005,7 +1116116,7 @@
             "skill_specific_stat_description_mode"
           ]
         },
-        "translation_file": "specific_skill_stat_descriptions/Skewer.csd"
+        "translation_file": "specific_skill_stat_descriptions/skewer.csd"
       }
     ],
     "static": {
@@ -1260358,6 +1260469,11 @@
               "id": "action_do_not_face_target",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -1260438,6 +1260554,11 @@
               "id": "action_do_not_face_target",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
@@ -1260515,6 +1260636,11 @@
             },
             {
               "id": "action_do_not_face_target",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -1260798,6 +1260924,11 @@
             },
             {
               "id": "use_scaled_contact_offset",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -1393857,46 +1393988,206 @@
     "cast_time": 1000,
     "is_support": false,
     "per_level": {
-      "1": {},
-      "10": {},
-      "11": {},
-      "12": {},
-      "13": {},
-      "14": {},
-      "15": {},
-      "16": {},
-      "17": {},
-      "18": {},
-      "19": {},
-      "2": {},
-      "20": {},
-      "21": {},
-      "22": {},
-      "23": {},
-      "24": {},
-      "25": {},
-      "26": {},
-      "27": {},
-      "28": {},
-      "29": {},
-      "3": {},
-      "30": {},
-      "31": {},
-      "32": {},
-      "33": {},
-      "34": {},
-      "35": {},
-      "36": {},
-      "37": {},
-      "38": {},
-      "39": {},
-      "4": {},
-      "40": {},
-      "5": {},
-      "6": {},
-      "7": {},
-      "8": {},
-      "9": {}
+      "1": {
+        "costs": {
+          "Mana": 9
+        }
+      },
+      "10": {
+        "costs": {
+          "Mana": 27
+        }
+      },
+      "11": {
+        "costs": {
+          "Mana": 29
+        }
+      },
+      "12": {
+        "costs": {
+          "Mana": 32
+        }
+      },
+      "13": {
+        "costs": {
+          "Mana": 35
+        }
+      },
+      "14": {
+        "costs": {
+          "Mana": 38
+        }
+      },
+      "15": {
+        "costs": {
+          "Mana": 42
+        }
+      },
+      "16": {
+        "costs": {
+          "Mana": 46
+        }
+      },
+      "17": {
+        "costs": {
+          "Mana": 50
+        }
+      },
+      "18": {
+        "costs": {
+          "Mana": 54
+        }
+      },
+      "19": {
+        "costs": {
+          "Mana": 58
+        }
+      },
+      "2": {
+        "costs": {
+          "Mana": 10
+        }
+      },
+      "20": {
+        "costs": {
+          "Mana": 63
+        }
+      },
+      "21": {
+        "costs": {
+          "Mana": 68
+        }
+      },
+      "22": {
+        "costs": {
+          "Mana": 73
+        }
+      },
+      "23": {
+        "costs": {
+          "Mana": 79
+        }
+      },
+      "24": {
+        "costs": {
+          "Mana": 85
+        }
+      },
+      "25": {
+        "costs": {
+          "Mana": 91
+        }
+      },
+      "26": {
+        "costs": {
+          "Mana": 98
+        }
+      },
+      "27": {
+        "costs": {
+          "Mana": 105
+        }
+      },
+      "28": {
+        "costs": {
+          "Mana": 113
+        }
+      },
+      "29": {
+        "costs": {
+          "Mana": 121
+        }
+      },
+      "3": {
+        "costs": {
+          "Mana": 12
+        }
+      },
+      "30": {
+        "costs": {
+          "Mana": 129
+        }
+      },
+      "31": {
+        "costs": {
+          "Mana": 138
+        }
+      },
+      "32": {
+        "costs": {
+          "Mana": 148
+        }
+      },
+      "33": {
+        "costs": {
+          "Mana": 158
+        }
+      },
+      "34": {
+        "costs": {
+          "Mana": 169
+        }
+      },
+      "35": {
+        "costs": {
+          "Mana": 180
+        }
+      },
+      "36": {
+        "costs": {
+          "Mana": 192
+        }
+      },
+      "37": {
+        "costs": {
+          "Mana": 205
+        }
+      },
+      "38": {
+        "costs": {
+          "Mana": 218
+        }
+      },
+      "39": {
+        "costs": {
+          "Mana": 232
+        }
+      },
+      "4": {
+        "costs": {
+          "Mana": 14
+        }
+      },
+      "40": {
+        "costs": {
+          "Mana": 247
+        }
+      },
+      "5": {
+        "costs": {
+          "Mana": 15
+        }
+      },
+      "6": {
+        "costs": {
+          "Mana": 17
+        }
+      },
+      "7": {
+        "costs": {
+          "Mana": 19
+        }
+      },
+      "8": {
+        "costs": {
+          "Mana": 22
+        }
+      },
+      "9": {
+        "costs": {
+          "Mana": 24
+        }
+      }
     },
     "stat_sets": [
       {
