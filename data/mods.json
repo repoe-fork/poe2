@@ -137878,6 +137878,42 @@
     "gold_value": null,
     "grants_skill_gems": []
   },
+  "UniqueColdDamageOnWeapon1": {
+    "adds_tags": [
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods"
+    ],
+    "domain": "item",
+    "generation_type": "unique",
+    "generation_weights": [],
+    "grants_effects": [],
+    "groups": [
+      "WeaponDamageTypePrefix"
+    ],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold"
+    ],
+    "is_essence_only": null,
+    "name": "",
+    "required_level": 1,
+    "spawn_weights": [],
+    "stats": [
+      {
+        "id": "cold_damage_+%",
+        "max": 140,
+        "min": 100
+      }
+    ],
+    "text": "(100-140)% increased [Cold] Damage",
+    "type": "ColdDamageWeaponPrefix",
+    "gold_value": null,
+    "grants_skill_gems": []
+  },
   "UniqueLightningDamageOnWeapon1": {
     "adds_tags": [
       "no_fire_spell_mods",
@@ -165138,13 +165174,11 @@
     "generation_weights": [],
     "grants_effects": [],
     "groups": [
-      "CausesPoisonOnCrit"
+      "PoisonChanceIncrease"
     ],
     "implicit_tags": [
       "poison",
       "chaos",
-      "attack",
-      "critical",
       "ailment"
     ],
     "is_essence_only": null,
@@ -165153,13 +165187,13 @@
     "spawn_weights": [],
     "stats": [
       {
-        "id": "poison_on_critical_strike",
+        "id": "poison_on_ambushing_hit",
         "max": 1,
         "min": 1
       }
     ],
-    "text": "[Critical|Critical Hits] [Poison] the enemy",
-    "type": "PoisonOnCrit",
+    "text": "[Ambushing] [Hit|Hits] inflict [Poison]",
+    "type": "PoisonOnAmbushingHit",
     "gold_value": null,
     "grants_skill_gems": []
   },
@@ -172807,12 +172841,12 @@
     "spawn_weights": [],
     "stats": [
       {
-        "id": "recover_4_life_per_x_life_regeneration_per_minute_every_4_seconds",
-        "max": 12,
-        "min": 12
+        "id": "recover_4_life_per_30_life_regeneration_per_minute_every_4_seconds",
+        "max": 1,
+        "min": 1
       }
     ],
-    "text": "Every 4 seconds, Recover 4 Life for every 0.2 Life Recovery per second from Regeneration",
+    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
     "type": "RecoverLifeBasedOnRegen",
     "gold_value": null,
     "grants_skill_gems": []
@@ -559648,11 +559682,11 @@
     "stats": [
       {
         "id": "movement_speed_penalty_+%_while_performing_ready_stance",
-        "max": 22,
-        "min": 14
+        "max": -14,
+        "min": -22
       }
     ],
-    "text": "(14-22)% increased Movement Speed Penalty while [ReadyStance|Readied]",
+    "text": "(22-14)% reduced Movement Speed Penalty while [ReadyStance|Readied]",
     "type": "ReadyStanceMovementPenalty",
     "gold_value": null,
     "grants_skill_gems": []
@@ -560185,11 +560219,11 @@
     "stats": [
       {
         "id": "movement_speed_penalty_+%_while_performing_ready_stance",
-        "max": 30,
-        "min": 20
+        "max": -20,
+        "min": -30
       }
     ],
-    "text": "(20-30)% increased Movement Speed Penalty while [ReadyStance|Readied]",
+    "text": "(30-20)% reduced Movement Speed Penalty while [ReadyStance|Readied]",
     "type": "ReadyStanceMovementPenalty",
     "gold_value": null,
     "grants_skill_gems": []
@@ -639211,11 +639245,11 @@
     "stats": [
       {
         "id": "base_life_leech_from_physical_attack_damage_permyriad_on_opening_strike",
-        "max": 100,
-        "min": 100
+        "max": 3000,
+        "min": 3000
       }
     ],
-    "text": "[OpeningBlow|Opening Blows] [LifeLeech|Leech] 1% of [Physical] [Attack] Damage as Life",
+    "text": "[OpeningBlow|Opening Blows] [LifeLeech|Leech] 30% of [Physical] [Attack] Damage as Life",
     "type": "OpeningStrikeLifeLeech",
     "gold_value": null,
     "grants_skill_gems": []
@@ -652028,7 +652062,7 @@
     "groups": [],
     "implicit_tags": [],
     "is_essence_only": null,
-    "name": "- Point Blank",
+    "name": "- Far Shot",
     "required_level": 1,
     "spawn_weights": [
       {
@@ -653524,7 +653558,7 @@
     "groups": [],
     "implicit_tags": [],
     "is_essence_only": null,
-    "name": "- Far Shot",
+    "name": "- Point Blank",
     "required_level": 1,
     "spawn_weights": [
       {
@@ -654222,7 +654256,7 @@
     "spawn_weights": [
       {
         "tag": "default",
-        "weight": 1
+        "weight": 0
       }
     ],
     "stats": [
@@ -654643,7 +654677,7 @@
         "min": 10
       }
     ],
-    "text": null,
+    "text": "[Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal (10-15)% more Damage",
     "type": "AssassinCoinPriceofPower",
     "gold_value": null,
     "grants_skill_gems": []
@@ -654770,7 +654804,7 @@
         "min": 1
       }
     ],
-    "text": null,
+    "text": "Enemy [Critical|Critical Hit Chance] against you is [Unlucky]",
     "type": "CritChanceAgainstYouUnlucky",
     "gold_value": null,
     "grants_skill_gems": []
@@ -655234,7 +655268,7 @@
         "min": 8
       }
     ],
-    "text": null,
+    "text": "(8-10)% increased [BuffEffect|Effect] of [ArcaneSurge|Arcane Surge] on you per ten percent missing Mana",
     "type": "AssassinCoinForceofWill",
     "gold_value": null,
     "grants_skill_gems": []
@@ -656117,7 +656151,7 @@
         "min": 30
       }
     ],
-    "text": null,
+    "text": "(30-50)% of [ElementalDamage|Elemental Damage] is taken from Mana before Life",
     "type": "ElementalDamageRemovedFromManaBeforeLife",
     "gold_value": null,
     "grants_skill_gems": []
@@ -656203,13 +656237,13 @@
     ],
     "stats": [
       {
-        "id": "local_charm_slots",
+        "id": "num_charm_slots",
         "max": 1,
         "min": 1
       }
     ],
-    "text": "Has 1 [Charm] Slot",
-    "type": "CharmSlots",
+    "text": "+1 [Charm] Slot",
+    "type": "GlobalAdditionalCharm",
     "gold_value": null,
     "grants_skill_gems": []
   },

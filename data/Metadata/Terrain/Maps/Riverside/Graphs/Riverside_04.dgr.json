@@ -7,7 +7,7 @@
     ],
     "MasterFile": "Metadata/Terrain/Maps/Riverside/master.tsi"
   },
-  "edge_count": 15,
+  "edge_count": 17,
   "edge_types": {
     "Metadata/Terrain/Maps/Riverside/jungle_unwalkable_cliff.et": {
       "id": "JungleUnwalkableCliff",
@@ -17,9 +17,9 @@
       "id": "JungleCliff",
       "color": "#ff00ffad"
     },
-    "Metadata/Terrain/Dungeon/rooms.et": {
-      "id": "rooms",
-      "color": "#FF5A5A5A"
+    "Metadata/Terrain/Tools/void.et": {
+      "id": "void",
+      "color": "#FF141414"
     }
   },
   "edges": [
@@ -361,27 +361,75 @@
     },
     {
       "from": 14,
-      "to": 8,
+      "to": 15,
       "path": [],
       "unknown": [
         100,
         0,
         0,
-        "Metadata/Terrain/Dungeon/rooms.et",
+        "Metadata/Terrain/Tools/void.et",
         0,
         0,
         0,
         "",
-        100,
+        0,
         "",
         0,
         0,
         "P",
-        "N",
+        "V",
         1
       ],
-      "edge_type": "Metadata/Terrain/Dungeon/rooms.et",
-      "color": "#FF5A5A5A"
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "path": [],
+      "unknown": [
+        100,
+        0,
+        0,
+        "Metadata/Terrain/Tools/void.et",
+        0,
+        0,
+        0,
+        "",
+        0,
+        "",
+        0,
+        0,
+        "P",
+        "V",
+        1
+      ],
+      "edge_type": "Metadata/Terrain/Tools/void.et",
+      "color": "#FF141414"
     }
   ],
   "fill_tiles": [
@@ -767,7 +815,7 @@
     "RoofFadeMode": "Tile",
     "DefaultKillZone": null
   },
-  "node_count": 15,
+  "node_count": 18,
   "numbers": [
     0
   ],
@@ -969,10 +1017,9 @@
     {
       "numbers": [
         8,
-        11,
-        14
+        11
       ],
-      "room": "",
+      "room": "checkpoint_st",
       "strings": [],
       "transform": "(best)",
       "unknown": [
@@ -981,7 +1028,7 @@
         0,
         0,
         0,
-        "-23",
+        0,
         0,
         0,
         0,
@@ -997,7 +1044,9 @@
         12
       ],
       "room": "",
-      "strings": [],
+      "strings": [
+        "size:2x2"
+      ],
       "transform": "(best)",
       "unknown": [
         100,
@@ -1021,7 +1070,9 @@
         1
       ],
       "room": "",
-      "strings": [],
+      "strings": [
+        "size:2x2"
+      ],
       "transform": "(best)",
       "unknown": [
         100,
@@ -1045,7 +1096,9 @@
         10
       ],
       "room": "",
-      "strings": [],
+      "strings": [
+        "size:2x2"
+      ],
       "transform": "(best)",
       "unknown": [
         100,
@@ -1053,7 +1106,7 @@
         0,
         0,
         0,
-        "-23",
+        0,
         0,
         0,
         0,
@@ -1069,7 +1122,9 @@
         8
       ],
       "room": "",
-      "strings": [],
+      "strings": [
+        "size:2x2"
+      ],
       "transform": "(best)",
       "unknown": [
         100,
@@ -1115,9 +1170,9 @@
       "numbers": [
         14
       ],
-      "room": "checkpoint",
+      "room": "",
       "strings": [],
-      "transform": "FI",
+      "transform": "(best)",
       "unknown": [
         100,
         0,
@@ -1128,10 +1183,81 @@
         0,
         0,
         0,
-        "N",
+        "V",
         0
       ],
-      "x": 35,
+      "x": 12,
+      "y": 196
+    },
+    {
+      "numbers": [
+        15,
+        14
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 58,
+      "y": 196
+    },
+    {
+      "numbers": [
+        15,
+        16
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 58,
+      "y": 173
+    },
+    {
+      "numbers": [
+        16
+      ],
+      "room": "",
+      "strings": [],
+      "transform": "(best)",
+      "unknown": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "V",
+        0
+      ],
+      "x": 12,
       "y": 173
     }
   ],
@@ -1205,6 +1331,33 @@
       "suffix": null,
       "tile_tag": null,
       "room_tag": "mission",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/cliff_checkpoint_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint_st",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/cliff_checkpoint_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint_st",
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/cliff_checkpoint_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": "checkpoint_st",
       "tile_tgt": null,
       "tile_parent": null
     },
@@ -1354,6 +1507,87 @@
     },
     {
       "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_st_10.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_cv_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_cv_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_cv_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_cc_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_cc_02.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_cc_03.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_1x1_st_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_1x1_cc_01.arm",
+      "prefix": null,
+      "suffix": null,
+      "tile_tag": null,
+      "room_tag": null,
+      "tile_tgt": null,
+      "tile_parent": null
+    },
+    {
+      "file": "Metadata/Terrain/Maps/Riverside/Rooms/Border/jungle_cliff_1x1_cv_01.arm",
       "prefix": null,
       "suffix": null,
       "tile_tag": null,

@@ -456,7 +456,8 @@
         "Physical",
         "UsableWhileMoving",
         "Duration",
-        "Triggerable"
+        "Triggerable",
+        "Cascadable"
       ],
       "weapon_restrictions": []
     },
@@ -529,6 +530,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -543,6 +545,7 @@
               {
                 "value": 27
               },
+              null,
               null,
               null,
               null,
@@ -575,6 +578,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -589,6 +593,7 @@
               {
                 "value": 53
               },
+              null,
               null,
               null,
               null,
@@ -621,6 +626,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -635,6 +641,7 @@
               {
                 "value": 87
               },
+              null,
               null,
               null,
               null,
@@ -667,6 +674,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -681,6 +689,7 @@
               {
                 "value": 131
               },
+              null,
               null,
               null,
               null,
@@ -713,6 +722,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -727,6 +737,7 @@
               {
                 "value": 189
               },
+              null,
               null,
               null,
               null,
@@ -759,6 +770,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -773,6 +785,7 @@
               {
                 "value": 265
               },
+              null,
               null,
               null,
               null,
@@ -805,6 +818,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -819,6 +833,7 @@
               {
                 "value": 365
               },
+              null,
               null,
               null,
               null,
@@ -851,6 +866,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -865,6 +881,7 @@
               {
                 "value": 496
               },
+              null,
               null,
               null,
               null,
@@ -897,6 +914,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -911,6 +929,7 @@
               {
                 "value": 670
               },
+              null,
               null,
               null,
               null,
@@ -943,6 +962,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -957,6 +977,7 @@
               {
                 "value": 902
               },
+              null,
               null,
               null,
               null,
@@ -989,6 +1010,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1003,6 +1025,7 @@
               {
                 "value": 1210
               },
+              null,
               null,
               null,
               null,
@@ -1035,6 +1058,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1049,6 +1073,7 @@
               {
                 "value": 1625
               },
+              null,
               null,
               null,
               null,
@@ -1081,6 +1106,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1095,6 +1121,7 @@
               {
                 "value": 2184
               },
+              null,
               null,
               null,
               null,
@@ -1127,6 +1154,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1141,6 +1169,7 @@
               {
                 "value": 2942
               },
+              null,
               null,
               null,
               null,
@@ -1173,6 +1202,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1187,6 +1217,7 @@
               {
                 "value": 3976
               },
+              null,
               null,
               null,
               null,
@@ -1219,6 +1250,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1233,6 +1265,7 @@
               {
                 "value": 5395
               },
+              null,
               null,
               null,
               null,
@@ -1265,6 +1298,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1279,6 +1313,7 @@
               {
                 "value": 7354
               },
+              null,
               null,
               null,
               null,
@@ -1311,6 +1346,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1325,6 +1361,7 @@
               {
                 "value": 10074
               },
+              null,
               null,
               null,
               null,
@@ -1357,6 +1394,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1371,6 +1409,7 @@
               {
                 "value": 13876
               },
+              null,
               null,
               null,
               null,
@@ -1403,6 +1442,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1417,6 +1457,7 @@
               {
                 "value": 19225
               },
+              null,
               null,
               null,
               null,
@@ -1465,6 +1506,11 @@
               "id": "active_skill_base_area_of_effect_radius",
               "type": "constant",
               "value": 21
+            },
+            {
+              "id": "active_skill_base_secondary_area_of_effect_radius",
+              "type": "constant",
+              "value": 20
             },
             {
               "id": "living_bomb_base_number_of_bombs_allowed",
@@ -83238,50 +83284,770 @@
         "id": "BlazingGlarePlayer",
         "label": null,
         "per_level": {
-          "1": {},
-          "2": {},
-          "3": {},
-          "4": {},
-          "5": {},
-          "6": {},
-          "7": {},
-          "8": {},
-          "9": {},
-          "10": {},
-          "11": {},
-          "12": {},
-          "13": {},
-          "14": {},
-          "15": {},
-          "16": {},
-          "17": {},
-          "18": {},
-          "19": {},
-          "20": {},
-          "21": {},
-          "22": {},
-          "23": {},
-          "24": {},
-          "25": {},
-          "26": {},
-          "27": {},
-          "28": {},
-          "29": {},
-          "30": {},
-          "31": {},
-          "32": {},
-          "33": {},
-          "34": {},
-          "35": {},
-          "36": {},
-          "37": {},
-          "38": {},
-          "39": {},
-          "40": {}
+          "1": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 11 to 16 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 11
+              },
+              {
+                "value": 16
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "2": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 14 to 22 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 14
+              },
+              {
+                "value": 22
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "3": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 20 to 30 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 20
+              },
+              {
+                "value": 30
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "4": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 26 to 39 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 26
+              },
+              {
+                "value": 39
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "5": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 33 to 49 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 33
+              },
+              {
+                "value": 49
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "6": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 41 to 61 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 41
+              },
+              {
+                "value": 61
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "7": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 49 to 74 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 49
+              },
+              {
+                "value": 74
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "8": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 59 to 89 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 59
+              },
+              {
+                "value": 89
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "9": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 71 to 106 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 71
+              },
+              {
+                "value": 106
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "10": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 84 to 126 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 84
+              },
+              {
+                "value": 126
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "11": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 98 to 148 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 98
+              },
+              {
+                "value": 148
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "12": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 115 to 173 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 115
+              },
+              {
+                "value": 173
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "13": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 134 to 201 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 134
+              },
+              {
+                "value": 201
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "14": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 156 to 233 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 156
+              },
+              {
+                "value": 233
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "15": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 180 to 270 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 180
+              },
+              {
+                "value": 270
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "16": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 208 to 312 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 208
+              },
+              {
+                "value": 312
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "17": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 240 to 360 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 240
+              },
+              {
+                "value": 360
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "18": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 276 to 415 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 276
+              },
+              {
+                "value": 415
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "19": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 318 to 477 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 318
+              },
+              {
+                "value": 477
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "20": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 366 to 548 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 366
+              },
+              {
+                "value": 548
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "21": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 420 to 630 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 420
+              },
+              {
+                "value": 630
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "22": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 482 to 724 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 482
+              },
+              {
+                "value": 724
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "23": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 554 to 831 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 554
+              },
+              {
+                "value": 831
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "24": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 636 to 954 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 636
+              },
+              {
+                "value": 954
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "25": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 731 to 1096 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 731
+              },
+              {
+                "value": 1096
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "26": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 840 to 1260 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 840
+              },
+              {
+                "value": 1260
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "27": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 965 to 1448 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 965
+              },
+              {
+                "value": 1448
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "28": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 1110 to 1666 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 1110
+              },
+              {
+                "value": 1666
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "29": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 1278 to 1917 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 1278
+              },
+              {
+                "value": 1917
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "30": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 1472 to 2208 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 1472
+              },
+              {
+                "value": 2208
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "31": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 1696 to 2545 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 1696
+              },
+              {
+                "value": 2545
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "32": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 1957 to 2936 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 1957
+              },
+              {
+                "value": 2936
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "33": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 2260 to 3390 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 2260
+              },
+              {
+                "value": 3390
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "34": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 2612 to 3918 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 2612
+              },
+              {
+                "value": 3918
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "35": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 3023 to 4534 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 3023
+              },
+              {
+                "value": 4534
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "36": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 3501 to 5252 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 3501
+              },
+              {
+                "value": 5252
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "37": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 4061 to 6091 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 4061
+              },
+              {
+                "value": 6091
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "38": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 4715 to 7073 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 4715
+              },
+              {
+                "value": 7073
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "39": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 5482 to 8223 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 5482
+              },
+              {
+                "value": 8223
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "40": {
+            "stat_text": {
+              "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 6382 to 9572 [Fire] Damage"
+            },
+            "stats": [
+              {
+                "value": 6382
+              },
+              {
+                "value": 9572
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
         },
         "static": {
           "alt_quality_stats": [],
-          "crit_chance": 500,
+          "crit_chance": 700,
           "quality_stats": [
             {
               "stat": "{base_cooldown_speed_+%}% increased [CooldownRecovery|Cooldown Recovery Rate]",
@@ -83292,10 +84058,17 @@
           ],
           "stat_text": {
             "cast_when_hit_%": "Trigger this Spell when you're Hit",
-            "global_chance_to_blind_on_hit_%": "[Blind] enemies on [Hit]",
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 300 to 520 [Fire] Damage"
+            "global_chance_to_blind_on_hit_%": "[Blind] enemies on [Hit]"
           },
           "stats": [
+            {
+              "id": "spell_minimum_base_fire_damage",
+              "type": "float"
+            },
+            {
+              "id": "spell_maximum_base_fire_damage",
+              "type": "float"
+            },
             {
               "id": "active_skill_base_area_of_effect_radius",
               "type": "constant",
@@ -83312,17 +84085,17 @@
               "value": 100
             },
             {
-              "id": "spell_minimum_base_fire_damage",
-              "type": "additional",
-              "value": 300
-            },
-            {
-              "id": "spell_maximum_base_fire_damage",
-              "type": "additional",
-              "value": 520
-            },
-            {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "display_statset_hide_usage_stats",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_show_average_damage_instead_of_dps",
               "type": "implicit",
               "value": 1
             }
@@ -83345,7 +84118,7 @@
   },
   "BlazingVortexPlayer": {
     "active_skill": {
-      "description": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices.",
+      "description": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Blazing Vortex",
       "id": "blazing_vortex",
       "is_manually_casted": true,
@@ -98363,6 +99136,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 25
               },
@@ -98376,6 +99150,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 45 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98405,6 +99180,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 77
               },
@@ -98418,6 +99194,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 116 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98447,6 +99224,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 162
               },
@@ -98460,6 +99238,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 215 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98489,6 +99268,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 275
               },
@@ -98502,6 +99282,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 342 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98531,6 +99312,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 416
               },
@@ -98544,6 +99326,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 497 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98573,6 +99356,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 586
               },
@@ -98586,6 +99370,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 683 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98615,6 +99400,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 788
               },
@@ -98628,6 +99414,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 901 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98657,6 +99444,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 1022
               },
@@ -98670,6 +99458,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 1151 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98699,6 +99488,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 1288
               },
@@ -98712,6 +99502,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 1433 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98741,6 +99532,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 1586
               },
@@ -98754,6 +99546,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 1747 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98783,6 +99576,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 1917
               },
@@ -98796,6 +99590,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 2096 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98825,6 +99620,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 2284
               },
@@ -98838,6 +99634,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 2481 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98867,6 +99664,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 2687
               },
@@ -98880,6 +99678,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 2902 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98909,6 +99708,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 3126
               },
@@ -98922,6 +99722,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 3359 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98951,6 +99752,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 3601
               },
@@ -98964,6 +99766,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 3852 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -98993,6 +99796,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 4113
               },
@@ -99006,6 +99810,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 4384 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -99035,6 +99840,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 4665
               },
@@ -99048,6 +99854,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 4956 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -99077,6 +99884,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 5257
               },
@@ -99090,6 +99898,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 5568 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -99119,6 +99928,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 5889
               },
@@ -99132,6 +99942,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 6220 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -99161,6 +99972,7 @@
               null,
               null,
               null,
+              null,
               {
                 "value": 6561
               },
@@ -99174,6 +99986,7 @@
               "skill_shade_base_maximum_life": "[Shade|Shades] have 6912 maximum Life"
             },
             "stats": [
+              null,
               null,
               null,
               null,
@@ -99248,6 +100061,11 @@
               "id": "bloodstalker_%_maximum_life_recovered_on_marked_kill",
               "type": "constant",
               "value": 15
+            },
+            {
+              "id": "active_skill_unscalable_area_of_effect_radius",
+              "type": "constant",
+              "value": 50
             },
             {
               "id": "skill_shade_base_maximum_life",
@@ -112691,7 +113509,9 @@
         "Cooldown",
         "TriggersOtherSkill",
         "Lightning",
-        "ObjectDurability"
+        "ObjectDurability",
+        "Melee",
+        "Hit"
       ],
       "weapon_restrictions": []
     },
@@ -112833,7 +113653,7 @@
             {
               "id": "active_skill_base_secondary_area_of_effect_radius",
               "type": "constant",
-              "value": 50
+              "value": 26
             },
             {
               "id": "base_deal_no_damage",
@@ -112976,7 +113796,7 @@
             {
               "id": "active_skill_base_secondary_area_of_effect_radius",
               "type": "constant",
-              "value": 50
+              "value": 26
             },
             {
               "id": "skill_cannot_be_stunned",
@@ -119228,13 +120048,13 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "base_physical_damage_to_deal_per_minute": "Deals 37.8 [Physical] damage per second"
+            "base_physical_damage_to_deal_per_minute": "Deals 30.2 [Physical] damage per second"
           },
           "stats": [
             {
               "id": "base_physical_damage_to_deal_per_minute",
               "type": "float",
-              "value": 2266
+              "value": 1813
             },
             {
               "id": "ground_blood_art_variation",
@@ -130637,13 +131457,13 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "base_physical_damage_to_deal_per_minute": "Deals 37.8 [Physical] damage per second"
+            "base_physical_damage_to_deal_per_minute": "Deals 30.2 [Physical] damage per second"
           },
           "stats": [
             {
               "id": "base_physical_damage_to_deal_per_minute",
               "type": "float",
-              "value": 2266
+              "value": 1813
             },
             {
               "id": "ground_blood_art_variation",
@@ -186939,7 +187759,7 @@
   },
   "ContagionPlayer": {
     "active_skill": {
-      "description": "Afflict a single enemy with a [Debuff] that deals [Chaos|Chaos] damage over time. If the enemy dies while affected by Contagion, it spreads itself, [Curse|Curses], and other [Chaos|Chaos] damage over time [Debuff|Debuffs] on the target to nearby enemies. Each [Poison][AilmentSpread|Spread] this way is spread to one target in range, other spread [Debuffs] are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the [Minion] or explosion to spread Contagion on hit.",
+      "description": "Afflict a single enemy with a [Debuff] that deals [Chaos|Chaos] damage over time. If the enemy dies while affected by Contagion, it spreads itself, [Curse|Curses], and other [Chaos|Chaos] damage over time [Debuff|Debuffs] on the target to nearby enemies. Each [Poison] [AilmentSpread|Spread] this way is spread to one target in range, other spread [Debuff|Debuffs] are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the [Minion] or explosion to spread Contagion on hit.",
       "display_name": "Contagion",
       "id": "contagion",
       "is_manually_casted": true,
@@ -272700,7 +273520,7 @@
   },
   "DuplicityPlayer": {
     "active_skill": {
-      "description": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would [Hit] you, [EngulfInDarkness|Engulf] them and all nearby enemies in Darkness, and teleport behind them in [Stealth], leaving a [Shade] in your position to take the [Hit] instead and retaliate. Avoiding damage in this way causes you to accumulate [HeavyStunPlayer|Heavy Stun] buildup, and none of this Skill's other effects will occur if the [Hit] [HeavyStunPlayer|Heavy Stuns] you.",
+      "description": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would [Hit] you, [EngulfedInDarkness|Engulf] them and all nearby enemies in Darkness, and teleport behind them in [Stealth], leaving a [Shade] in your position to take the [Hit] instead and retaliate. Avoiding damage in this way causes you to accumulate [HeavyStunPlayer|Heavy Stun] buildup, and none of this Skill's other effects will occur if the [Hit] [HeavyStunPlayer|Heavy Stuns] you.",
       "display_name": "Duplicity",
       "id": "duplicity",
       "is_manually_casted": true,
@@ -283253,6 +284073,59 @@
     },
     "stats": {}
   },
+  "EAARatKingRollingSlamStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "empty_action_attack",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Attack"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "EAARatKingRollingSlamStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": [
+            {
+              "id": "attack_maximum_action_distance_+",
+              "type": "constant",
+              "value": 50
+            },
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_blocked",
+              "type": "implicit",
+              "value": 1
+            }
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {
+      "cooldown": 15000,
+      "stored_uses": 1
+    },
+    "stats": {}
+  },
   "EAARatKingSlamForward": {
     "active_skill": {
       "description": "",
@@ -283292,6 +284165,49 @@
             },
             {
               "id": "skill_does_not_pathfind",
+              "type": "implicit",
+              "value": 1
+            }
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {
+      "cooldown": 15000,
+      "stored_uses": 1
+    },
+    "stats": {}
+  },
+  "EAARatKingSlamForwardStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "empty_action_attack",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Attack"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "EAARatKingSlamForwardStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": [
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
             }
@@ -312477,6 +313393,49 @@
     },
     "stats": {}
   },
+  "EASRatKingCloseRangeVomitStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "empty_action_spell",
+      "is_manually_casted": false,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Spell"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "EASRatKingCloseRangeVomitStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": [
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            }
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {
+      "cooldown": 15000,
+      "stored_uses": 1
+    },
+    "stats": {}
+  },
   "EASRatKingLeftTurnRoll90": {
     "active_skill": {
       "description": "",
@@ -312616,6 +313575,49 @@
             },
             {
               "id": "skill_does_not_pathfind",
+              "type": "implicit",
+              "value": 1
+            }
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {
+      "cooldown": 20000,
+      "stored_uses": 1
+    },
+    "stats": {}
+  },
+  "EASRatKingVomitBallStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "empty_action_spell",
+      "is_manually_casted": false,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Spell"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "EASRatKingVomitBallStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": [
+            {
+              "id": "base_skill_can_be_blocked",
               "type": "implicit",
               "value": 1
             }
@@ -318525,7 +319527,10 @@
         "translation_file": "skill_stat_descriptions.txt"
       }
     ],
-    "static": {},
+    "static": {
+      "cooldown": 15000,
+      "stored_uses": 1
+    },
     "stats": {}
   },
   "EASTheBeastPhase3Submerge": {
@@ -384760,7 +385765,7 @@
   },
   "EvisceratePlayer": {
     "active_skill": {
-      "description": "Consumes your [Charges|Frenzy Charges] to teleport to enemies around you and [Strike] them. Killing blows [Dismember] enemies and increase the rest of the Skill use's effectiveness.",
+      "description": "Consumes your [Charges|Frenzy Charges] to teleport to enemies around you and [Strike] them. Killing blows [Dismember] enemies and prolong the Skill use, causing you to teleport and [Strike] even more times in a larger area.",
       "display_name": "Eviscerate",
       "id": "eviscerate",
       "is_manually_casted": true,
@@ -385131,7 +386136,8 @@
           "stat_text": {
             "active_skill_requires_X_frenzy_charges": "Requires 1 [Charges|Frenzy Charge] to use this Skill",
             "cannot_gain_frenzy_charges_during_skill": "You cannot gain [Charges|Frenzy Charges] while using this Skill",
-            "eviscerate_additional_flickers_from_normal_kills\neviscerate_additional_flickers_from_magic_kills\neviscerate_additional_flickers_from_rare_and_unique_kills": "[Rarity|Normal] monsters grant 1 additional [Strike]\n[Rarity|Magic] monsters grant 2 additional [Strike|Strikes]\n[Rarity|Rare and Unique] monsters grant 3 additional [Strike|Strikes]",
+            "display_skill_hits_with_both_weapons_when_dual_wielding": "Both weapons [Hit] separately while [DualWield|Dual Wielding]",
+            "eviscerate_additional_flickers_from_normal_kills\neviscerate_additional_flickers_from_magic_kills\neviscerate_additional_flickers_from_rare_and_unique_kills": "[KillingBlow|Killing Blows] grant [EviscerateAdditionalStrikes|Additional Strikes]",
             "eviscerate_base_zone_radius": "Base Zone radius is 6 metres",
             "eviscerate_number_of_flickers_per_frenzy_charges_consumed\neviscerate_attack_speed_+%_final_while_flickering": "[Strike|Strikes] 3 times per [Charges|Frenzy Charge] Consumed, with 480% more Attack Speed",
             "eviscerate_radius_+%_per_kill\neviscerate_radius_+%_per_kill_maximum": "Zone radius is increased by 10% per [KillingBlow|Killing Blow] with this Skill during its use, up to 100%",
@@ -385203,11 +386209,17 @@
               "id": "killing_blows_will_slice_enemies",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "display_skill_hits_with_both_weapons_when_dual_wielding",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "base_frenzy_charge_skip_consume_chance_%",
             "cannot_gain_frenzy_charges_during_skill",
+            "display_skill_hits_with_both_weapons_when_dual_wielding",
             "killing_blows_will_slice_enemies",
             "active_skill_requires_X_frenzy_charges",
             "eviscerate_additional_flickers_from_normal_kills\neviscerate_additional_flickers_from_magic_kills\neviscerate_additional_flickers_from_rare_and_unique_kills",
@@ -393499,9 +394511,9 @@
           ],
           "quality_stats": [
             {
-              "stat": "",
+              "stat": "{active_skill_reload_speed_+%_final}% more [Reload] speed",
               "stats": {
-                "dummy_stat_display_nothing": 1
+                "active_skill_reload_speed_+%_final": 1000
               }
             }
           ],
@@ -394028,15 +395040,6 @@
           }
         },
         "static": {
-          "alt_quality_stats": [],
-          "quality_stats": [
-            {
-              "stat": "{active_skill_ignite_effect_+%_final}% more [Ignite] [BuffMagnitude|Magnitude]",
-              "stats": {
-                "active_skill_ignite_effect_+%_final": 1500
-              }
-            }
-          ],
           "stat_text": {
             "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 30% of [Physical|Physical] damage to [Fire|Fire] damage",
             "never_ignite": "Cannot [Ignite]"
@@ -394165,7 +395168,6 @@
           ],
           "tooltip_order": [
             "active_skill_base_physical_damage_%_to_convert_to_fire",
-            "active_skill_ignite_effect_+%_final",
             "never_ignite"
           ]
         },
@@ -395623,15 +396625,6 @@
           }
         },
         "static": {
-          "alt_quality_stats": [],
-          "quality_stats": [
-            {
-              "stat": "{active_skill_ignite_effect_+%_final}% more [Ignite] [BuffMagnitude|Magnitude]",
-              "stats": {
-                "active_skill_ignite_effect_+%_final": 1500
-              }
-            }
-          ],
           "stat_text": {
             "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 80% of [Physical|Physical] damage to [Fire|Fire] damage",
             "explosive_shot_do_secondary_explode_on_hitting_ignited_enemy": "Causes Secondary Explosion on hitting an [Ignite|Ignited] target",
@@ -395775,7 +396768,6 @@
           ],
           "tooltip_order": [
             "active_skill_base_physical_damage_%_to_convert_to_fire",
-            "active_skill_ignite_effect_+%_final",
             "never_ignite",
             "active_skill_base_area_of_effect_radius",
             "explosive_shot_do_secondary_explode_on_hitting_ignited_enemy"
@@ -397275,15 +398267,6 @@
           }
         },
         "static": {
-          "alt_quality_stats": [],
-          "quality_stats": [
-            {
-              "stat": "{active_skill_ignite_effect_+%_final}% more [Ignite] [BuffMagnitude|Magnitude]",
-              "stats": {
-                "active_skill_ignite_effect_+%_final": 1500
-              }
-            }
-          ],
           "stat_text": {
             "explosive_shot_secondary_explosion_ignite_damage_per_second_%_as_unscaled_fire_damage": "Deals 50% of [Ignite] [BuffMagnitude|Magnitude] as unscalable [Fire] damage",
             "never_ignite": "Cannot [Ignite]",
@@ -397431,7 +398414,6 @@
             }
           ],
           "tooltip_order": [
-            "active_skill_ignite_effect_+%_final",
             "never_ignite",
             "active_skill_base_area_of_effect_radius",
             "explosive_shot_secondary_explosion_ignite_damage_per_second_%_as_unscaled_fire_damage",
@@ -493176,21 +494158,6 @@
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
-            },
-            {
-              "id": "base_cannot_be_blocked",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "base_cannot_be_parried",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "cannot_be_light_stunned_during_action",
-              "type": "implicit",
-              "value": 1
             }
           ],
           "tooltip_order": [
@@ -501618,12 +502585,24 @@
           "1": {}
         },
         "static": {
+          "damage_multiplier": 125,
+          "stat_text": {
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": "[Conversion|Converts] 60% of [Physical] damage to [Lightning] damage"
+          },
           "stats": [
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_lightning",
+              "type": "constant",
+              "value": 60
+            },
             {
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
             }
+          ],
+          "tooltip_order": [
+            "active_skill_base_physical_damage_%_to_convert_to_lightning"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -501661,6 +502640,10 @@
           "1": {}
         },
         "static": {
+          "damage_multiplier": 135,
+          "stat_text": {
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": "[Conversion|Converts] 85% of [Physical] damage to [Lightning] damage"
+          },
           "stats": [
             {
               "id": "attack_maximum_action_distance_+",
@@ -501668,10 +502651,23 @@
               "value": 40
             },
             {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_lightning",
+              "type": "constant",
+              "value": 85
+            },
+            {
+              "id": "voll_slam_damage_+%_final_at_centre",
+              "type": "constant",
+              "value": 10
+            },
+            {
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
             }
+          ],
+          "tooltip_order": [
+            "active_skill_base_physical_damage_%_to_convert_to_lightning"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -501712,12 +502708,29 @@
           "1": {}
         },
         "static": {
+          "damage_multiplier": 135,
+          "stat_text": {
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": "[Conversion|Converts] 85% of [Physical] damage to [Lightning] damage"
+          },
           "stats": [
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_lightning",
+              "type": "constant",
+              "value": 85
+            },
+            {
+              "id": "voll_slam_damage_+%_final_at_centre",
+              "type": "constant",
+              "value": 33
+            },
             {
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
             }
+          ],
+          "tooltip_order": [
+            "active_skill_base_physical_damage_%_to_convert_to_lightning"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -501779,6 +502792,11 @@
             },
             {
               "id": "cannot_be_light_stunned_during_action",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -544463,11 +545481,17 @@
           "1": {}
         },
         "static": {
+          "damage_multiplier": 150,
           "stats": [
             {
               "id": "attack_maximum_action_distance_+",
               "type": "constant",
               "value": 100
+            },
+            {
+              "id": "voll_slam_damage_+%_final_at_centre",
+              "type": "constant",
+              "value": 33
             },
             {
               "id": "action_attack_or_cast_time_uses_animation_length",
@@ -589199,18 +590223,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 39 to 117 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 32 to 96 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 39
+              "value": 32
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 117
+              "value": 96
             },
             {
               "id": "is_area_damage",
@@ -589324,18 +590348,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 13 to 39 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 27 to 82 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 13
+              "value": 27
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 39
+              "value": 82
             },
             {
               "id": "is_area_damage",
@@ -589391,18 +590415,18 @@
         },
         "static": {
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 9 to 26 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 16 to 47 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 9
+              "value": 16
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 26
+              "value": 47
             },
             {
               "id": "spell_maximum_action_distance_+%",
@@ -589431,6 +590455,11 @@
             },
             {
               "id": "cannot_be_light_stunned_during_action",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
               "type": "implicit",
               "value": 1
             }
@@ -589555,18 +590584,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 5 to 7 [Fire] Damage"
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 1 to 1 [Fire] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 5
+              "value": 1
             },
             {
               "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 7
+              "value": 1
             },
             {
               "id": "is_area_damage",
@@ -589630,18 +590659,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 3 to 9 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 1 to 1 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 3
+              "value": 1
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 9
+              "value": 1
             },
             {
               "id": "is_area_damage",
@@ -589705,18 +590734,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 42 to 62 [Fire] Damage"
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 37 to 56 [Fire] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 42
+              "value": 37
             },
             {
               "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 62
+              "value": 56
             },
             {
               "id": "is_area_damage",
@@ -589773,18 +590802,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 2 to 6 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 24 to 73 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 2
+              "value": 24
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 6
+              "value": 73
             },
             {
               "id": "is_area_damage",
@@ -630252,18 +631281,18 @@
         "static": {
           "crit_chance": 700,
           "stat_text": {
-            "spell_minimum_base_cold_damage\nspell_maximum_base_cold_damage": "Deals 8 to 12 [Cold] Damage"
+            "spell_minimum_base_cold_damage\nspell_maximum_base_cold_damage": "Deals 10 to 15 [Cold] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_cold_damage",
               "type": "float",
-              "value": 8
+              "value": 10
             },
             {
               "id": "spell_maximum_base_cold_damage",
               "type": "float",
-              "value": 12
+              "value": 15
             },
             {
               "id": "is_area_damage",
@@ -630317,18 +631346,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 8 to 12 [Fire] Damage"
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 10 to 15 [Fire] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 8
+              "value": 10
             },
             {
               "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 12
+              "value": 15
             },
             {
               "id": "is_area_damage",
@@ -630382,18 +631411,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 5 to 15 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 6 to 19 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 5
+              "value": 6
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 15
+              "value": 19
             },
             {
               "id": "is_area_damage",
@@ -630877,18 +631906,18 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 4 to 6 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 23 to 35 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 4
+              "value": 23
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 6
+              "value": 35
             },
             {
               "id": "is_area_damage",
@@ -630937,18 +631966,24 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 8 to 12 [Physical|Physical] Damage"
+            "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 80% of [Physical|Physical] damage to [Fire|Fire] damage",
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 34 to 51 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 8
+              "value": 34
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 12
+              "value": 51
+            },
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_fire",
+              "type": "constant",
+              "value": 80
             },
             {
               "id": "is_area_damage",
@@ -630962,7 +631997,8 @@
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "active_skill_base_physical_damage_%_to_convert_to_fire"
           ]
         },
         "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
@@ -631002,25 +632038,25 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "active_skill_base_physical_damage_%_to_convert_to_cold": "[Conversion|Converts] 30% of [Physical|Physical] damage to [Cold|Cold] damage",
+            "active_skill_base_physical_damage_%_to_convert_to_cold": "[Conversion|Converts] 50% of [Physical|Physical] damage to [Cold|Cold] damage",
             "dodge_roll_can_avoid_all_damage": "Dodge Roll avoids all [Hit|Hits]",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 31 to 47 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 47 to 70 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 31
+              "value": 47
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 47
+              "value": 70
             },
             {
               "id": "active_skill_base_physical_damage_%_to_convert_to_cold",
               "type": "constant",
-              "value": 30
+              "value": 50
             },
             {
               "id": "is_area_damage",
@@ -631146,18 +632182,18 @@
         "static": {
           "crit_chance": 700,
           "stat_text": {
-            "spell_minimum_base_cold_damage\nspell_maximum_base_cold_damage": "Deals 31 to 47 [Cold] Damage"
+            "spell_minimum_base_cold_damage\nspell_maximum_base_cold_damage": "Deals 44 to 65 [Cold] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_cold_damage",
               "type": "float",
-              "value": 31
+              "value": 44
             },
             {
               "id": "spell_maximum_base_cold_damage",
               "type": "float",
-              "value": 47
+              "value": 65
             },
             {
               "id": "is_area_damage",
@@ -631211,18 +632247,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 31 to 47 [Fire] Damage"
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 47 to 70 [Fire] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 31
+              "value": 47
             },
             {
               "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 47
+              "value": 70
             },
             {
               "id": "is_area_damage",
@@ -631276,18 +632312,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 18 to 54 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 27 to 82 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 18
+              "value": 27
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 54
+              "value": 82
             },
             {
               "id": "is_area_damage",
@@ -631341,32 +632377,27 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 18 to 54 [Lightning] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 62 to 93 [Physical|Physical] Damage"
           },
           "stats": [
             {
-              "id": "spell_minimum_base_lightning_damage",
+              "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 18
+              "value": 62
             },
             {
-              "id": "spell_maximum_base_lightning_damage",
+              "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 54
+              "value": 93
             },
             {
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
-            },
-            {
-              "id": "base_skill_can_be_avoided_by_dodge_roll",
-              "type": "implicit",
-              "value": 1
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage"
           ]
         },
         "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
@@ -631548,6 +632579,7 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
+            "base_physical_damage_to_deal_per_minute": "Deals 0 [Physical] damage per second",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 47 to 70 [Physical|Physical] Damage"
           },
           "stats": [
@@ -631562,13 +632594,34 @@
               "value": 70
             },
             {
+              "id": "base_physical_damage_to_deal_per_minute",
+              "type": "float",
+              "value": 1
+            },
+            {
+              "id": "ground_blood_art_variation",
+              "type": "constant",
+              "value": 1011
+            },
+            {
+              "id": "base_skill_effect_duration",
+              "type": "constant",
+              "value": 0
+            },
+            {
+              "id": "active_skill_area_of_effect_radius_+%_final",
+              "type": "constant",
+              "value": 0
+            },
+            {
               "id": "is_area_damage",
               "type": "implicit",
               "value": 1
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "base_physical_damage_to_deal_per_minute"
           ]
         },
         "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
@@ -631578,6 +632631,170 @@
       "cooldown": 60000,
       "stored_uses": 1
     },
+    "stats": {}
+  },
+  "GSTheBeastPhase2WallingSlamCone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "geometry_spell",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Triggerable",
+        "Spell",
+        "Hit",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "GSTheBeastPhase2WallingSlam",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "crit_chance": 500,
+          "stat_text": {
+            "base_physical_damage_to_deal_per_minute": "Deals 0 [Physical] damage per second",
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 47 to 70 [Physical|Physical] Damage"
+          },
+          "stats": [
+            {
+              "id": "spell_minimum_base_physical_damage",
+              "type": "float",
+              "value": 47
+            },
+            {
+              "id": "spell_maximum_base_physical_damage",
+              "type": "float",
+              "value": 70
+            },
+            {
+              "id": "base_physical_damage_to_deal_per_minute",
+              "type": "float",
+              "value": 1
+            },
+            {
+              "id": "ground_blood_art_variation",
+              "type": "constant",
+              "value": 1011
+            },
+            {
+              "id": "base_skill_effect_duration",
+              "type": "constant",
+              "value": 0
+            },
+            {
+              "id": "active_skill_area_of_effect_radius_+%_final",
+              "type": "constant",
+              "value": 0
+            },
+            {
+              "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            }
+          ],
+          "tooltip_order": [
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "base_physical_damage_to_deal_per_minute"
+          ]
+        },
+        "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
+      }
+    ],
+    "static": {},
+    "stats": {}
+  },
+  "GSTheBeastPhase2WallingSlamRect": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "geometry_spell",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Triggerable",
+        "Spell",
+        "Hit",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "GSTheBeastPhase2WallingSlam",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "crit_chance": 500,
+          "stat_text": {
+            "base_physical_damage_to_deal_per_minute": "Deals 0 [Physical] damage per second",
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 47 to 70 [Physical|Physical] Damage"
+          },
+          "stats": [
+            {
+              "id": "spell_minimum_base_physical_damage",
+              "type": "float",
+              "value": 47
+            },
+            {
+              "id": "spell_maximum_base_physical_damage",
+              "type": "float",
+              "value": 70
+            },
+            {
+              "id": "base_physical_damage_to_deal_per_minute",
+              "type": "float",
+              "value": 1
+            },
+            {
+              "id": "ground_blood_art_variation",
+              "type": "constant",
+              "value": 1011
+            },
+            {
+              "id": "base_skill_effect_duration",
+              "type": "constant",
+              "value": 0
+            },
+            {
+              "id": "active_skill_area_of_effect_radius_+%_final",
+              "type": "constant",
+              "value": 0
+            },
+            {
+              "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            }
+          ],
+          "tooltip_order": [
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "base_physical_damage_to_deal_per_minute"
+          ]
+        },
+        "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
+      }
+    ],
+    "static": {},
     "stats": {}
   },
   "GSTheBeastPhase3BlastBeam": {
@@ -631611,18 +632828,24 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 19 to 28 [Physical|Physical] Damage"
+            "active_skill_base_physical_damage_%_to_convert_to_lightning": "[Conversion|Converts] 70% of [Physical] damage to [Lightning] damage",
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 62 to 93 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 19
+              "value": 62
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 28
+              "value": 93
+            },
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_lightning",
+              "type": "constant",
+              "value": 70
             },
             {
               "id": "is_area_damage",
@@ -631636,7 +632859,8 @@
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "active_skill_base_physical_damage_%_to_convert_to_lightning"
           ]
         },
         "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
@@ -631677,18 +632901,18 @@
           "crit_chance": 500,
           "stat_text": {
             "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 80% of [Physical|Physical] damage to [Fire|Fire] damage",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 16 to 23 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 19 to 28 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 16
+              "value": 19
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 23
+              "value": 28
             },
             {
               "id": "active_skill_base_physical_damage_%_to_convert_to_fire",
@@ -631900,24 +633124,24 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "base_fire_damage_to_deal_per_minute": "Deals 10.8 [Fire] damage per second",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 31 to 47 [Physical|Physical] Damage"
+            "base_fire_damage_to_deal_per_minute": "Deals 32.4 [Fire] damage per second",
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage": "Deals 93 to 140 [Fire] Damage"
           },
           "stats": [
             {
-              "id": "spell_minimum_base_physical_damage",
+              "id": "spell_minimum_base_fire_damage",
               "type": "float",
-              "value": 31
+              "value": 93
             },
             {
-              "id": "spell_maximum_base_physical_damage",
+              "id": "spell_maximum_base_fire_damage",
               "type": "float",
-              "value": 47
+              "value": 140
             },
             {
               "id": "base_fire_damage_to_deal_per_minute",
               "type": "float",
-              "value": 648
+              "value": 1943
             },
             {
               "id": "is_area_damage",
@@ -631931,7 +633155,7 @@
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "spell_minimum_base_fire_damage\nspell_maximum_base_fire_damage",
             "base_fire_damage_to_deal_per_minute"
           ]
         },
@@ -631972,19 +633196,18 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "dodge_roll_can_avoid_all_damage": "Dodge Roll avoids all [Hit|Hits]",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 31 to 47 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 93 to 140 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 31
+              "value": 93
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 47
+              "value": 140
             },
             {
               "id": "is_area_damage",
@@ -631995,16 +633218,10 @@
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
-            },
-            {
-              "id": "dodge_roll_can_avoid_all_damage",
-              "type": "implicit",
-              "value": 1
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "dodge_roll_can_avoid_all_damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage"
           ]
         },
         "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
@@ -632044,18 +633261,18 @@
         "static": {
           "crit_chance": 600,
           "stat_text": {
-            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 18 to 54 [Lightning] Damage"
+            "spell_minimum_base_lightning_damage\nspell_maximum_base_lightning_damage": "Deals 58 to 175 [Lightning] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_lightning_damage",
               "type": "float",
-              "value": 18
+              "value": 58
             },
             {
               "id": "spell_maximum_base_lightning_damage",
               "type": "float",
-              "value": 54
+              "value": 175
             },
             {
               "id": "is_area_damage",
@@ -632104,18 +633321,30 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 8 to 12 [Physical|Physical] Damage"
+            "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 80% of [Physical|Physical] damage to [Fire|Fire] damage",
+            "inflict_%_of_damage_as_corrupted_blood_on_hit": "Inflicts [CorruptedBlood|Corrupted Blood] on [Hit] equal to 50% of Damage Dealt",
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 39 to 58 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 8
+              "value": 39
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 12
+              "value": 58
+            },
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_fire",
+              "type": "constant",
+              "value": 80
+            },
+            {
+              "id": "inflict_%_of_damage_as_corrupted_blood_on_hit",
+              "type": "constant",
+              "value": 50
             },
             {
               "id": "is_area_damage",
@@ -632124,7 +633353,9 @@
             }
           ],
           "tooltip_order": [
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "active_skill_base_physical_damage_%_to_convert_to_fire",
+            "inflict_%_of_damage_as_corrupted_blood_on_hit"
           ]
         },
         "translation_file": "specific_skill_stat_descriptions/geometry_spell.csd"
@@ -632166,18 +633397,18 @@
           "stat_text": {
             "active_skill_base_physical_damage_%_to_convert_to_cold": "[Conversion|Converts] 30% of [Physical|Physical] damage to [Cold|Cold] damage",
             "dodge_roll_can_avoid_all_damage": "Dodge Roll avoids all [Hit|Hits]",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 31 to 47 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 42 to 63 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 31
+              "value": 42
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 47
+              "value": 63
             },
             {
               "id": "active_skill_base_physical_damage_%_to_convert_to_cold",
@@ -646310,6 +647541,42 @@
               "value": 1
             }
           ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
+    "stats": {}
+  },
+  "GTBeastPhase2TentacleHell": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "geometry_trigger",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Spell",
+        "Triggerable",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "GTBeastPhase2TentacleHell",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": []
         },
         "translation_file": "skill_stat_descriptions.txt"
       }
@@ -666476,6 +667743,42 @@
       "cooldown": 16000,
       "stored_uses": 1
     },
+    "stats": {}
+  },
+  "GTTwilightOrderTenderizerSummonBells": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "geometry_trigger",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Spell",
+        "Triggerable",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "GTTwilightOrderTenderizerSummonBells",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": []
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
     "stats": {}
   },
   "GTTwilightOverlordLineMaze": {
@@ -729712,6 +731015,11 @@
           "damage_multiplier": 150,
           "stats": [
             {
+              "id": "monster_projectile_variation",
+              "type": "constant",
+              "value": 1020
+            },
+            {
               "id": "spell_maximum_action_distance_+%",
               "type": "constant",
               "value": -25
@@ -766414,7 +767722,7 @@
   },
   "KineticOverloadPlayer": {
     "active_skill": {
-      "description": "Raise your [Crossbow] to [Block] all incoming [Block|Blockable] hits. Releasing creates a kinetic blast, dealing [Physical] damage to enemies in front of you. Deals more damage based on your [HeavyStunPlayer|Heavy Stun Buildup]. While your [Crossbow] is raised [Block|Blocking] too much damage may [HeavyStun|Heavy Stun] you. ",
+      "description": "Raise your [Crossbow] to [Block] all incoming [Block|Blockable] hits. While your [Crossbow] is raised [Block|Blocked] [Hit|Hits] build up [HeavyStunPlayer|Heavy Stun] on you. Releasing shortly after you [Block] a [Hit] creates a kinetic blast, dealing [Physical] damage to enemies in front of you. Deals more damage based on your [HeavyStunPlayer|Heavy Stun Buildup].",
       "display_name": "Kinetic Overload",
       "id": "kinetic_overload",
       "is_manually_casted": true,
@@ -766428,7 +767736,9 @@
         "Area",
         "Physical",
         "Melee",
-        "NotUsedByDuplicants"
+        "NotUsedByDuplicants",
+        "ActiveBlock",
+        "DoesNotBreakStealth"
       ],
       "weapon_restrictions": []
     },
@@ -766611,8 +767921,9 @@
             }
           ],
           "stat_text": {
+            "active_skill_base_secondary_area_of_effect_radius": "Cone length is 3 metres",
             "active_skill_hit_damage_stun_multiplier_+%_final": "300% more [Stun] buildup",
-            "always_light_stun": "Kinetic Overload always [LightStun|Light Stuns]",
+            "always_light_stun": "[Hit|Hits] inflict [LightStun|Light Stun]",
             "damage_+%_final_per_5%_heavy_stun_threshold_buildup": "Deals 10% more Damage per 5% [HeavyStunPlayer|Heavy Stun] buildup on you",
             "global_always_hit": "Can't be [Evasion|Evaded]"
           },
@@ -766732,6 +768043,7 @@
             "active_skill_area_of_effect_+%_final",
             "global_always_hit",
             "active_skill_hit_damage_stun_multiplier_+%_final",
+            "active_skill_base_secondary_area_of_effect_radius",
             "always_light_stun",
             "damage_+%_final_per_5%_heavy_stun_threshold_buildup"
           ]
@@ -786091,7 +787403,8 @@
         "Spell",
         "Fire",
         "DetonatesAfterTime",
-        "Limit"
+        "Limit",
+        "Cascadable"
       ],
       "weapon_restrictions": []
     },
@@ -786138,6 +787451,11 @@
             },
             {
               "id": "active_skill_base_area_of_effect_radius",
+              "type": "constant",
+              "value": 20
+            },
+            {
+              "id": "active_skill_base_secondary_area_of_effect_radius",
               "type": "constant",
               "value": 20
             },
@@ -786211,7 +787529,8 @@
         "Duration",
         "GeneratesInfusion",
         "GeneratesRemnants",
-        "Triggerable"
+        "Triggerable",
+        "Cascadable"
       ],
       "weapon_restrictions": []
     },
@@ -786445,6 +787764,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786459,6 +787779,7 @@
               {
                 "value": 22
               },
+              null,
               null,
               null,
               null,
@@ -786493,6 +787814,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786507,6 +787829,7 @@
               {
                 "value": 42
               },
+              null,
               null,
               null,
               null,
@@ -786541,6 +787864,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786555,6 +787879,7 @@
               {
                 "value": 70
               },
+              null,
               null,
               null,
               null,
@@ -786589,6 +787914,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786603,6 +787929,7 @@
               {
                 "value": 105
               },
+              null,
               null,
               null,
               null,
@@ -786637,6 +787964,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786651,6 +787979,7 @@
               {
                 "value": 152
               },
+              null,
               null,
               null,
               null,
@@ -786685,6 +788014,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786699,6 +788029,7 @@
               {
                 "value": 212
               },
+              null,
               null,
               null,
               null,
@@ -786733,6 +788064,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786747,6 +788079,7 @@
               {
                 "value": 292
               },
+              null,
               null,
               null,
               null,
@@ -786781,6 +788114,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786795,6 +788129,7 @@
               {
                 "value": 397
               },
+              null,
               null,
               null,
               null,
@@ -786829,6 +788164,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786843,6 +788179,7 @@
               {
                 "value": 536
               },
+              null,
               null,
               null,
               null,
@@ -786877,6 +788214,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786891,6 +788229,7 @@
               {
                 "value": 721
               },
+              null,
               null,
               null,
               null,
@@ -786925,6 +788264,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786939,6 +788279,7 @@
               {
                 "value": 968
               },
+              null,
               null,
               null,
               null,
@@ -786973,6 +788314,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -786987,6 +788329,7 @@
               {
                 "value": 1300
               },
+              null,
               null,
               null,
               null,
@@ -787021,6 +788364,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787035,6 +788379,7 @@
               {
                 "value": 1747
               },
+              null,
               null,
               null,
               null,
@@ -787069,6 +788414,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787083,6 +788429,7 @@
               {
                 "value": 2353
               },
+              null,
               null,
               null,
               null,
@@ -787117,6 +788464,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787131,6 +788479,7 @@
               {
                 "value": 3181
               },
+              null,
               null,
               null,
               null,
@@ -787165,6 +788514,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787179,6 +788529,7 @@
               {
                 "value": 4316
               },
+              null,
               null,
               null,
               null,
@@ -787213,6 +788564,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787227,6 +788579,7 @@
               {
                 "value": 5883
               },
+              null,
               null,
               null,
               null,
@@ -787261,6 +788614,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787275,6 +788629,7 @@
               {
                 "value": 8059
               },
+              null,
               null,
               null,
               null,
@@ -787309,6 +788664,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787323,6 +788679,7 @@
               {
                 "value": 11101
               },
+              null,
               null,
               null,
               null,
@@ -787357,6 +788714,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -787371,6 +788729,7 @@
               {
                 "value": 15380
               },
+              null,
               null,
               null,
               null,
@@ -787429,6 +788788,11 @@
               "id": "active_skill_base_area_of_effect_radius",
               "type": "constant",
               "value": 25
+            },
+            {
+              "id": "active_skill_base_secondary_area_of_effect_radius",
+              "type": "constant",
+              "value": 20
             },
             {
               "id": "living_bomb_base_number_of_bombs_allowed",
@@ -799941,6 +801305,92 @@
     "static": {},
     "stats": {}
   },
+  "MAASRatKingMeleeLeftStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "Basic Attack",
+      "id": "melee",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Attack",
+        "Hit",
+        "RangedAttack",
+        "MirageArcherCanUse",
+        "Projectile",
+        "Strike",
+        "Melee",
+        "ProjectilesFromUser",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "MAASRatKingMeleeLeftStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "crit_chance": 500,
+          "damage_multiplier": 130,
+          "stat_text": {
+            "skill_can_fire_arrows": ""
+          },
+          "stats": [
+            {
+              "id": "skill_can_fire_arrows",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "skill_can_fire_wand_projectiles",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "projectile_uses_contact_position",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "use_scaled_contact_offset",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_blocked",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
+            }
+          ],
+          "tooltip_order": [
+            "skill_can_fire_arrows"
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
+    "stats": {}
+  },
   "MAASRatKingMeleeRight": {
     "active_skill": {
       "description": "",
@@ -800013,6 +801463,178 @@
             },
             {
               "id": "skill_does_not_pathfind",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_blocked",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
+            }
+          ],
+          "tooltip_order": [
+            "skill_can_fire_arrows"
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
+    "stats": {}
+  },
+  "MAASRatKingMeleeRightStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "Basic Attack",
+      "id": "melee",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Attack",
+        "Hit",
+        "RangedAttack",
+        "MirageArcherCanUse",
+        "Projectile",
+        "Strike",
+        "Melee",
+        "ProjectilesFromUser",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "MAASRatKingMeleeRightStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "crit_chance": 500,
+          "damage_multiplier": 130,
+          "stat_text": {
+            "skill_can_fire_arrows": ""
+          },
+          "stats": [
+            {
+              "id": "skill_can_fire_arrows",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "skill_can_fire_wand_projectiles",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "projectile_uses_contact_position",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "use_scaled_contact_offset",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_blocked",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_avoided_by_dodge_roll",
+              "type": "implicit",
+              "value": 1
+            }
+          ],
+          "tooltip_order": [
+            "skill_can_fire_arrows"
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
+    "stats": {}
+  },
+  "MAASRatKingMeleeStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "Basic Attack",
+      "id": "melee",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Attack",
+        "Hit",
+        "RangedAttack",
+        "MirageArcherCanUse",
+        "Projectile",
+        "Strike",
+        "Melee",
+        "ProjectilesFromUser",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "MAASRatKingMeleeStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "crit_chance": 500,
+          "damage_multiplier": 130,
+          "stat_text": {
+            "skill_can_fire_arrows": ""
+          },
+          "stats": [
+            {
+              "id": "skill_can_fire_arrows",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "skill_can_fire_wand_projectiles",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "projectile_uses_contact_position",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "use_scaled_contact_offset",
               "type": "implicit",
               "value": 1
             },
@@ -812509,6 +814131,54 @@
             },
             {
               "id": "skill_does_not_pathfind",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "base_skill_can_be_blocked",
+              "type": "implicit",
+              "value": 1
+            }
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
+    "stats": {}
+  },
+  "MDRatKingVomitStandalone": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "move_daemon",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Multicastable",
+        "Triggerable",
+        "AttackInPlace",
+        "Spell"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "MDRatKingVomitStandalone",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stats": [
+            {
+              "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
             },
@@ -857184,7 +858854,7 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "inflict_%_of_damage_as_corrupted_blood_on_hit": "Inflicts [CorruptedBlood|Corrupted Blood] on [Hit] equal to 100% of Damage Dealt",
+            "inflict_%_of_damage_as_corrupted_blood_on_hit": "Inflicts [CorruptedBlood|Corrupted Blood] on [Hit] equal to 33% of Damage Dealt",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 19 to 28 [Physical|Physical] Damage"
           },
           "stats": [
@@ -857206,7 +858876,7 @@
             {
               "id": "inflict_%_of_damage_as_corrupted_blood_on_hit",
               "type": "constant",
-              "value": 100
+              "value": 33
             },
             {
               "id": "base_is_projectile",
@@ -857358,18 +859028,18 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 31 to 47 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 1 to 1 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 31
+              "value": 1
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 47
+              "value": 1
             },
             {
               "id": "base_is_projectile",
@@ -857443,18 +859113,18 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 31 to 47 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 1 to 1 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 31
+              "value": 1
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 47
+              "value": 1
             },
             {
               "id": "base_is_projectile",
@@ -858100,19 +859770,31 @@
         "static": {
           "crit_chance": 500,
           "stat_text": {
+            "active_skill_base_physical_damage_%_to_convert_to_fire": "[Conversion|Converts] 40% of [Physical|Physical] damage to [Fire|Fire] damage",
+            "inflict_%_of_damage_as_corrupted_blood_on_hit": "Inflicts [CorruptedBlood|Corrupted Blood] on [Hit] equal to 60% of Damage Dealt",
             "projectiles_nova": "Fires [Projectile|Projectiles] in a circle",
-            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 4 to 6 [Physical|Physical] Damage"
+            "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 19 to 28 [Physical|Physical] Damage"
           },
           "stats": [
             {
               "id": "spell_minimum_base_physical_damage",
               "type": "float",
-              "value": 4
+              "value": 19
             },
             {
               "id": "spell_maximum_base_physical_damage",
               "type": "float",
-              "value": 6
+              "value": 28
+            },
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_fire",
+              "type": "constant",
+              "value": 40
+            },
+            {
+              "id": "inflict_%_of_damage_as_corrupted_blood_on_hit",
+              "type": "constant",
+              "value": 60
             },
             {
               "id": "base_is_projectile",
@@ -858147,6 +859829,8 @@
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
+            "active_skill_base_physical_damage_%_to_convert_to_fire",
+            "inflict_%_of_damage_as_corrupted_blood_on_hit",
             "projectiles_nova"
           ]
         },
@@ -875435,41 +877119,6 @@
               "id": "projectile_ballistic_angle_from_reference_event",
               "type": "implicit",
               "value": 1
-            },
-            {
-              "id": "projectile_ballistic_angle_from_target_distance",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "projectile_ballistic_ignore_force_while_exploding",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "ballistic_projectiles_always_bounce",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "projectiles_not_offset",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "distribute_projectiles_over_contact_points",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "projectile_uses_bearing_as_firing_orientation",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "projectiles_travel_at_fixed_height",
-              "type": "implicit",
-              "value": 1
             }
           ],
           "tooltip_order": [
@@ -875483,6 +877132,94 @@
       "cooldown": 6000,
       "stored_uses": 1
     },
+    "stats": {}
+  },
+  "MPWKaruiJadeSpearThrowConquerors": {
+    "active_skill": {
+      "description": "",
+      "display_name": "",
+      "id": "monster_projectile_weapon",
+      "is_manually_casted": true,
+      "is_skill_totem": false,
+      "stat_conversions": {},
+      "types": [
+        "Attack",
+        "Hit",
+        "RangedAttack",
+        "MirageArcherCanUse",
+        "Projectile",
+        "ProjectilesFromUser",
+        "Triggerable",
+        "AttackInPlace"
+      ],
+      "weapon_restrictions": []
+    },
+    "cast_time": 1000,
+    "is_support": false,
+    "per_level": {
+      "1": {}
+    },
+    "stat_sets": [
+      {
+        "id": "MPWKaruiJadeSpearThrowConquerors",
+        "label": null,
+        "per_level": {
+          "1": {}
+        },
+        "static": {
+          "stat_text": {
+            "active_skill_base_physical_damage_%_to_convert_to_cold": "[Conversion|Converts] 20% of [Physical|Physical] damage to [Cold|Cold] damage"
+          },
+          "stats": [
+            {
+              "id": "active_skill_base_physical_damage_%_to_convert_to_cold",
+              "type": "constant",
+              "value": 20
+            },
+            {
+              "id": "base_is_projectile",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "check_for_targets_between_initiator_and_projectile_source",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "projectile_uses_contact_position",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "maintain_projectile_direction_when_using_contact_position",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "use_scaled_contact_offset",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "projectile_uses_contact_direction",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "projectile_ballistic_angle_from_reference_event",
+              "type": "implicit",
+              "value": 1
+            }
+          ],
+          "tooltip_order": [
+            "active_skill_base_physical_damage_%_to_convert_to_cold"
+          ]
+        },
+        "translation_file": "skill_stat_descriptions.txt"
+      }
+    ],
+    "static": {},
     "stats": {}
   },
   "MPWKelpDregPuncture": {
@@ -945931,7 +947668,7 @@
   },
   "MountedChargePlayer": {
     "active_skill": {
-      "description": "Build [Glory] by [Attack|Attacking] enemies. When you have maximum [Glory], you may [Channelling|Channel] to ride into battle on the Liberator's Chariot, causing significant [Stun] buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. Provides a [Banner] [Aura] while [Channelling] which is placed when the charge ends. The speed of this Skill is affected by movement speed insteaf of [Attack] speed.",
+      "description": "Build [Glory] by [Attack|Attacking] enemies. When you have maximum [Glory], you may [Channelling|Channel] to ride into battle on the Liberator's Chariot, causing significant [Stun] buildup and exploding when crashing into obstacles. Provides a [Banner] [Aura] while [Channelling] which is placed when the charge ends. The speed of this Skill is affected by movement speed instead of [Attack] speed.",
       "display_name": "Liberator's Chariot",
       "id": "mounted_charge",
       "is_manually_casted": true,
@@ -950551,7 +952288,7 @@
   },
   "MutewindTempestPlayer": {
     "active_skill": {
-      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-[Return|Returning] [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
       "display_name": "Tempest of the Snowy Peaks",
       "id": "tempest_of_the_mutewind",
       "is_manually_casted": true,
@@ -950565,7 +952302,9 @@
         "Cooldown",
         "TriggersOtherSkill",
         "Cold",
-        "ObjectDurability"
+        "ObjectDurability",
+        "Melee",
+        "Hit"
       ],
       "weapon_restrictions": []
     },
@@ -968286,8 +970025,17 @@
           }
         },
         "static": {
+          "alt_quality_stats": [],
+          "quality_stats": [
+            {
+              "stat": "{base_cooldown_speed_+%}% increased [CooldownRecovery|Cooldown Recovery Rate]",
+              "stats": {
+                "base_cooldown_speed_+%": 1000
+              }
+            }
+          ],
           "stat_text": {
-            "active_skill_base_area_of_effect_radius": "Dash width is 2.6 metres",
+            "active_skill_base_area_of_effect_radius": "Dash width is 1.6 metres",
             "attack_speed_cannot_be_modified": "This Skill's [Attack] Speed cannot be modified",
             "base_maximum_channel_time_ms": "Maximum [Channelling] time is 2.5 seconds",
             "base_skill_applies_parry": "Inflicts [ParriedDebuff|Parried] on [Hit]",
@@ -968317,7 +970065,7 @@
             {
               "id": "active_skill_base_area_of_effect_radius",
               "type": "constant",
-              "value": 26
+              "value": 16
             },
             {
               "id": "channel_end_duration_as_%_of_use_time",
@@ -968347,6 +970095,7 @@
           ],
           "tooltip_order": [
             "attack_speed_cannot_be_modified",
+            "base_cooldown_speed_+%",
             "base_maximum_channel_time_ms",
             "base_skill_applies_parry",
             "channelled_skill_does_not_break_stealth_until_channelling_ends",
@@ -968487,18 +970236,33 @@
           }
         },
         "static": {
+          "alt_quality_stats": [],
+          "quality_stats": [
+            {
+              "stat": "{base_cooldown_speed_+%}% increased [CooldownRecovery|Cooldown Recovery Rate]",
+              "stats": {
+                "base_cooldown_speed_+%": 1000
+              }
+            }
+          ],
           "stat_text": {
-            "active_skill_base_area_of_effect_radius": "Dash width is 2.6 metres",
+            "active_skill_base_area_of_effect_radius": "Dash width is 1.6 metres",
             "attack_speed_+%_applies_to_critical_bonus": "Increases to [Attack] Speed apply to [CriticalDamageBonus|Critical Damage Bonus]",
             "attack_speed_cannot_be_modified": "This Skill's [Attack] Speed cannot be modified",
             "base_maximum_channel_time_ms": "Maximum [Channelling] time is 2.5 seconds",
-            "base_skill_applies_parry": "Inflicts [ParriedDebuff|Parried] on [Hit]"
+            "base_skill_applies_parry": "Inflicts [ParriedDebuff|Parried] on [Hit]",
+            "melee_range_+": "+1 metre to [Melee] [Strike] Range"
           },
           "stats": [
             {
               "id": "base_melee_dash_range",
               "type": "constant",
               "value": 100
+            },
+            {
+              "id": "melee_range_+",
+              "type": "constant",
+              "value": 10
             },
             {
               "id": "attack_speed_+%_applies_to_critical_bonus",
@@ -968523,7 +970287,7 @@
             {
               "id": "active_skill_base_area_of_effect_radius",
               "type": "constant",
-              "value": 26
+              "value": 16
             },
             {
               "id": "channel_end_duration_as_%_of_use_time",
@@ -968548,7 +970312,9 @@
           ],
           "tooltip_order": [
             "attack_speed_+%_applies_to_critical_bonus",
+            "melee_range_+",
             "attack_speed_cannot_be_modified",
+            "base_cooldown_speed_+%",
             "base_maximum_channel_time_ms",
             "base_skill_applies_parry",
             "active_skill_base_area_of_effect_radius"
@@ -1007113,7 +1008879,7 @@
   },
   "RagingSpiritsPlayer": {
     "active_skill": {
-      "description": "While active, [Fire|Fire] [Spell|Spells] you use yourself will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly [Attack|Attack] them, ignoring commands. Enemies will not directly engage these [Minion|Minions], and can pass through them.",
+      "description": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly [Attack|Attack] them, ignoring commands. Enemies will not directly engage these [Minion|Minions], and can pass through them.",
       "display_name": "Raging Spirits",
       "id": "raging_spirits",
       "is_manually_casted": false,
@@ -1007314,7 +1009080,7 @@
   },
   "RagingSpiritsRogueExileSorceress1": {
     "active_skill": {
-      "description": "While active, [Fire|Fire] [Spell|Spells] you use yourself will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly [Attack|Attack] them, ignoring commands. Enemies will not directly engage these [Minion|Minions], and can pass through them.",
+      "description": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly [Attack|Attack] them, ignoring commands. Enemies will not directly engage these [Minion|Minions], and can pass through them.",
       "display_name": "Raging Spirits",
       "id": "raging_spirits",
       "is_manually_casted": false,
@@ -1013043,11 +1014809,6 @@
             },
             {
               "id": "is_area_damage",
-              "type": "implicit",
-              "value": 1
-            },
-            {
-              "id": "base_cannot_be_blocked",
               "type": "implicit",
               "value": 1
             }
@@ -1019534,7 +1021295,8 @@
         "Triggerable",
         "Triggered",
         "InbuiltTrigger",
-        "Cooldown"
+        "Cooldown",
+        "Melee"
       ],
       "weapon_restrictions": []
     },
@@ -1019811,7 +1021573,8 @@
         "Fire",
         "Triggerable",
         "Triggered",
-        "InbuiltTrigger"
+        "InbuiltTrigger",
+        "Melee"
       ],
       "weapon_restrictions": []
     },
@@ -1020088,7 +1021851,9 @@
         "Cooldown",
         "TriggersOtherSkill",
         "Fire",
-        "ObjectDurability"
+        "ObjectDurability",
+        "Melee",
+        "Hit"
       ],
       "weapon_restrictions": []
     },
@@ -1056543,6 +1058308,11 @@
               "value": -99
             },
             {
+              "id": "summoned_monsters_are_minions",
+              "type": "implicit",
+              "value": 1
+            },
+            {
               "id": "summoned_monsters_no_drops_or_experience",
               "type": "implicit",
               "value": 1
@@ -1060289,7 +1062059,8 @@
         "Triggerable",
         "InbuiltTrigger",
         "Duration",
-        "Sustained"
+        "Sustained",
+        "CreatesSandDisk"
       ],
       "weapon_restrictions": []
     },
@@ -1073952,11 +1075723,45 @@
         "id": "SerpentClanCurse",
         "label": null,
         "per_level": {
-          "1": {}
+          "1": {
+            "stat_text": {
+              "base_skill_buff_total_armour_-_to_grant": "[Curse] inflicts -10 to [Total] [Armour]",
+              "base_skill_effect_duration": "[Curse] duration is 10 seconds"
+            },
+            "stats": [
+              {
+                "value": 10000
+              },
+              null,
+              null,
+              null,
+              null,
+              {
+                "value": 10
+              }
+            ]
+          },
+          "2": {
+            "stat_text": {
+              "base_skill_buff_total_armour_-_to_grant": "[Curse] inflicts -10000 to [Total] [Armour]",
+              "base_skill_effect_duration": "[Curse] duration is 12 seconds"
+            },
+            "stats": [
+              {
+                "value": 12000
+              },
+              null,
+              null,
+              null,
+              null,
+              {
+                "value": 10000
+              }
+            ]
+          }
         },
         "static": {
           "stat_text": {
-            "base_skill_effect_duration": "[Curse] duration is 4 seconds",
             "hex_remove_at_effect_variance": "",
             "physical_damage_taken_+%": "30% increased Physical Damage taken",
             "receive_bleeding_chance_%_when_hit_by_attack": "20% chance to be inflicted with [Bleeding|Bleeding] when Hit by an [Attack|Attack]"
@@ -1073964,8 +1075769,7 @@
           "stats": [
             {
               "id": "base_skill_effect_duration",
-              "type": "constant",
-              "value": 4000
+              "type": "constant"
             },
             {
               "id": "physical_damage_taken_+%",
@@ -1073986,12 +1075790,17 @@
               "id": "active_skill_area_of_effect_radius_+%_final",
               "type": "constant",
               "value": 9
+            },
+            {
+              "id": "base_skill_buff_total_armour_-_to_grant",
+              "type": "additional"
             }
           ],
           "tooltip_order": [
             "physical_damage_taken_+%",
             "hex_remove_at_effect_variance",
             "receive_bleeding_chance_%_when_hit_by_attack",
+            "base_skill_buff_total_armour_-_to_grant",
             "base_skill_effect_duration"
           ]
         },
@@ -1074043,11 +1075852,42 @@
         "id": "SerpentClanCurseBoss",
         "label": null,
         "per_level": {
-          "1": {}
+          "1": {
+            "stat_text": {
+              "base_skill_buff_total_armour_-_to_grant": "[Curse] inflicts -50 to [Total] [Armour]"
+            },
+            "stats": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              {
+                "value": 50
+              },
+              null
+            ]
+          },
+          "2": {
+            "stat_text": {
+              "base_skill_buff_total_armour_-_to_grant": "[Curse] inflicts -25000 to [Total] [Armour]"
+            },
+            "stats": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              {
+                "value": 25000
+              },
+              null
+            ]
+          }
         },
         "static": {
           "stat_text": {
-            "base_skill_effect_duration": "[Curse] duration is 4 seconds",
+            "base_skill_effect_duration": "[Curse] duration is 14 seconds",
             "hex_remove_at_effect_variance": "",
             "physical_damage_taken_+%": "40% increased Physical Damage taken",
             "receive_bleeding_chance_%_when_hit_by_attack": "50% chance to be inflicted with [Bleeding|Bleeding] when Hit by an [Attack|Attack]"
@@ -1074056,7 +1075896,7 @@
             {
               "id": "base_skill_effect_duration",
               "type": "constant",
-              "value": 4000
+              "value": 14000
             },
             {
               "id": "physical_damage_taken_+%",
@@ -1074079,6 +1075919,10 @@
               "value": 20
             },
             {
+              "id": "base_skill_buff_total_armour_-_to_grant",
+              "type": "additional"
+            },
+            {
               "id": "action_attack_or_cast_time_uses_animation_length",
               "type": "implicit",
               "value": 1
@@ -1074088,6 +1075932,7 @@
             "physical_damage_taken_+%",
             "hex_remove_at_effect_variance",
             "receive_bleeding_chance_%_when_hit_by_attack",
+            "base_skill_buff_total_armour_-_to_grant",
             "base_skill_effect_duration"
           ]
         },
@@ -1148727,6 +1150572,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148741,6 +1150587,7 @@
               {
                 "value": 16
               },
+              null,
               null,
               null,
               null,
@@ -1148763,6 +1150610,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148777,6 +1150625,7 @@
               {
                 "value": 28
               },
+              null,
               null,
               null,
               null,
@@ -1148799,6 +1150648,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148813,6 +1150663,7 @@
               {
                 "value": 43
               },
+              null,
               null,
               null,
               null,
@@ -1148835,6 +1150686,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148849,6 +1150701,7 @@
               {
                 "value": 62
               },
+              null,
               null,
               null,
               null,
@@ -1148871,6 +1150724,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148885,6 +1150739,7 @@
               {
                 "value": 87
               },
+              null,
               null,
               null,
               null,
@@ -1148907,6 +1150762,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148921,6 +1150777,7 @@
               {
                 "value": 118
               },
+              null,
               null,
               null,
               null,
@@ -1148943,6 +1150800,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148957,6 +1150815,7 @@
               {
                 "value": 157
               },
+              null,
               null,
               null,
               null,
@@ -1148979,6 +1150838,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1148993,6 +1150853,7 @@
               {
                 "value": 206
               },
+              null,
               null,
               null,
               null,
@@ -1149015,6 +1150876,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149029,6 +1150891,7 @@
               {
                 "value": 269
               },
+              null,
               null,
               null,
               null,
@@ -1149051,6 +1150914,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149065,6 +1150929,7 @@
               {
                 "value": 348
               },
+              null,
               null,
               null,
               null,
@@ -1149087,6 +1150952,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149101,6 +1150967,7 @@
               {
                 "value": 450
               },
+              null,
               null,
               null,
               null,
@@ -1149123,6 +1150990,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149137,6 +1151005,7 @@
               {
                 "value": 581
               },
+              null,
               null,
               null,
               null,
@@ -1149159,6 +1151028,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149173,6 +1151043,7 @@
               {
                 "value": 749
               },
+              null,
               null,
               null,
               null,
@@ -1149195,6 +1151066,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149209,6 +1151081,7 @@
               {
                 "value": 967
               },
+              null,
               null,
               null,
               null,
@@ -1149231,6 +1151104,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149245,6 +1151119,7 @@
               {
                 "value": 1249
               },
+              null,
               null,
               null,
               null,
@@ -1149267,6 +1151142,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149281,6 +1151157,7 @@
               {
                 "value": 1616
               },
+              null,
               null,
               null,
               null,
@@ -1149303,6 +1151180,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149317,6 +1151195,7 @@
               {
                 "value": 2097
               },
+              null,
               null,
               null,
               null,
@@ -1149339,6 +1151218,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149353,6 +1151233,7 @@
               {
                 "value": 2728
               },
+              null,
               null,
               null,
               null,
@@ -1149375,6 +1151256,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149389,6 +1151271,7 @@
               {
                 "value": 3563
               },
+              null,
               null,
               null,
               null,
@@ -1149411,6 +1151294,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1149425,6 +1151309,7 @@
               {
                 "value": 4669
               },
+              null,
               null,
               null,
               null,
@@ -1149479,6 +1151364,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "usable_while_shapeshifted",
               "type": "implicit",
               "value": 1
             }
@@ -1150910,7 +1152800,7 @@
   },
   "SpiritsOfSoleraiPlayer": {
     "active_skill": {
-      "description": "While active, [Fire|Fire] [Spell|Spells] you use yourself will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
+      "description": "While active, [Fire|Fire] [Spell|Spells] you or your [Meta] [Minion|Minions] use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
       "display_name": "Spirits of Solerai",
       "id": "spirits_of_solerai",
       "is_manually_casted": false,
@@ -1151775,6 +1153665,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1151789,6 +1153680,7 @@
               {
                 "value": 3
               },
+              null,
               null,
               null,
               null,
@@ -1151811,6 +1153703,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1151825,6 +1153718,7 @@
               {
                 "value": 6
               },
+              null,
               null,
               null,
               null,
@@ -1151847,6 +1153741,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1151861,6 +1153756,7 @@
               {
                 "value": 9
               },
+              null,
               null,
               null,
               null,
@@ -1151883,6 +1153779,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1151897,6 +1153794,7 @@
               {
                 "value": 12
               },
+              null,
               null,
               null,
               null,
@@ -1151919,6 +1153817,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1151933,6 +1153832,7 @@
               {
                 "value": 17
               },
+              null,
               null,
               null,
               null,
@@ -1151955,6 +1153855,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1151969,6 +1153870,7 @@
               {
                 "value": 23
               },
+              null,
               null,
               null,
               null,
@@ -1151991,6 +1153893,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152005,6 +1153908,7 @@
               {
                 "value": 30
               },
+              null,
               null,
               null,
               null,
@@ -1152027,6 +1153931,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152041,6 +1153946,7 @@
               {
                 "value": 39
               },
+              null,
               null,
               null,
               null,
@@ -1152063,6 +1153969,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152077,6 +1153984,7 @@
               {
                 "value": 50
               },
+              null,
               null,
               null,
               null,
@@ -1152099,6 +1154007,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152113,6 +1154022,7 @@
               {
                 "value": 65
               },
+              null,
               null,
               null,
               null,
@@ -1152135,6 +1154045,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152149,6 +1154060,7 @@
               {
                 "value": 82
               },
+              null,
               null,
               null,
               null,
@@ -1152171,6 +1154083,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152185,6 +1154098,7 @@
               {
                 "value": 105
               },
+              null,
               null,
               null,
               null,
@@ -1152207,6 +1154121,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152221,6 +1154136,7 @@
               {
                 "value": 134
               },
+              null,
               null,
               null,
               null,
@@ -1152243,6 +1154159,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152257,6 +1154174,7 @@
               {
                 "value": 170
               },
+              null,
               null,
               null,
               null,
@@ -1152279,6 +1154197,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152293,6 +1154212,7 @@
               {
                 "value": 216
               },
+              null,
               null,
               null,
               null,
@@ -1152315,6 +1154235,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152329,6 +1154250,7 @@
               {
                 "value": 276
               },
+              null,
               null,
               null,
               null,
@@ -1152351,6 +1154273,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152365,6 +1154288,7 @@
               {
                 "value": 352
               },
+              null,
               null,
               null,
               null,
@@ -1152387,6 +1154311,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152401,6 +1154326,7 @@
               {
                 "value": 450
               },
+              null,
               null,
               null,
               null,
@@ -1152423,6 +1154349,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152437,6 +1154364,7 @@
               {
                 "value": 578
               },
+              null,
               null,
               null,
               null,
@@ -1152459,6 +1154387,7 @@
               null,
               null,
               null,
+              null,
               null
             ]
           },
@@ -1152473,6 +1154402,7 @@
               {
                 "value": 743
               },
+              null,
               null,
               null,
               null,
@@ -1152527,6 +1154457,11 @@
             },
             {
               "id": "is_area_damage",
+              "type": "implicit",
+              "value": 1
+            },
+            {
+              "id": "usable_while_shapeshifted",
               "type": "implicit",
               "value": 1
             }
@@ -1179777,7 +1181712,7 @@
   },
   "SummonSpiritOfNgamahuPlayer": {
     "active_skill": {
-      "description": "Summons a Spirit of Ngamahu when you [Hit] enemies with [AncestralBoost|Ancestrally Boosted] [Fire] [Spell|Spells]. Spirits of Ngamahu seek out enemies and cast your Ancestral Flame spell.",
+      "description": "While active, manifest a Spirit of Ngamahu when you or your [Meta] [Minion|Minions] [Hit] enemies with [AncestralBoost|Ancestrally Boosted] [Fire] [Spell|Spells]. Spirits of Ngamahu seek out enemies and cast your Ancestral Flame spell.",
       "display_name": "Spirits of Ngamahu",
       "id": "summon_spirit_of_ngamahu",
       "is_manually_casted": false,
@@ -1260360,7 +1262295,7 @@
           "1": {}
         },
         "static": {
-          "damage_multiplier": 400,
+          "damage_multiplier": 200,
           "stat_text": {
             "skill_can_fire_arrows": ""
           },
@@ -1260520,7 +1262455,6 @@
           "1": {}
         },
         "static": {
-          "damage_multiplier": 130,
           "stat_text": {
             "skill_can_fire_arrows": ""
           },
@@ -1264258,7 +1266192,9 @@
       "is_manually_casted": true,
       "is_skill_totem": false,
       "stat_conversions": {},
-      "types": null,
+      "types": [
+        "Spell"
+      ],
       "weapon_restrictions": []
     },
     "cast_time": 2000,
@@ -1264317,7 +1266253,9 @@
       "is_manually_casted": true,
       "is_skill_totem": false,
       "stat_conversions": {},
-      "types": null,
+      "types": [
+        "Spell"
+      ],
       "weapon_restrictions": []
     },
     "cast_time": 2500,
@@ -1271609,7 +1273547,7 @@
   },
   "TornadoShotPlayer": {
     "active_skill": {
-      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados.",
+      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Tornado Shot",
       "id": "tornado_shot",
       "is_manually_casted": true,
@@ -1274488,7 +1276426,7 @@
   },
   "TornadoShotRogueExileRanger2": {
     "active_skill": {
-      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados.",
+      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Tornado Shot",
       "id": "tornado_shot",
       "is_manually_casted": true,
@@ -1287158,7 +1289096,9 @@
       "is_manually_casted": true,
       "is_skill_totem": false,
       "stat_conversions": {},
-      "types": null,
+      "types": [
+        "Spell"
+      ],
       "weapon_restrictions": []
     },
     "cast_time": 2000,
@@ -1287217,7 +1289157,9 @@
       "is_manually_casted": true,
       "is_skill_totem": false,
       "stat_conversions": {},
-      "types": null,
+      "types": [
+        "Spell"
+      ],
       "weapon_restrictions": []
     },
     "cast_time": 2500,
@@ -1358969,7 +1360911,7 @@
           ],
           "quality_stats": [
             {
-              "stat": "",
+              "stat": "{trinity_skill_speed_+%_while_all_resonance_is_at_least_250_to_grant}% increased [SkillSpeed|Skill Speed] while total [Affinity] at least 250",
               "stats": {
                 "trinity_skill_speed_+%_while_all_resonance_is_at_least_250_to_grant": 750
               }
@@ -1359008,6 +1360950,7 @@
           "tooltip_order": [
             "trinity_damage_+%_final_to_grant_per_50_resonance\nquality_display_trinity_is_gem",
             "trinity_resonance_to_grant\ntrinity_loss_per_hit",
+            "trinity_skill_speed_+%_while_all_resonance_is_at_least_250_to_grant",
             "trinity_%_physical_damage_to_convert_to_random_element_granted"
           ]
         },
@@ -1419004,9 +1420947,9 @@
           "alt_quality_stats": [],
           "quality_stats": [
             {
-              "stat": "[Aura] grants {base_skill_buff_life_regeneration_rate_per_minute_to_apply/per_minute_to_per_second} Life Regeneration per second",
+              "stat": "[Aura] grants {base_skill_buff_recoup_speed_%_to_apply}% increased speed of [Recoup] Effects",
               "stats": {
-                "base_skill_buff_life_regeneration_rate_per_minute_to_apply": 1000
+                "base_skill_buff_recoup_speed_%_to_apply": 500
               }
             }
           ],
@@ -1422627,7 +1424570,8 @@
         "Duration",
         "BuriedBlade",
         "SpecialAncestralBoost",
-        "Cooldown"
+        "Cooldown",
+        "Area"
       ],
       "weapon_restrictions": []
     },
@@ -1426988,7 +1428932,7 @@
   },
   "WhispersOfTheDamnedPlayer": {
     "active_skill": {
-      "description": "Whisper a malediction that condemns all who hear it to a shared fate. [Chaos] damage dealt to one linked target causes every other linked targets to [LifeLoss|Lose Life] equal to a portion the [Chaos] damage dealt. Also [Empowered|Empowers] your subsequent [Attack|Attacks] to deal extra [Chaos] damage. Does not break [Stealth].",
+      "description": "Whisper a malediction that condemns all who hear it to a shared fate. [Chaos] damage dealt to one linked target causes every other linked targets to [LifeLoss|Lose Life] equal to a portion the [Chaos] damage dealt. Also [Empowered|Empowers] subsequent [Attack|Attacks] you use or [Trigger] to deal extra [Chaos] damage. Does not break [Stealth].",
       "display_name": "Whispers of the Damned",
       "id": "whispers_of_the_damned",
       "is_manually_casted": true,
