@@ -1,6 +1,32 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "[Ignite|Ignites] as though dealing {0} to {1} [Fire] damage",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "secondary_minimum_base_fire_damage",
       "secondary_maximum_base_fire_damage"
@@ -18,7 +44,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "[Ignite] radius@{0}m",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_area_of_effect_radius"
     ],
@@ -35,7 +82,48 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 10,
+            "max": 10,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "Ignite radius is {0} metre",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "Ignite radius is {0} metres",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_base_area_of_effect_radius"
     ],
@@ -52,7 +140,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Increases and Reductions to [LightRadius|Light Radius] also apply to Radiance Area of Effect",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "additive_modifiers_to_light_radius_also_apply_to_area_of_effect"
     ],

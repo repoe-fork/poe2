@@ -1,6 +1,25 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Charge speed is affected by movement speed modifiers instead of [Attack] speed modifiers",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "display_charge_speed_is_move_speed"
     ],
@@ -17,7 +36,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Movement Speed while Charging",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Movement Speed while Charging",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "mounted_charge_movement_speed_+%"
     ],
@@ -34,7 +92,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[CulturalBanner|Standards] are [Trigger|Triggered] while Charging with {0}% increased Cooldown Recovery Rate",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[CulturalBanner|Standards] are [Trigger|Triggered] while Charging with {0}% reduced Cooldown Recovery Rate",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "mounted_charge_buff_cultural_banner_cooldown_speed_+%"
     ],

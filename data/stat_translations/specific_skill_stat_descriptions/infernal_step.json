@@ -1,6 +1,32 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 0,
+            "max": 0,
+            "negated": true
+          },
+          {
+            "min": 0,
+            "max": 0,
+            "negated": true
+          }
+        ],
+        "format": [
+          "ignore",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "When you use this Skill, gain 1 [SacrificialFlame|Sacrificial Flame] then take {1} [Fire] Damage per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "gain_1_sacrificial_flame_on_skill_use",
       "take_x_fire_damage_per_sacrificial_flame_stack_on_skill_use"
@@ -18,7 +44,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% more [Attack] speed per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "attack_speed_+%_per_sacrificial_flame"
     ],
@@ -35,7 +80,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% more Damage per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "damage_+%_final_per_sacrificial_flame_stack"
     ],
@@ -52,7 +116,108 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          },
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "ignore"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "Teleports and [Strike|Strikes] {0} time, plus an additional\ntime per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "ignore"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "Teleports and [Strike|Strikes] {0} times, plus an additional\ntime per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          },
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "Teleports and [Strike|Strikes] {0} time, plus {1} additional\ntimes per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "Teleports and [Strike|Strikes] {0} times, plus {1} additional\ntimes per [SacrificialFlame|Sacrificial Flame]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "passions_rebuke_base_flicker_count",
       "passions_rebuke_extra_flickers_per_sacrificial_flame_stack"
@@ -70,7 +235,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Additional [Strike|Strikes] have {0}% more [Attack] speed",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Additional [Strike|Strikes] have {0}% less [Attack] speed",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "flicker_strike_repeat_attack_speed_+%_final"
     ],

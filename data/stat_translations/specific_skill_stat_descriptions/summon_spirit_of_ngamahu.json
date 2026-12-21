@@ -1,6 +1,43 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Summons a Spirit of Ngamahu when you [Hit] with an [AncestralBoost|Ancestrally Boosted] [Fire] [Spell]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% chance to summon a Spirit of Ngamahu when you [Hit] with an [AncestralBoost|Ancestrally Boosted] [Fire] [Spell]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "skill_grants_%_chance_to_summon_ancestral_raging_spirit_on_hit_with_ancestrally_boosted_fire_spell"
     ],
@@ -17,7 +54,48 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1000,
+            "max": 1000,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Spirit duration is {0} second",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Spirit duration is {0} seconds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_skill_effect_duration"
     ],
@@ -34,7 +112,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Maximum Spirits of Ngamahu@{0}",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "number_of_ancestral_raging_spirits_allowed"
     ],
@@ -51,7 +148,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Spirit duration@{0}s",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "skill_effect_duration"
     ],
@@ -68,7 +186,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Maximum number of Spirits of Ngamahu is equal to your maximum [ElementalInfusion|Fire Infusions]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "skill_specific_stat_description_mode"
     ],

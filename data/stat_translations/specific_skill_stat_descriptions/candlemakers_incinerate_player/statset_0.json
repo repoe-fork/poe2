@@ -1,6 +1,27 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "Cone length@{0}m",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_area_of_effect_radius"
     ],
@@ -17,7 +38,48 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 10,
+            "max": 10,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "Cone length is {0} metre",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "Cone length is {0} metres",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_base_area_of_effect_radius"
     ],
@@ -34,7 +96,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "per_minute_to_per_second"
+          ]
+        ],
+        "string": "Deals {0} [Fire] Damage per second",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_fire_damage_to_deal_per_minute"
     ],
@@ -51,7 +134,33 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "[Ignite|Ignites] as though dealing {0} to {1} [Fire] damage, every 0.075 seconds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "spell_minimum_base_fire_damage",
       "spell_maximum_base_fire_damage"
@@ -69,7 +178,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Gains 1 Stage every {0} seconds while Channelling",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "incinerate_gain_stage_every_x_ms"
     ],
@@ -86,7 +216,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% more Damage per Stage",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "incinerate_damage_+%_final_per_stage"
     ],
@@ -103,7 +252,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0} maximum Stages",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "incinerate_maximum_stages"
     ],
@@ -120,7 +288,48 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1000,
+            "max": 1000,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Consumes a [ElementalInfusion|Fire Infusion] every\nsecond while [Channelling] to remain [ElementalInfusion|Infused]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Consumes a [ElementalInfusion|Fire Infusion] every\n{0} seconds while [Channelling] to remain [ElementalInfusion|Infused]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "incinerate_channel_consume_fire_infusion_per_X_ms"
     ],
@@ -137,7 +346,44 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "more Cone Length from [ElementalInfusion|Fire Infusion]@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ElementalInfusion|Fire Infusion] grants {0}% more Cone Length",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "incinerate_base_area_of_effect_radius_+%_if_consumed_fire_infusion"
     ],
@@ -154,7 +400,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "incinerate_applies_%_exposure_if_consumed_fire_infusion"
     ],

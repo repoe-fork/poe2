@@ -1,6 +1,25 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Cost of Spells cast by Minion are paid by you",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "parent_pays_for_me"
     ],
@@ -17,7 +36,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Spells cast by Minion cost {0}% more",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Spells cast by Minion cost {0}% less",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_minion_mana_cost_+%_final"
     ],
@@ -34,7 +92,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Minion deals {0}% more damage",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Minion deals {0}% less damage",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "meta_demon_caster_supported_skills_damage_+%_final"
     ],
@@ -51,7 +148,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Minion has {0}% more Cast Speed",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Minion has {0}% less Cast Speed",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "meta_demon_cast_speed_multiplier_+%"
     ],
@@ -68,7 +204,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Minion deals {0}% more Damage per different socketed Skill",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "damage_+%_final_per_skill_socketed_into_minion_gem"
     ],
@@ -85,7 +240,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Minion has {0}% more Cast Speed per different socketed Skill",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Minion has {0}% less Cast Speed per different socketed Skill",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "cast_speed_+%_final_per_skill_socketed_into_minion_gem"
     ],

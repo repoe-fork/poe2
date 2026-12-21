@@ -1,6 +1,27 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Stage gain interval@{0}s",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_buff_stack_gain_frequency_ms"
     ],
@@ -17,7 +38,62 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1000,
+            "max": 1000,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore",
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ],
+          []
+        ],
+        "string": "Gains a Stage every second, up to a maximum of {1} Stages",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ],
+          []
+        ],
+        "string": "Gains a Stage every {0} seconds, up to a maximum of {1} Stages",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_active_skill_buff_stack_gain_frequency_ms",
       "maximum_number_of_arctic_armour_stationary_stacks"
@@ -35,7 +111,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Maximum Stages@{0}",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "virtual_maximum_number_of_arctic_armour_stationary_stacks"
     ],

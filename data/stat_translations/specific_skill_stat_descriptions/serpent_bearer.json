@@ -1,6 +1,61 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "per_minute_to_per_second"
+          ],
+          []
+        ],
+        "string": "Venom stored per second (cap)@{0} ({1})",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "per_minute_to_per_second"
+          ],
+          []
+        ],
+        "string": "Stores {0} Venom per second while [Sprint|Sprinting], up to {1}\nDeals [Physical] damage equal to the stored Venom",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "serpent_bearer_gains_venom_per_minute",
       "serpent_bearer_maximum_stored_poison_damage"

@@ -1,10 +1,56 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of Items found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Quantity of Items found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_item_drop_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2390685262",
+        "text": "#% increased Quantity of Items found in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -17,11 +63,63 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [Rarity] of Items found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced [Rarity] of Items found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_item_drop_rarity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "enchant.stat_2306002879",
+        "text": "#% increased Rarity of Items found in Map",
+        "type": "enchant",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_2306002879",
+        "text": "#% increased Rarity of Items found in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -34,11 +132,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Pack Size in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced Pack Size in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_pack_size_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "enchant.stat_2017682521",
+        "text": "#% increased Pack Size in Map",
+        "type": "enchant",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_2017682521",
+        "text": "#% increased Pack Size in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -51,11 +199,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unstable [ContainsBreach|Breaches] in Map have {0}% increased chance to contain Vruun, Marshal of Xesht",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_chance_for_breaches_to_contain_boss_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2433436306",
+        "text": "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -68,11 +242,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of [Logbook|Expedition Logbooks] dropped by [Runic] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced Quantity of [Logbook|Expedition Logbooks] dropped by [Runic] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "expedition_monsters_logbook_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1083387327",
+        "text": "#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -85,11 +303,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abysses] in Map have {0}% increased chance to lead to an [AbyssalDepths|Abyssal Depths]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abysses] in Map have {0}% reduced chance to lead to an [AbyssalDepths|Abyssal Depths]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_depths_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2722831300",
+        "text": "Abysses in Map have #% increased chance to lead to an Abyssal Depths",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -102,11 +364,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased chance for [ContainsAbyss|Abyssal] monsters in Map to have [AbyssalModifiers|Abyssal Modifiers]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced chance for [ContainsAbyss|Abyssal] monsters in Map to have [AbyssalModifiers|Abyssal Modifiers]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_monster_abyssal_modifier_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2789248444",
+        "text": "#% increased chance for Abyssal monsters in Map to have Abyssal Modifiers",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -119,7 +427,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased chance for [ContainsAbyss|Abyssal] monsters in Map to have Lichborn Modifiers",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced chance for [ContainsAbyss|Abyssal] monsters in Map to have Lichborn Modifiers",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_monster_lichborn_modifier_chance_+%"
     ],
@@ -136,11 +483,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abyssal] Monsters have {0}% increased [MonsterEffectiveness|Effectiveness] for each closed Pit, up to 100%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsAbyss|Abyssal] Monsters have {0}% reduced [MonsterEffectiveness|Effectiveness] for each closed Pit",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_monster_potency_+%_per_chasm_closed"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_664606484",
+        "text": "Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to 100%",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -153,11 +546,63 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abysses] in Map spawn {0}% increased Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsAbyss|Abysses] in Map spawn {0}% reduced Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_monster_spawn_amount_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_944630113",
+        "text": "Abysses in Map spawn #% increased Monsters",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_944630113",
+        "text": "Abysses in Map spawn #% increased Monsters",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -170,11 +615,43 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abyssal] Monsters in Map have increased Difficulty and Reward for each closed Pit",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_monsters_enhanced_per_chasm_closed"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_360553763",
+        "text": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_360553763",
+        "text": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -187,11 +664,79 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": -50,
+            "max": -50,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abyss] Pits in Map are twice as likely to have Rewards",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": -100,
+            "max": -100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abyss] Pits in Map always have Rewards",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsAbyss|Abyss] Pits in Map are {0}% less likely to have no Rewards",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_no_reward_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_4256531808",
+        "text": "Abyss Pits in Map are twice as likely to have Rewards",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_4256531808",
+        "text": "Abyss Pits in Map are twice as likely to have Rewards",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -204,11 +749,43 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0} additional [Rarity|Rare] Monsters are spawned from [ContainsAbyss|Abysses] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_num_additional_rare_monsters"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_243380454",
+        "text": "# additional Rare Monsters are spawned from Abysses in Map",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_243380454",
+        "text": "# additional Rare Monsters are spawned from Abysses in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -221,11 +798,67 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [ContainsAbyss|Abyss]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [ContainsAbyss|Abysses]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_overrun_extra_pits"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1070816711",
+        "text": "Map contains an additional Abyss",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "desecrated.stat_3490187949",
+        "text": "Map contains # additional Abysses",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3490187949",
+        "text": "Map contains # additional Abysses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -238,11 +871,43 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map is overrun by the [ContainsAbyss|Abyssal]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_overrun_no_monsters"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_2741291867",
+        "text": "Map is overrun by the Abyssal",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_2741291867",
+        "text": "Map is overrun by the Abyssal",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -255,11 +920,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased chance for [Abyssalify|Desecrated] Currency from [ContainsAbyss|Abysses] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced chance for [Abyssalify|Desecrated] Currency from [ContainsAbyss|Abysses] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_abyss_ticket_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1710200734",
+        "text": "#% increased chance for Desecrated Currency from Abysses in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -272,11 +983,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Rarity|Rare] Chest",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Rarity|Rare] Chests",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_addtional_rare_chest_amount"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_231864447",
+        "text": "Map contains an additional Rare Chest",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -289,11 +1044,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium] Encounters in Map are {0}% more likely to spawn [Rarity|Unique] Bosses",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium] Encounters in Map are {0}% less likely to spawn [Rarity|Unique] Bosses",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_encounter_boss_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3962960008",
+        "text": "Delirium Encounters in Map are #% more likely to spawn Unique Bosses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -306,11 +1107,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium] Fog in Map applies {0}% increased [Delirious|Deliriousness] to Players",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium] Fog in Map applies {0}% reduced [Delirious|Deliriousness] to Players",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_encounter_monster_depth_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1769611692",
+        "text": "Delirium Fog in Map applies #% increased Deliriousness to Players",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -323,11 +1170,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium] Monsters in Map have {0}% increased Pack Size",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium] Monsters in Map have {0}% reduced Pack Size",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_pack_size_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3465791711",
+        "text": "Delirium Monsters in Map have #% increased Pack Size",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -340,11 +1233,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirious] Monsters Killed in Map provide {0}% increased Reward Progress",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_reward_progress_on_kill_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3428124128",
+        "text": "Delirious Monsters Killed in Map provide #% increased Reward Progress",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -357,11 +1276,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium] Fog in Map dissipates {0}% faster",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium] Fog in Map dissipates {0}% slower",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_secondary_wave_acceleration_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3350944114",
+        "text": "Delirium Fog in Map dissipates #% faster",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -374,11 +1339,45 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_0dp"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium] Fog in Map lasts {0} additional seconds before dissipating",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_secondary_wave_delay_ms_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1174954559",
+        "text": "Delirium Fog in Map lasts # additional seconds before dissipating",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3226351972",
+        "text": "Delirium Fog in Map lasts # additional seconds before dissipating",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -391,11 +1390,43 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium] Fog in Map lasts {0} additional seconds before dissipating",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_affliction_secondary_wave_delay_seconds_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1174954559",
+        "text": "Delirium Fog in Map lasts # additional seconds before dissipating",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3226351972",
+        "text": "Delirium Fog in Map lasts # additional seconds before dissipating",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -408,11 +1439,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of Items dropped by [MapBoss|Map Bosses]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Quantity of Items dropped by [MapBoss|Map Bosses]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_boss_dropped_item_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3119172063",
+        "text": "#% increased Quantity of Items dropped by Map Bosses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -425,11 +1502,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[MapBoss|Map Bosses] grant {0}% increased Experience",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[MapBoss|Map Bosses] grant {0}% reduced Experience",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_boss_experience_+%_final"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3860150265",
+        "text": "Map Bosses grant #% increased Experience",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -442,11 +1565,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [Rarity] of Items dropped by [MapBoss|Map Bosses]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced [Rarity] of Items dropped by [MapBoss|Map Bosses]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_boss_item_rarity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4255069232",
+        "text": "#% increased Rarity of Items dropped by Map Bosses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -459,11 +1628,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 99,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% chance to contain an additional [ContainsBreach|Breach]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [ContainsBreach|Breach]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_%_chance_for_1_additional_breach"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3049505189",
+        "text": "Map has #% chance to contain an additional Breach",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -476,11 +1689,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 99,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% chance to contain three additional [ContainsBreach|Breaches]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains three additional [ContainsBreach|Breaches]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_%_chance_for_3_additional_breach"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2440265466",
+        "text": "Map has #% chance to contain three additional Breaches",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -493,11 +1750,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Breaches in Map spawn an additional Rare Monster",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Breaches in Map spawn {0} additional Rare Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_X_additional_rare_monsters"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1653625239",
+        "text": "Breaches in Map spawn an additional Rare Monster",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -510,11 +1811,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of Hiveblood found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Quantity of Hiveblood found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_hiveblood_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2778285247",
+        "text": "#% increased Quantity of Hiveblood found in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -527,11 +1874,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsBreach|Breach] Hives in Map have an additional wave of Hiveborn Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsBreach|Breach] Hives in Map have {0} additional waves of Hiveborn Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_hives_additional_waves_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2734787892",
+        "text": "Breach Hives in Map have an additional wave of Hiveborn Monsters",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -544,11 +1935,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsBreach|Breaches] in Map have {0}% increased Pack Size",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsBreach|Breaches] in Map have {0}% reduced Pack Size",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_monster_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1210760818",
+        "text": "Breaches in Map have #% increased Pack Size",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -561,11 +1998,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of [ContainsBreach|Breach] Splinters dropped by [ContainsBreach|Breach] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Quantity of [ContainsBreach|Breach] Splinters dropped by [ContainsBreach|Breach] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_monster_splinter_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_624534143",
+        "text": "#% increased Quantity of Breach Splinters dropped by Breach Monsters in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -578,11 +2061,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Breaches in Map spawn {0}% increased Magic Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Breaches in Map spawn {0}% reduced Magic Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_number_of_magic_packs_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1090596078",
+        "text": "Breaches in Map spawn #% increased Magic Monsters",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -595,11 +2124,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [MonsterEffectiveness|Effectiveness] of [Rarity|Rare] [ContainsBreach|Breach] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced [MonsterEffectiveness|Effectiveness] of [Rarity|Rare] [ContainsBreach|Breach] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_rare_monster_potency_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2895378479",
+        "text": "#% increased Effectiveness of Rare Breach Monsters in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -612,11 +2187,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsBreach|Breaches] in Map open and close {0}% faster",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsBreach|Breaches] in Map open and close {0}% slower",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_time_passed_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2504358770",
+        "text": "Breaches in Map open and close #% faster",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -629,11 +2250,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[BreachWombgift|Wombgifts] have {0}% chance to drop one Level higher in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_wombgift_additional_item_level_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2889272422",
+        "text": "Wombgifts have #% chance to drop one Level higher in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -646,11 +2293,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of [BreachWombgift|Wombgifts] found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Quantity of [BreachWombgift|Wombgifts] found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breach_wombgift_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_472809816",
+        "text": "#% increased Quantity of Wombgifts found in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -663,11 +2356,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Breaches in Map contain {0} additional Clasped Hand",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Breaches in Map contain {0} additional Clasped Hands",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_breaches_num_additional_chests_to_spawn"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2224050171",
+        "text": "Breaches in Map contain # additional Clasped Hand",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -680,11 +2417,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 99,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% chance to contain four additional [ContainsAbyss|Abysses]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains four additional [ContainsAbyss|Abysses]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_chance_for_4_additional_abysses_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2890355696",
+        "text": "Map has #% chance to contain four additional Abysses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -697,11 +2478,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium] Encounters in affected Map have {0}% chance to generate an additional Reward",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_delirium_additional_reward_type_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1770833858",
+        "text": "Delirium Encounters in affected Map have #% chance to generate an additional Reward",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -714,11 +2521,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium Fog] in Map spawns {0}% increased [FracturingMirror|Fracturing Mirrors]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium Fog] in Map spawns {0}% reduced [FracturingMirror|Fracturing Mirrors]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_delirium_doodads_+%_final"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_551040294",
+        "text": "Delirium Fog in Map spawns #% increased Fracturing Mirrors",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -731,11 +2584,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsDelirium|Delirium Fog] in Map spawns {0}% increased [FracturingMirrorShard|Mirror Shards]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsDelirium|Delirium Fog] in Map spawns {0}% reduced [FracturingMirrorShard|Mirror Shards]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_delirium_special_event_all_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_900933517",
+        "text": "Delirium Fog in Map spawns #% increased Mirror Shards",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -748,11 +2647,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Stack size of Simulacrum Splinters found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced Stack size of Simulacrum Splinters found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_delirium_splinter_stack_size_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "enchant.stat_3836551197",
+        "text": "#% increased Stack size of Simulacrum Splinters found in Map",
+        "type": "enchant",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3836551197",
+        "text": "#% increased Stack size of Simulacrum Splinters found in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -765,11 +2714,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Desert] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_desert_biome"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3517228691",
+        "text": "Map also counts as a Desert Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -782,11 +2757,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased quantity of [ContainsExpedition|Expedition] Artifacts dropped by Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced quantity of [ContainsExpedition|Expedition] Artifacts dropped by Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_artifact_quantity_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4219583418",
+        "text": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "implicit.stat_4219583418",
+        "text": "#% increased quantity of Expedition Artifacts dropped by Monsters in Map",
+        "type": "implicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -799,11 +2824,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0}% increased number of [Runic] Monster Markers",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0}% reduced number of [Runic] Monster Markers",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_elite_marker_count_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1640965354",
+        "text": "Map contains #% increased number of Runic Monster Markers",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "implicit.stat_1640965354",
+        "text": "Map contains #% increased number of Runic Monster Markers",
+        "type": "implicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -816,11 +2891,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [ContainsExpedition|Expedition] Explosive Area of Effect in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_explosion_area_of_effect_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3039133122",
+        "text": "#% increased Expedition Explosive Area of Effect in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -833,11 +2934,43 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [ContainsExpedition|Expedition] Explosive Radius in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_explosion_radius_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3289828378",
+        "text": "#% increased Expedition Explosive Radius in Map",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "implicit.stat_3289828378",
+        "text": "#% increased Expedition Explosive Radius in Map",
+        "type": "implicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -850,11 +2983,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "The first unearthed [Runic|Runic Monster] will be a [Rarity|Rare] Monster in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "The first {0} unearthed [Runic|Runic Monsters] will be [Rarity|Rare] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_first_X_unearthed_runic_monsters_are_rare"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3963944561",
+        "text": "The first unearthed Runic Monster will be a Rare Monster in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -867,11 +3044,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [ContainsExpedition|Expedition] Explosive Placement Range in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced [ContainsExpedition|Expedition] Explosive Placement Range in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_maximum_placement_distance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1539368271",
+        "text": "#% increased Expedition Explosive Placement Range in Map",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "implicit.stat_1539368271",
+        "text": "#% increased Expedition Explosive Placement Range in Map",
+        "type": "implicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -884,11 +3111,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain 1 buried [Strongbox] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain {0} buried [Strongbox|Strongboxes] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_num_buried_strongboxes_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_181823691",
+        "text": "Expeditions contain 1 buried Strongbox in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -901,11 +3172,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain 1 Additional Boss encased in ice in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain {0} Additional Bosses encased in ice in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_num_frozen_bosses_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1183698646",
+        "text": "Expeditions contain 1 Additional Boss encased in ice in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -918,11 +3233,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain 1 Additional [ExpeditionSentinel|Verisium Sentry] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain {0} Additional [ExpeditionSentinel|Verisium Sentries] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_num_sentinels_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1109460697",
+        "text": "Expeditions contain 1 Additional Verisium Sentry in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -935,11 +3294,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain 1 [ExpeditionVaalRelic|Vaal Relic] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] contain {0} [ExpeditionVaalRelic|Vaal Relics] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_num_vaal_relics_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2852112245",
+        "text": "Expeditions contain 1 Vaal Relic in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -952,11 +3355,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [ContainsExpedition|Expedition] [MonsterRarity|Monster Rarity] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2905096233",
+        "text": "#% increased Expedition Monster Rarity in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -969,11 +3398,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased number of [Rarity|Rare] [ContainsExpedition|Expedition] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced number of [Rarity|Rare] [ContainsExpedition|Expedition] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_rare_monsters_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2694800111",
+        "text": "#% increased number of Rare Expedition Monsters in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -986,11 +3459,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Effect of [ContainsExpedition|Expedition] Remnants in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% reduced Effect of [ContainsExpedition|Expedition] Remnants in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_relic_mod_effect_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3078574625",
+        "text": "#% increased Effect of Expedition Remnants in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1003,11 +3520,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] in Map have {0} Remnant",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] in Map have {0} Remnants",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_relics_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3753446846",
+        "text": "Expeditions in Map have # Remnant",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1020,11 +3581,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition2|Verisium Remnants] have +{0}% chance to add an additional Runic [MonsterModifiers|Modifier] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_remnants_pass_2_runic_modifiers_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3871299443",
+        "text": "Verisium Remnants have +#% chance to add an additional Runic Modifier in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1037,11 +3624,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] have +{0}% [Surpassing] chance to contain an additional [ContainsExpedition2|Verisium Remnant]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_remnants_surpassing_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3653794255",
+        "text": "Expeditions have +#% Surpassing chance to contain an additional Verisium Remnant",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1054,11 +3667,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Runic] Monsters in your Maps are Duplicated",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_twinned_elites"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2816104578",
+        "text": "Runic Monsters in your Maps are Duplicated",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1071,11 +3710,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsExpedition|Expeditions] have +{0}% [Surpassing] chance to Duplicate [Runic] Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_expedition_twinned_elites_surpassing_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_779964546",
+        "text": "Expeditions have +#% Surpassing chance to Duplicate Runic Monsters in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1088,11 +3753,63 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Experience gain in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Experience gain in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_experience_gain_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_57434274",
+        "text": "#% increased Experience gain in Map",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "fractured.stat_57434274",
+        "text": "#% increased Experience gain in Map",
+        "type": "fractured",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1105,7 +3822,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Gold found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Gold found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_extra_gold_piles_chance_%"
     ],
@@ -1122,11 +3878,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Essence]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Essence|Essences]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_extra_monoliths"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2162684861",
+        "text": "Map contains an additional Essence",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_395808938",
+        "text": "Map contains an additional Essence",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1139,7 +3945,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Ezomyte City] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ezomyte_city_biome"
     ],
@@ -1156,7 +3981,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Faridun City] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_faridun_city_biome"
     ],
@@ -1173,11 +4017,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Forest] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_forest_biome"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_864099561",
+        "text": "Map also counts as a Forest Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1190,11 +4060,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Grass] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_grass_biome"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3160511599",
+        "text": "Map also counts as a Grass Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1207,11 +4103,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% chance to gain an additional Crystal from [ContainsIncursion|Vaal Beacons] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_token_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1940774881",
+        "text": "#% chance to gain an additional Crystal from Vaal Beacons in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1224,11 +4146,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% chance to add a [ContainsIncursion|Vaal Beacon] [Rarity|Unique] Monster to the Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_vaal_beacon_boss_added_to_area_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3937291366",
+        "text": "#% chance to add a Vaal Beacon Unique Monster to the Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1241,11 +4189,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased chance [ContainsIncursion|Vaal Beacon] Chests are [Rarity|Rare] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_vaal_beacon_chest_rare_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2514439422",
+        "text": "#% increased chance Vaal Beacon Chests are Rare in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1258,11 +4232,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0} extra pack of Monsters around [ContainsIncursion|Vaal Beacons] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0} extra packs of Monsters around [ContainsIncursion|Vaal Beacons] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_vaal_beacon_extra_packs_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3294218801",
+        "text": "# extra pack of Monsters around Vaal Beacons in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1275,11 +4293,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% chance for an extra packs of Monsters around [ContainsIncursion|Vaal Beacons] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_vaal_beacon_extra_packs_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1359775981",
+        "text": "#% chance for an extra packs of Monsters around Vaal Beacons in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1292,11 +4336,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Pack Size for Monsters around [ContainsIncursion|Vaal Beacons] in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_vaal_beacon_pack_size_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_890040946",
+        "text": "#% increased Pack Size for Monsters around Vaal Beacons in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1309,11 +4379,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased chance [ContainsIncursion|Vaal Beacons] summon additional Monsters in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_incursion_vaal_beacon_secondary_encounter_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_632698321",
+        "text": "#% increased chance Vaal Beacons summon additional Monsters in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1326,11 +4422,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Slaying [Rarity|Rare] Monsters in Map pauses the [ContainsDelirium|Delirium] Mirror Timer for 1 second",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Slaying [Rarity|Rare] Monsters in Map pauses the [ContainsDelirium|Delirium] Mirror Timer for {0} seconds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_killing_rare_monsters_pauses_delirium_mirror_timer_for_x_seconds"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2323782229",
+        "text": "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for 1 second",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1343,11 +4483,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of [Waystone|Waystones] dropped by [MapBoss|Map Bosses]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced Quantity of [Waystone|Waystones] dropped by [MapBoss|Map Bosses]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_map_boss_bonus_map_drop_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1457896329",
+        "text": "#% increased Quantity of Waystones dropped by Map Bosses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1360,11 +4546,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased Quantity of [Waystone|Waystones] found in Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_map_item_drop_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2777224821",
+        "text": "#% increased Quantity of Waystones found in Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1377,11 +4589,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased chance to contain [Essence|Essences]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Map has {0}% reduced chance to contain [Essence|Essences]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_monolith_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1825943485",
+        "text": "Map has #% increased chance to contain Essences",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1394,11 +4652,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Monsters have {0}% increased [MonsterEffectiveness|Effectiveness]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Monsters have {0}% increased [MonsterEffectiveness|Effectiveness]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_monster_potency_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2065500219",
+        "text": "Monsters have #% increased Effectiveness",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1411,11 +4715,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Mountain] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_mountain_biome"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1583884108",
+        "text": "Map also counts as a Mountain Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1428,11 +4758,67 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [ContainsAbyss|Abyss]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [ContainsAbyss|Abysses]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_num_extra_abysses"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1070816711",
+        "text": "Map contains an additional Abyss",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "desecrated.stat_3490187949",
+        "text": "Map contains # additional Abysses",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3490187949",
+        "text": "Map contains # additional Abysses",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1445,11 +4831,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Shrine]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Shrine|Shrines]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_num_extra_shrines"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1468737867",
+        "text": "Map contains an additional Shrine",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3042527515",
+        "text": "Map contains an additional Shrine",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1462,11 +4898,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [StoneSummoningCircle|Summoning Circle]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [StoneSummoningCircle|Summoning Circles]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_num_extra_stone_circles"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2839545956",
+        "text": "Map contains an additional Summoning Circle",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1479,11 +4959,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Strongbox]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Strongbox|Strongboxes]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_num_extra_strongboxes"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3040603554",
+        "text": "Map contains an additional Strongbox",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3240183538",
+        "text": "Map contains # additional Strongboxes",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1496,11 +5026,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0} additional random Modifier",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0} additional random Modifiers",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_number_of_additional_mods"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_588512487",
+        "text": "Map has # additional random Modifier",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1513,11 +5087,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased [MonsterRarity|Monster Rarity]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_number_of_magic_and_rare_packs_+%_and_rare_monster_modifiers_chance_%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4142653832",
+        "text": "Map has #% increased Monster Rarity",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1530,11 +5130,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased [Rarity|Magic] Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_number_of_magic_packs_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_3873704640",
+        "text": "Map has #% increased Magic Monsters",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "enchant.stat_3873704640",
+        "text": "Map has #% increased Magic Monsters",
+        "type": "enchant",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3873704640",
+        "text": "Map has #% increased Magic Monsters",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "fractured.stat_3873704640",
+        "text": "Map has #% increased Magic Monsters",
+        "type": "fractured",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1547,11 +5191,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased number of [Rarity|Rare] Monsters",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_number_of_rare_packs_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "desecrated.stat_3793155082",
+        "text": "Map has #% increased number of Rare Monsters",
+        "type": "desecrated",
+        "option": null
+      },
+      {
+        "id": "enchant.stat_3793155082",
+        "text": "Map has #% increased number of Rare Monsters",
+        "type": "enchant",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3793155082",
+        "text": "Map has #% increased number of Rare Monsters",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "fractured.stat_3793155082",
+        "text": "Map has #% increased number of Rare Monsters",
+        "type": "fractured",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1564,11 +5252,43 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Rarity|Rare] Monsters in Map have a {0}% [Surpassing] chance to have an additional Modifier",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_rare_monster_additional_modifier_chance_%_with_rollover"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "enchant.stat_3732878551",
+        "text": "Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier",
+        "type": "enchant",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3732878551",
+        "text": "Rare Monsters in Map have a #% Surpassing chance to have an additional Modifier",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1581,11 +5301,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsRitual|Ritual Altars] in Map allow rerolling Favours an additional time",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsRitual|Ritual Altars] in Map allow rerolling Favours {0} additional times",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_additional_reward_rerolls"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_120737942",
+        "text": "Ritual Altars in Map allow rerolling Favours an additional time",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1598,11 +5362,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Deferring Favours at [ContainsRitual|Ritual Altars] in Map costs {0}% increased Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Deferring Favours at [ContainsRitual|Ritual Altars] in Map costs {0}% reduced Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_defer_reward_tribute_cost_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1345835998",
+        "text": "Deferring Favours at Ritual Altars in Map costs #% increased Tribute",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1615,11 +5425,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Favours Deferred at [ContainsRitual|Ritual Altars] in Map reappear {0}% sooner",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_deferred_rewards_are_offered_again_+%_sooner"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_28208665",
+        "text": "Favours Deferred at Ritual Altars in Map reappear #% sooner",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1632,11 +5468,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Revived Monsters from [ContainsRitual|Ritual Altars] in Map have {0}% increased chance to be [Rarity|Magic]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Revived Monsters from [ContainsRitual|Ritual Altars] in Map have {0}% reduced chance to be [Rarity|Magic]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_magic_monsters_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1031644647",
+        "text": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Magic",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1649,7 +5531,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsRitual|Ritual Altars] in Area offer {0}% increased number of Favours",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsRitual|Ritual Altars] in Area offer {0}% reduced number of Favours",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_offered_rewards_amount_+%"
     ],
@@ -1666,11 +5587,39 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_one_hundred"
+          ]
+        ],
+        "string": "Favours Rerolled at [ContainsRitual|Ritual Altars] in Map have {0}% chance to cost no Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_offered_rewards_from_rerolls_have_permyriad_chance_to_cost_no_tribute"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_937291386",
+        "text": "Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1683,11 +5632,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ContainsRitual|Ritual] Favours in Map have {0}% increased chance to be [Omen|Omens]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[ContainsRitual|Ritual] Favours in Map have {0}% reduced chance to be [Omen|Omens]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_omen_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4219853180",
+        "text": "Ritual Favours in Map have #% increased chance to be Omens",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1700,11 +5695,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Revived Monsters from [ContainsRitual|Ritual Altars] in Map have {0}% increased chance to be [Rarity|Rare]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Revived Monsters from [ContainsRitual|Ritual Altars] in Map have {0}% reduced chance to be [Rarity|Rare]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_rare_monsters_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3979184174",
+        "text": "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1717,11 +5758,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Rerolling Favours at [ContainsRitual|Ritual Altars] in Map costs {0}% increased Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Rerolling Favours at [ContainsRitual|Ritual Altars] in Map costs {0}% reduced Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_rewards_reroll_cost_+%_final"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2282052746",
+        "text": "Rerolling Favours at Ritual Altars in Map costs #% increased Tribute",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1734,11 +5821,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Monsters Sacrificed at [ContainsRitual|Ritual Altars] in Map grant {0}% increased Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Monsters Sacrificed at [ContainsRitual|Ritual Altars] in Map grant {0}% reduced Tribute",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_ritual_tribute_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_159726667",
+        "text": "Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1751,11 +5884,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased chance to contain [RogueExile|Rogue Exiles]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Map has {0}% reduced chance to contain [RogueExile|Rogue Exiles]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_rogue_exile_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1352729973",
+        "text": "Map has #% increased chance to contain Rogue Exiles",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1768,11 +5947,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased chance to contain [Shrine|Shrines]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Map has {0}% reduced chance to contain [Shrine|Shrines]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_shrine_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_689816330",
+        "text": "Map has #% increased chance to contain Shrines",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1785,11 +6010,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map is inhabited by {0} additional Rogue Exile",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map is inhabited by {0} additional Rogue Exiles",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_spawn_extra_exiles"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3550168289",
+        "text": "Map is inhabited by # additional Rogue Exile",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1802,11 +6071,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [AzmeriSpirit|Azmeri Spirit]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 2,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [AzmeriSpirit|Azmeri Spirits]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_spawn_extra_torment_spirits"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_358129101",
+        "text": "Map contains # additional Azmeri Spirit",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1819,11 +6132,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased chance to contain a [StoneSummoningCircle|Summoning Circle]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Map has {0}% reduced chance to contain a [StoneSummoningCircle|Summoning Circle]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_stone_circle_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_267210597",
+        "text": "Map has #% increased chance to contain a Summoning Circle",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1836,11 +6195,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased chance to contain [Strongbox|Strongboxes]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Map has {0}% reduced chance to contain [Strongbox|Strongboxes]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_strongbox_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4279535856",
+        "text": "Map has #% increased chance to contain Strongboxes",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1853,11 +6258,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Swamp] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_swamp_biome"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3755999954",
+        "text": "Map also counts as a Swamp Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1870,11 +6301,57 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map has {0}% increased chance to contain [AzmeriSpirit|Azmeri Spirits]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Map has {0}% reduced chance to contain [AzmeriSpirit|Azmeri Spirits]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_tormented_spirit_chance_+%"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3815617979",
+        "text": "Map has #% increased chance to contain Azmeri Spirits",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1887,11 +6364,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unstable [ContainsBreach|Breaches] in Map take an additional second to collapse after timer is filled",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unstable [ContainsBreach|Breaches] in Map take {0} additional seconds to collapse after timer is filled",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_unstable_breach_additional_x_seconds_before_collapse"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4104094246",
+        "text": "Unstable Breaches in Map take an additional second to collapse after timer is filled",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1904,11 +6425,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unstable [ContainsBreach|Breaches] in Map spawn an additional [Rarity|Rare] Monster when Stabilised",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unstable [ContainsBreach|Breaches] in Map spawn {0} additional [Rarity|Rare] Monsters when Stabilised",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_unstable_breach_enrage_x_additional_rare_monsters"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3762913035",
+        "text": "Unstable Breaches in Map spawn an additional Rare Monster when Stabilised",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1921,7 +6486,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Vaal City] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_vaal_city_biome"
     ],
@@ -1938,11 +6522,37 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map also counts as a [Biome|Water] Map",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "map_water_biome"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3271982291",
+        "text": "Map also counts as a Water Map",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1955,11 +6565,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Essence]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Essence|Essences]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "maps_with_powerful_bosses_additional_essence_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2162684861",
+        "text": "Map contains an additional Essence",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_395808938",
+        "text": "Map contains an additional Essence",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1972,11 +6632,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Shrine]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Shrine|Shrines]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "maps_with_powerful_bosses_additional_shrine_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1468737867",
+        "text": "Map contains an additional Shrine",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3042527515",
+        "text": "Map contains an additional Shrine",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -1989,11 +6699,55 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [AzmeriSpirit|Azmeri Spirit]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [AzmeriSpirit|Azmeri Spirits]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "maps_with_powerful_bosses_additional_spirit_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_775597083",
+        "text": "Map contains an additional Azmeri Spirit",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -2006,11 +6760,61 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional [Strongbox]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional [Strongbox|Strongboxes]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "maps_with_powerful_bosses_additional_strongbox_+"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3040603554",
+        "text": "Map contains an additional Strongbox",
+        "type": "explicit",
+        "option": null
+      },
+      {
+        "id": "explicit.stat_3240183538",
+        "text": "Map contains # additional Strongboxes",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,

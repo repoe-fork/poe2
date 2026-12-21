@@ -1,6 +1,43 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Create a [BloodGround|Blood Field] when you place a [Banner]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Create {0} [BloodGround|Blood Fields] when you place a [Banner]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_cultural_banner_initial_spawned_object_count"
     ],
@@ -17,7 +54,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Placed [Banner|Banners] create a [BloodGround|Blood Field] every {0} seconds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_cooldown_modifiable_repeat_interval_ms"
     ],
@@ -34,7 +92,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Modifiers to Cooldown Recovery Rate also apply to\n[BloodGround|Blood Field] frequency",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "cooldown_recovery_modifiers_also_apply_to_repeat_interval"
     ],
@@ -51,7 +128,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "per_minute_to_per_second"
+          ]
+        ],
+        "string": "[BloodGround|Blood Field] deals {0} [Physical] damage per second",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_physical_damage_to_deal_per_minute"
     ],
@@ -68,7 +166,48 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 10,
+            "max": 10,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "[BloodGround|Blood Field] radius is {0} metre",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "[BloodGround|Blood Field] radius is {0} metres",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_base_area_of_effect_radius"
     ],
@@ -85,7 +224,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1000,
+            "max": 1000,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[BloodGround|Blood Fields] [Buff] [Allies] and lingers for 1 second after they leave the area",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "[BloodGround|Blood Fields] [Buff] [Allies] and lingers for {0} seconds after they leave the area",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_secondary_skill_effect_duration"
     ],
@@ -102,7 +280,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Buff grants {0}% of damage taken [Recoup|Recouped] as Life",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "cultural_banner_vaal_ground_damage_taken_goes_to_life_over_4_seconds_%"
     ],
@@ -119,7 +316,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Buff grants {0}% of Damage [Gain|Gained] as [Gain|Extra] [Physical] Damage",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "cultural_banner_vaal_ground_damage_%_to_gain_as_physical"
     ],
@@ -136,7 +352,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Limit] {0} [BloodGround|Blood Fields]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_cultural_banner_spawned_object_limit"
     ],
@@ -153,7 +388,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "[BloodGround|Blood Field] radius@{0}m",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_area_of_effect_radius"
     ],

@@ -1,6 +1,27 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "{0} seconds between Tornados",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "base_cooldown_modifiable_repeat_interval_ms"
     ],
@@ -17,7 +38,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Modifiers to Cooldown Recovery Rate also apply to\nTornado frequency",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "cooldown_recovery_modifiers_also_apply_to_repeat_interval"
     ],
@@ -34,7 +74,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Interval between Tornados@{0}s",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "virtual_cooldown_modifiable_repeat_interval_ms"
     ],

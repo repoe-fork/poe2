@@ -1,6 +1,45 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% more [StunThreshold|Stun Threshold] for [HeavyStunPlayer|Heavy Stuns] while [Channelling]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% less [StunThreshold|Stun Threshold] for [HeavyStunPlayer|Heavy Stuns] while [Channelling]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "stun_threshold_+%_final_while_performing_action"
     ],
@@ -17,7 +56,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "[ParriedDebuff|Parried] duration@{0}s",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "virtual_parry_duration_ms"
     ],

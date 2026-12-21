@@ -1,6 +1,63 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "More [Poison] [BuffMagnitude|Magnitude] for poisoned blades@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Blades Extracted from [Poison|Poisoned] targets [Poison] on\n[Hit], with {0}% more [BuffMagnitude|Magnitude]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Blades Extracted from [Poison|Poisoned] targets [Poison] on\n[Hit], with {0}% less [BuffMagnitude|Magnitude]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "blade_vortex_poisoned_blades_have_poison_effect_+%_final"
     ],
@@ -17,7 +74,44 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Damage [Gain|Gained] as [Chaos] for [SpectralImpale|Spectral] blades@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[SpectralImpale|Spectral] blades [Gain] {0}% of damage as [Chaos] damage",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "blade_vortex_spectral_blades_gain_damage_%_as_chaos"
     ],
@@ -34,7 +128,44 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Damage [Gain|Gained] as [Lightning] for [ElectrifiedImpale|Electrified] blades@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[ElectrifiedImpale|Electrified] blades [Gain] {0}% of damage as\n[Lightning] damage, and their [Lightning]\ndamage [Contributes] to [Electrocute|Electrocution] Buildup",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "blade_vortex_electified_blades_gain_damage_%_as_lightning"
     ],
@@ -51,7 +182,64 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "More damage per additional [Impale] Extracted@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Blades deal {0}% more damage for each additional\n[Impale] Extracted to create them",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Blades deal {0}% less damage for each additional\n[Impale] Extracted to create them",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "blade_vortex_damage_+%_final_per_additional_impale_extracted"
     ],

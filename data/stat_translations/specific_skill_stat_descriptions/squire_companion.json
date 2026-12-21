@@ -1,6 +1,25 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Squire is one level lower than you",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "mercenary_companion_level_equals_player_level_minus_1"
     ],
@@ -17,7 +36,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Squire has {0} to all [Attributes|Attributes]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "additional_all_attributes"
     ],
@@ -34,7 +72,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Squire has {0} to each [Attributes|Attribute] per Socketed Gem which requires that [Attributes|Attribute], doubled for Single-[Attributes|Attribute] Gems",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "mercenary_companion_attributes_per_socketed_gem_of_attribute"
     ],
@@ -51,7 +108,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Can only use Non-Talisman [Melee] [MartialWeapon|Martial Weapons]\nCan only use [Melee] [Attack|Attacks], [Warcry|Warcries] and [Mark|Marks]\nCannot use Skills granted by [Equipment]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "mercenary_companion_equipment_and_skill_restriction"
     ],
@@ -68,7 +144,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Deals {0}% more Damage per different socketed Skill",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "damage_+%_final_per_skill_socketed_into_minion_gem"
     ],
@@ -85,7 +180,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Squire deals {0}% more Damage for each different Skill they have used in the past 8 seconds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "dynamic_minion_skills_used_in_8_seconds_damage_+%_final"
     ],
@@ -102,7 +216,46 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Squire takes {0}% more Damage",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Squire takes {0}% less Damage",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "active_skill_minion_damage_taken_+%_final"
     ],
@@ -119,7 +272,44 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Increases and Reductions to Squire's maximum Life instead apply to [Toughness]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Increases and Reductions to Squire's maximum Life instead apply to [Toughness] at {0}% of their value",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "combined_life_+%_instead_applies_%_to_monster_difficulty_tankiness_+%"
     ],
@@ -136,7 +326,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Squire has +30% to all Elemental [Resistances]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "minion_elemental_resistance_30%"
     ],

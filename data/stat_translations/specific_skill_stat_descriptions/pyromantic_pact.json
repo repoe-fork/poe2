@@ -1,6 +1,25 @@
 [
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Non-Channelling [Spell] damage [Gain|Gained] as [Fire]@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "pyromantic_pact_all_damage_%_to_gain_as_fire_to_grant_to_non_channelling_spells"
     ],
@@ -17,7 +36,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Non-Channelling [Spell|Spells] [Gain] {0}% of Damage as extra [Fire] damage for each 100 current Mana you have",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "pyromantic_pact_all_damage_%_to_gain_as_fire_to_grant_to_non_channelling_spells_per_100_current_mana"
     ],
@@ -34,7 +72,28 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_one_hundred_2dp_if_required"
+          ]
+        ],
+        "string": "Non-Channelling [Spell|Spells] cost an additional {0}% of your maximum Mana",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "pyromantic_pact_max_mana_permyriad_to_add_to_non_channelled_spell_mana_cost"
     ],
@@ -51,7 +110,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Non-Channelling [Spell] additional Mana cost@{0}",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "pyromantic_pact_non_channelled_spell_mana_cost_+"
     ],
@@ -68,7 +146,26 @@
     "Traditional Chinese": null
   },
   {
-    "English": [],
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Effects are Doubled while you have [HighMana|High Mana]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
     "ids": [
       "skill_specific_stat_description_mode"
     ],
