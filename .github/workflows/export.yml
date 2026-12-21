@@ -70,7 +70,7 @@ jobs:
         working-directory: RePoE
       - run: poetry run pypoe_schema_import --poe2 -a poe2
         working-directory: RePoE
-      - run: poetry run repoe all --poe2 -o ../poe2/data
+      - run: poetry run repoe all --poe2 -o ../poe2/data -f "https://patch-poe2.poecdn.com/${{ needs.version.outputs.version }}/"
         working-directory: RePoE
       - name: update exported-version.txt
         run: echo "${{ needs.version.outputs.version }}" > exported-version.txt
