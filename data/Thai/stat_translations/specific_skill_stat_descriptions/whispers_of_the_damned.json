@@ -1,0 +1,491 @@
+[
+  {
+    "English": null,
+    "ids": [
+      "active_skill_base_area_of_effect_radius"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": 10,
+            "max": 10,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "การคำราม มีรัศมี {0} เมตร",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "การคำราม มีรัศมี {0} เมตร",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "base_skill_effect_duration"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "ระยะเวลาของการเชื่อมโยง {0} วินาที",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "การเชื่อมโยงชะตากรรมของศัตรู มีระยะเวลา {0} วินาที",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "dark_whispers_cry_share_%_damage"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "การสูญเสียพลังชีวิตจากความเสียหาย [Chaos|เคออส]@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "ความเสียหาย [Chaos|เคออส] ที่เป้าหมายที่ถูกเชื่อมโยงได้รับ ทำให้เป้าหมายที่ถูกเชื่อมโยงตัวอื่น สูญเสียพลังชีวิต เท่ากับ {0}% ของ ความเสียหายที่ได้รับ",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "dark_whispers_cry_damage_shared_per_affected_target_+%_final",
+      "dark_whispers_cry_damage_shared_per_affected_target_+%_final_min"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ],
+          [
+            "negate"
+          ]
+        ],
+        "string": "การสูญเสียพลังชีวิต ที่ลดลง อีก ต่อจำนวนเป้าหมาย (สูงสุด)@{0}% ({1}%)",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ],
+          [
+            "negate"
+          ]
+        ],
+        "string": "ลดการสูญเสียพลังชีวิต อีก {0}% ต่อจำนวนเป้าหมายที่ถูกเชื่อมโยง สูงสุด {1}%",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "warcry_empowers_per_X_monster_power",
+      "warcry_empowers_per_X_monster_power_mp_cap"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "จำนวน[Power|พลัง]ของศัตรูที่ต้องการ ต่อการ[Empowered|เสริมฤทธิ์]ให้กับการ[Attack|โจมตี] (สูงสุด)@{0} ({1})",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "[Empowered|เสริมฤทธิ์]ให้กับ การ[Attack|โจมตี] 1 ครั้งต่อจำนวน[Power|พลัง]ของศัตรูในระยะ\nนับ[Power|พลัง]ได้สูงสุด {1} ระดับ",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          },
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#",
+          "#"
+        ],
+        "index_handlers": [
+          [],
+          []
+        ],
+        "string": "[Empowered|เสริมฤทธิ์]ให้กับ การ[Attack|โจมตี] 1 ครั้งต่อ[Power|พลัง] {0} ระดับของศัตรูในระยะ\nนับ[Power|พลัง]ได้สูงสุด {1} ระดับ",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "dark_whispers_cry_gain_all_damage_%_as_chaos"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "การ[Attack|โจมตี]ที่ถูก[Empowered|เสริมฤทธิ์] นำความเสียหาย {0}% ไป[Gain|เสริม]เป็น [Chaos|เคออส]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "ความเสียหาย [Attack|โจมตี]ที่ถูก[Empowered|เสริมฤทธิ์] ที่[Gain|เสริม]เป็น [Chaos|เคออส]@{0}%",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "การ[Attack|โจมตี]ที่ถูก[Empowered|เสริมฤทธิ์] นำความเสียหาย {0}% ไป[Gain|เสริม]เป็น [Chaos|เคออส]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "active_skill_area_of_effect_radius"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_ten_1dp_if_required"
+          ]
+        ],
+        "string": "รัศมี ของการคำราม@{0} ม.",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "skill_effect_duration"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "ระยะเวลาของ ชะตากรรมร่วมกัน@{0} วิ",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  }
+]
