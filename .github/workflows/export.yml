@@ -67,7 +67,7 @@ jobs:
       - name: prepare CDN download cache
         run: mkdir -p "$RUNNER_TEMP/repoe-cdn-cache"
       - name: restore CDN download cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: ${{ runner.temp }}/repoe-cdn-cache
           key: poe2-cdn-${{ needs.version.outputs.version }}-${{ github.run_id }}-${{ github.run_attempt }}
@@ -92,7 +92,7 @@ jobs:
         working-directory: RePoE
       - name: save CDN download cache
         if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: ${{ runner.temp }}/repoe-cdn-cache
           key: poe2-cdn-${{ needs.version.outputs.version }}-${{ github.run_id }}-${{ github.run_attempt }}
