@@ -64,6 +64,15 @@ jobs:
         with:
           python-version: '3.13'
           cache: poetry
+      - name: prepare CDN download cache
+        run: mkdir -p "$RUNNER_TEMP/repoe-cdn-cache"
+      - name: restore CDN download cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/repoe-cdn-cache
+          key: poe2-cdn-${{ needs.version.outputs.version }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            poe2-cdn-${{ needs.version.outputs.version }}-
       - name: clean poe2 dir
         run: find poe2/data '(' -name '*.json' -not -path '*/pob/*' -o -name '*.html' -o -name '*.txt' ')' -delete -print | wc -l
       - run: poetry install
@@ -78,9 +87,15 @@ jobs:
             if [ "$lang" != English ]; then
               out="$out/$lang"
             fi
-            /usr/bin/time -v nice -n 10 poetry run repoe all -l "$lang" --poe2 -o "$out" -f "https://patch-poe2.poecdn.com/${{ needs.version.outputs.version }}/"
+            /usr/bin/time -v nice -n 10 poetry run repoe all -l "$lang" --poe2 -o "$out" --cache-dir "$RUNNER_TEMP/repoe-cdn-cache" -f "https://patch-poe2.poecdn.com/${{ needs.version.outputs.version }}/"
           done
         working-directory: RePoE
+      - name: save CDN download cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/repoe-cdn-cache
+          key: poe2-cdn-${{ needs.version.outputs.version }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: update exported-version.txt
         run: echo "${{ needs.version.outputs.version }}" > exported-version.txt
         working-directory: poe2
