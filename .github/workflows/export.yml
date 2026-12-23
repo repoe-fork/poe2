@@ -70,7 +70,16 @@ jobs:
         working-directory: RePoE
       - run: poetry run pypoe_schema_import --poe2 -a poe2
         working-directory: RePoE
-      - run: poetry run repoe all -l all --poe2 -o ../poe2/data -f "https://patch-poe2.poecdn.com/${{ needs.version.outputs.version }}/"
+      - name: export all languages
+        run: |
+          set -e
+          for lang in English French German Japanese Korean Portuguese Russian Spanish Thai 'Traditional Chinese'; do
+            out=../poe2/data
+            if [ "$lang" != English ]; then
+              out="$out/$lang"
+            fi
+            /usr/bin/time -v nice -n 10 poetry run repoe all -l "$lang" --poe2 -o "$out" -f "https://patch-poe2.poecdn.com/${{ needs.version.outputs.version }}/"
+          done
         working-directory: RePoE
       - name: update exported-version.txt
         run: echo "${{ needs.version.outputs.version }}" > exported-version.txt
