@@ -687,6 +687,60 @@
     "type_id": "Rune",
     "type_name": "[Rune|Runa]"
   },
+  "Metadata/Items/SoulCores/IdolBat": {
+    "categories": {
+      "Boots": {
+        "bonded_stat_text": [
+          "Regeneras un 2% de tu vida m\u00e1xima por segundo mientras est\u00e9s esprintando"
+        ],
+        "bonded_stats": [
+          {
+            "id": "life_regeneration_per_minute_%_while_sprinting",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Creas [BloodGround|suelo sangriento] mientras te mueves, el cual inflige el 25% de tu\nvida m\u00e1xima por segundo como da\u00f1o [Physical|f\u00edsico]"
+        ],
+        "stats": [
+          {
+            "id": "bat_idol_drop_blood_ground_while_moving",
+            "local": false
+          }
+        ],
+        "target": [
+          "Botas"
+        ]
+      },
+      "Sceptre": {
+        "bonded_stat_text": [
+          "Cuando tus esbirros [LifeLeech|absorben] vida de sus [Hit|impactos],\nt\u00fa tambi\u00e9n [LifeLeech|absorbes] el 25% de esa cantidad de vida"
+        ],
+        "bonded_stats": [
+          {
+            "id": "minion_life_leeched_from_hits_also_leeches_x%_to_parent",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Los esbirros [LifeLeech|absorben] el 8% del da\u00f1o [Physical|f\u00edsico] de los [Attack|ataques] como vida"
+        ],
+        "stats": [
+          {
+            "id": "minion_base_life_leech_from_physical_attack_damage_permyriad",
+            "local": false
+          }
+        ],
+        "target": [
+          "Cetros"
+        ]
+      }
+    },
+    "limit": "1",
+    "required_level": 50,
+    "type_id": "Idol",
+    "type_name": "[Idol|\u00cddolo]"
+  },
   "Metadata/Items/SoulCores/IdolCorrupted1": {
     "categories": {
       "Martial Weapon Wand or Staff": {

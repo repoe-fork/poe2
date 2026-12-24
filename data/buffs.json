@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "Transience",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -23167,7 +23167,7 @@
     "stack_limit": null
   },
   "shrine_gloom": {
-    "description": "You gain a portion of Non-Chaos Damage as extra Chaos Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as Chaos Damage. ",
+    "description": "You [Gain] a portion of Non-Chaos Damage as extra [Chaos] Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as [Chaos] Damage. ",
     "invisible": false,
     "name": "Gloom Shrine",
     "removable": true,
@@ -35909,7 +35909,7 @@
     "stack_limit": null
   },
   "shrine_arakaali": {
-    "description": "You have increased Chaos Damage, gain some Physical and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.",
+    "description": "You have increased Chaos Damage, [Gain] some [Physical] and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.",
     "invisible": false,
     "name": "Arakaali Shrine",
     "removable": true,
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "You are using Incinerate",
+    "description": "Your Incinerate deals more damage and is larger",
     "invisible": false,
     "name": "Incinerate",
     "removable": false,
@@ -43471,7 +43471,7 @@
     "stack_limit": null
   },
   "shrine_fire_2": {
-    "description": "You gain Damage as Fire Damage and Meteors rain down around you.",
+    "description": "You [Gain] Damage as [Fire] Damage and Meteors rain down around you.",
     "invisible": false,
     "name": "Meteoric Shrine",
     "removable": true,
@@ -43518,7 +43518,7 @@
     "stack_limit": null
   },
   "shrine_lightning_2": {
-    "description": "You gain Damage as Lightning Damage and bolts strike the ground around you.",
+    "description": "You [Gain] Damage as [Lightning] Damage and bolts strike the ground around you.",
     "invisible": false,
     "name": "Tempest Shrine",
     "removable": true,
@@ -43565,7 +43565,7 @@
     "stack_limit": null
   },
   "shrine_cold_2": {
-    "description": "You gain Damage as Cold Damage and freezing shards fire around you in a spiral.",
+    "description": "You [Gain] Damage as [Cold] Damage and freezing shards fire around you in a spiral.",
     "invisible": false,
     "name": "Freezing Shrine",
     "removable": true,
@@ -43627,7 +43627,7 @@
     "stack_limit": null
   },
   "shrine_gloom_2": {
-    "description": "You gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.",
+    "description": "You [Gain] Damage as [Chaos] Damage and slain enemies can explode dealing [Chaos] Damage based on their maximum Life.",
     "invisible": false,
     "name": "Gloom Shrine",
     "removable": true,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -56932,7 +56933,7 @@
     "stack_limit": null
   },
   "totem_aura_font_of_anger": {
-    "description": "You are Gaining Damage as [Fire] with [Attack|Attacks].",
+    "description": "You [Gain] Damage as [Fire] with [Attack|Attacks].",
     "invisible": false,
     "name": "Font of Anger",
     "removable": false,
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "The infected swarm hungers for your flesh, dealing [Physical] damage over time.",
+    "description": "The infected swarm hungers for flesh, dealing [Physical] damage over time.",
     "invisible": false,
     "name": "Swarm of Rats",
     "removable": false,
@@ -57855,7 +57856,7 @@
     "stack_limit": null
   },
   "rat_king_goop_ball": {
-    "description": "Each stack causes you to take 10% Increased [Physical] and [Chaos] Damage.",
+    "description": "Each stack causes 10% increased [Physical] and [Chaos] Damage taken.",
     "invisible": false,
     "name": "Acidic Coating",
     "removable": false,
@@ -60479,7 +60480,7 @@
     "stack_limit": null
   },
   "shrine_vampire_corrupted_blood_player": {
-    "description": "You are applying Corrupted Blood to enemies",
+    "description": "You are applying [CorruptedBlood|Corrupted Blood] to enemies",
     "invisible": false,
     "name": "Romira's Detrition Shrine",
     "removable": true,
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60504,7 +60505,7 @@
     "stack_limit": null
   },
   "shrine_vampire_corrupted_blood_monster": {
-    "description": "You are applying Corrupted Blood to enemies",
+    "description": "Applies [CorruptedBlood|Corrupted Blood] to enemies",
     "invisible": false,
     "name": "Romira's Detrition Shrine",
     "removable": true,
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "[Hit|Hits] Inflict [CorruptedBlood|Corrupted Blood] equal to 25% of Damage"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "[ElementalDamage|Elemental Damage] also [Contributes] to [Bleeding|Bleeding] [BuffMagnitude|Magnitude]",
+          "Inflict [Bleeding|Bleeding] on [Hit]",
+          "50% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "33% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "Extra gore",
+          "33% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "20% of [Thorns|Thorns] Damage [LifeLeech|Leeched as Life]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "20% of [Spell] Damage [LifeLeech|Leeched as Life]",
+          "20% of [Thorns|Thorns] Damage [LifeLeech|Leeched as Life]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "20% increased [Attack] and Cast Speed"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61246,7 +61332,7 @@
     "stack_limit": null
   },
   "festering_wounds": {
-    "description": "More [BuffEffect|Effect] of  [Poison] on this target.",
+    "description": "More [BuffEffect|Effect] of [Poison] on this target.",
     "invisible": false,
     "name": "Festering Wounds",
     "removable": false,
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "You [Gain] Damage as Extra [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+    "invisible": false,
+    "name": "Romira's Swarming Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain] 50% of Damage as Extra [Physical] Damage"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "You [Gain] Damage as [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+    "invisible": false,
+    "name": "Romira's Swarming Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain] 30% of Damage as Extra [Physical] Damage"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain] 30% of Damage as Extra [Physical] Damage"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "You are taking [Physical] damage over time.",
+    "invisible": false,
+    "name": "Vampire Bat Swarm",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+    "invisible": false,
+    "name": "Romira's Reaping Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain] 50% of Damage as Extra [Physical] Damage"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+    "invisible": false,
+    "name": "Romira's Reaping Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain] 30% of Damage as Extra [Physical] Damage"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain] 30% of Damage as Extra [Physical] Damage"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "The remaining lifeforce of nearby corpses is extracted and launched at you.",
+    "invisible": false,
+    "name": "Every Last Drop",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "You are being inflicted with [CorruptedBlood|Corrupted Blood]",
+    "invisible": false,
+    "name": "Forced Transfusion",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+    "invisible": false,
+    "name": "Sanguine Surge",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+    "invisible": false,
+    "name": "Sanguine Surge",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "You [LifeLeech|Leech Life] from all damage you deal.",
+    "invisible": false,
+    "name": "Quenchless Thirst",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "You are slower and deal reduced damage.",
+    "invisible": false,
+    "name": "Compulsive Glare",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "25% reduced Action Speed",
+          "90% reduced Damage"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

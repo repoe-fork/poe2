@@ -56028,7 +56028,7 @@
     "trade_stats": [
       {
         "id": "explicit.stat_239702896",
-        "text": "Requires no charge to use",
+        "text": "Requires no charge to use\nCannot be used more than once per second",
         "type": "explicit",
         "option": null
       }
@@ -56049,7 +56049,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Requires no charge to use",
+        "string": "Requires no charge to use\nCannot be used more than once per second",
         "reminder_text": null,
         "is_markup": null
       }
@@ -118577,42 +118577,6 @@
           []
         ],
         "string": "Tuer des Ennemis en rapide succession octroie des bonus de Carnage",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
-    "German": null,
-    "Japanese": null,
-    "Korean": null,
-    "Portuguese": null,
-    "Russian": null,
-    "Spanish": null,
-    "Thai": null,
-    "Traditional Chinese": null
-  },
-  {
-    "English": null,
-    "ids": [
-      "map_beyond_rules"
-    ],
-    "trade_stats": null,
-    "hidden": null,
-    "French": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "Tuer des Ennemis proches les uns des autres peut attirer des monstres d'Ailleurs",
         "reminder_text": null,
         "is_markup": null
       }
@@ -197193,7 +197157,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Non-Instant Skills with Cooldowns have {0} Cooldown Use",
+        "string": "Non-Instant Skills with Cooldowns have {0} Cooldown use",
         "reminder_text": null,
         "is_markup": null
       },
@@ -197211,7 +197175,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Non-Instant Skills with Cooldowns have {0} Cooldown Uses",
+        "string": "Non-Instant Skills with Cooldowns have {0} Cooldown uses",
         "reminder_text": null,
         "is_markup": null
       }
@@ -215565,6 +215529,42 @@
   {
     "English": null,
     "ids": [
+      "ascendancy_infiltrator_damage_+%_final_if_detonated_by_detonator"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Les Aptitudes détonées par des [Detonator|Détonateurs] infligent {0}% Davantage de Dégâts",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "ascendancy_lich_spells_consume_power_charges_for_spell_damage_+%_final"
     ],
     "trade_stats": null,
@@ -215605,6 +215605,62 @@
           ]
         ],
         "string": "Les [Spell|Sorts] qui ne consomment pas déjà de [Charges|Charges de pouvoir] consomment, si possible, une [Charges|Charge de pouvoir] pour avoir {0}% de Perte de Dégâts",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "ascendancy_martial_artist_rage_effect_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% more [Rage] effect",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% less [Rage] effect",
         "reminder_text": null,
         "is_markup": null
       }
@@ -221551,7 +221607,7 @@
         "index_handlers": [
           []
         ],
-        "string": "{0}% increased [Attack] per [Attack] used [Recently], up to a maximum of 12%",
+        "string": "{0}% increased [Attack] Speed per [Attack] used [Recently], up to 12%",
         "reminder_text": null,
         "is_markup": null
       }
@@ -228800,6 +228856,42 @@
   {
     "English": null,
     "ids": [
+      "base_mana_cost_+_with_non_channelling_spells_%_maximum_mana"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Les [Spell|Sorts] non Canalisés ont pour Coût supplémentaire {0}% de votre Mana maximal",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "base_mana_cost_efficiency_+%"
     ],
     "trade_stats": null,
@@ -231445,6 +231537,49 @@
           ]
         ],
         "string": "Nombre de rotations de Piège de lames : {0}",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "bat_idol_drop_blood_ground_while_moving"
+    ],
+    "trade_stats": [
+      {
+        "id": "rune.stat_1931730620",
+        "text": "Drop Blood Ground while moving, dealing 25% of your\nmaximum Life per second as Physical Damage",
+        "type": "augment",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Drop [BloodGround|Blood Ground] while moving, dealing 25% of your\nmaximum Life per second as [Physical] Damage",
         "reminder_text": null,
         "is_markup": null
       }
@@ -241505,7 +241640,7 @@
             "negate"
           ]
         ],
-        "string": "{0}% reduced Damage with [Bone] Skills",
+        "string": "{0}% reduced Damage with [BoneSkill|Bone] Skills",
         "reminder_text": null,
         "is_markup": null
       }
@@ -304562,6 +304697,60 @@
   {
     "English": null,
     "ids": [
+      "empowered_spells_inflict_%_of_damage_as_corrupted_blood_on_hit"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Empowered] [Spell|Spells] are [Corrupting]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Empowered] [Spell|Spells] inflict [CorruptedBlood|Corrupted Blood] on\n[Hit] equal to {0}% of Damage Dealt",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "enable_chakras"
     ],
     "trade_stats": null,
@@ -306086,7 +306275,7 @@
   {
     "English": null,
     "ids": [
-      "enemies_in_presence_are_haunted"
+      "enemies_in_presence_are_haunted_for_x_ms"
     ],
     "trade_stats": null,
     "hidden": null,
@@ -306094,18 +306283,40 @@
       {
         "condition": [
           {
-            "min": 1,
+            "min": 1000,
+            "max": 1000,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "Enemies in your [Presence] are [Haunted] for {0} second",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1001,
             "max": null,
             "negated": null
           }
         ],
         "format": [
-          "ignore"
+          "#"
         ],
         "index_handlers": [
-          []
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
         ],
-        "string": "Enemies in your [Presence] are [Haunted]",
+        "string": "Enemies in your [Presence] are [Haunted] for {0} seconds",
         "reminder_text": null,
         "is_markup": null
       }
@@ -324166,6 +324377,42 @@
   {
     "English": null,
     "ids": [
+      "gain_X_glory_on_reaching_maximum_rage"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Gain a {0} [Glory] on reaching Maximum [Rage]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "gain_X_glory_when_a_shade_is_created"
     ],
     "trade_stats": null,
@@ -336581,6 +336828,49 @@
           []
         ],
         "string": "Vous avez [Executioner|Bourreau]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "has_hulking_form"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3444701933",
+        "text": "Hulking Form",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[HulkingForm|Hulking Form]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -362257,6 +362547,44 @@
   {
     "English": null,
     "ids": [
+      "life_regeneration_per_minute_%_while_sprinting"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "per_minute_to_per_second"
+          ]
+        ],
+        "string": "Regenerate {0}% of maximum Life per second while Sprinting",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "life_regeneration_per_minute_per_1%_uncapped_fire_damage_resistance"
     ],
     "trade_stats": null,
@@ -377104,6 +377432,42 @@
   {
     "English": null,
     "ids": [
+      "local_num_freeze_consumptions_is_1"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Freeze] you inflict with this Weapon can only be [Consume|Consumed] 1 time before being removed",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "local_physical_damage_roll_always_min_or_max"
     ],
     "trade_stats": null,
@@ -377434,42 +377798,6 @@
           []
         ],
         "string": "Les [Hit|Touches] ont {0}% de chances de réinitialiser la Durée du [Bleeding|Saignement]",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
-    "German": null,
-    "Japanese": null,
-    "Korean": null,
-    "Portuguese": null,
-    "Russian": null,
-    "Spanish": null,
-    "Thai": null,
-    "Traditional Chinese": null
-  },
-  {
-    "English": null,
-    "ids": [
-      "local_repeatable_attacks_repeat_chance_%"
-    ],
-    "trade_stats": null,
-    "hidden": null,
-    "French": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[DNT-UNUSED] {0}% chance for [Repeat|Repeatable] [Attack|Attacks] to [Repeat]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -378079,7 +378407,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Impales] {0} time on [Hit] with [Slam|Slam] Skills",
+        "string": "[Impale|Impales] {0} time on [Hit] with [Slam|Slam] Skills",
         "reminder_text": null,
         "is_markup": null
       },
@@ -378097,7 +378425,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Impales] {0} times on [Hit] with [Slam|Slam] Skills",
+        "string": "[Impale|Impales] {0} times on [Hit] with [Slam|Slam] Skills",
         "reminder_text": null,
         "is_markup": null
       }
@@ -378390,6 +378718,49 @@
           ]
         ],
         "string": "Les Suffixes ont {0}% de Réduction d'Effet",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "local_tablet_cannot_be_applied_to_hunting_grounds"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3674114622",
+        "text": "Cannot be applied to Hunting Grounds",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Cannot be applied to Hunting Grounds",
         "reminder_text": null,
         "is_markup": null
       }
@@ -391513,6 +391884,96 @@
   {
     "English": null,
     "ids": [
+      "map_azmeri_spirit_spawn_x_vampiric_spirits"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains a [VampiricAzmeriSpirit|Bloodbound Feeder]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} [VampiricAzmeriSpirit|Bloodbound Feeders]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_azmeri_spirit_vampiric_spirits_enabled"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "All [ExtraContent|Extra Content] in Map has a chance to be infuenced by the Sanguar",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_bestiary_monster_damage_+%_final"
     ],
     "trade_stats": null,
@@ -391855,6 +392316,42 @@
           []
         ],
         "string": "Les Portails d'Ailleurs génèrent un Démon d'Ailleurs supplémentaire",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_beyond_rules"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Blood from slain Enemies in Map merge to summon the Sanguar",
         "reminder_text": null,
         "is_markup": null
       }
@@ -399003,6 +399500,49 @@
   {
     "English": null,
     "ids": [
+      "map_essence_monsters_are_vampiric_chance_%"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1987995822",
+        "text": "Essence Monsters in Map are Bloodbound",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Essence] Monsters in Map are Bloodbound",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_essence_monsters_have_additional_essences"
     ],
     "trade_stats": null,
@@ -405585,6 +406125,322 @@
   {
     "English": null,
     "ids": [
+      "map_monster_additional_standalone_boss-chimerawetlands"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2771409108",
+        "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-crowbell"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains The Black Crow and many packs of bramble beasts",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-greatwhiteone"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains The Sandstrider and many packs aquatic mutations",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-mudburrowerhead"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_286272493",
+        "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-mutantbird2"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-quadrilla"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1269385073",
+        "text": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-rathbreaker"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Caedron, the Hyena Lord and many packs of lesser beasts",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-shakari"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3289135505",
+        "text": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_monster_and_player_onslaught_effect_+%"
     ],
     "trade_stats": null,
@@ -410205,6 +411061,67 @@
           ]
         ],
         "string": "La Zone contient un [StoneSummoningCircle|Cercle d'invocation]\nLa Zone contient {0} Runes de réactivation",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_num_extra_vampire_shrines"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_900830418",
+        "text": "Contains an additional Shrine to Romira",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Contains an additional [Shrine|Shrine] to Romira",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Contains {0} additional [Shrine|Shrines] to Romira",
         "reminder_text": null,
         "is_markup": null
       }
@@ -417315,6 +418232,60 @@
   {
     "English": null,
     "ids": [
+      "map_rogue_exile_spawn_x_vampiric_exiles"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional Bloodbound [RogueExile|Rogue Exile]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional Bloodbound [RogueExile|Rogue Exiles]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_rogue_exiles_are_doubled"
     ],
     "trade_stats": null,
@@ -418401,6 +419372,42 @@
   {
     "English": null,
     "ids": [
+      "map_stone_circle_are_vampiric_chance_%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[StoneSummoningCircle|Summoning Circles] are bent to the will of Romira",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_stone_circle_chance_+%"
     ],
     "trade_stats": null,
@@ -418497,6 +419504,42 @@
           ]
         ],
         "string": "Les Effets des Tempêtes ont {0}% de Réduction de la Zone d'effet",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_strongbox_are_vampiric_chance_%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Strongbox|Strongboxes] in Map summon Bloodbound [Rarity|Rare] monsters",
         "reminder_text": null,
         "is_markup": null
       }
@@ -424659,6 +425702,42 @@
           []
         ],
         "string": "{0}% Davantage de Vie des Monstres",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_wildwood_is_vampiric"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains The Crimson Wildwood",
         "reminder_text": null,
         "is_markup": null
       }
@@ -433191,6 +434270,44 @@
   {
     "English": null,
     "ids": [
+      "minion_base_life_leech_from_physical_attack_damage_permyriad"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_one_hundred"
+          ]
+        ],
+        "string": "Minions [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "minion_base_maximum_cold_damage_resistance_%"
     ],
     "trade_stats": null,
@@ -435469,6 +436586,42 @@
           []
         ],
         "string": "La Vie des Créatures est Augmentée par leur Résistance au feu excédentaire",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "minion_life_leeched_from_hits_also_leeches_x%_to_parent"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Minions [LifeLeech|Leeching] Life from their [Hit|Hits] also causes\nyou to [LifeLeech|Leech] {0}% of that much Life",
         "reminder_text": null,
         "is_markup": null
       }
@@ -443592,6 +444745,42 @@
   {
     "English": null,
     "ids": [
+      "non_skill_base_all_damage_%_to_gain_as_fire_with_non_channelling_spells_per_100_current_mana"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Les [Spell|Sorts] non Canalisés [Gain|Rajoutent] {0}% de leurs Dégâts sous forme de Dégâts de [Fire|Feu] par tranche de 100 de votre Mana actuel",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "non_travel_attack_skill_repeat_count"
     ],
     "trade_stats": null,
@@ -449332,7 +450521,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Vos Dégâts ont {0}% de [Penetration|Pénétration] {0}% des [Resistances|Résistances] [ElementalDamage|Élémentaires] des Ennemis tant que vous êtes [Shapeshift|Métamorphosé]",
+        "string": "Vos Dégâts ont de [Penetration|Pénétration] {0}% des [Resistances|Résistances] [ElementalDamage|Élémentaires] des Ennemis tant que vous êtes [Shapeshift|Métamorphosé]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -494164,7 +495353,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Ajoute [ContainsIncursion|Balises vaal] à une Carte \n{0} utilisation restante",
+        "string": "Ajoute des [ContainsIncursion|Balises vaal] à une Carte \n{0} utilisation restante",
         "reminder_text": null,
         "is_markup": null
       },
@@ -494182,7 +495371,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Ajoute [ContainsIncursion|Balises vaal] à une Carte \n{0} utilisations restantes",
+        "string": "Ajoute des [ContainsIncursion|Balises vaal] à une Carte \n{0} utilisations restantes",
         "reminder_text": null,
         "is_markup": null
       }
@@ -494491,6 +495680,62 @@
           []
         ],
         "string": "Pluie toxique Rajoute {0}% de ses Dégâts Physiques sous forme de Dégâts de Chaos",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "trap_arming_duration_+%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "{0}% reduced [Trap] [DetonationTime|Detonation Time]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [Trap] [DetonationTime|Detonation Time]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -498244,7 +499489,7 @@
             "specific_skill"
           ]
         ],
-        "string": "+{0} au Niveau de toutes les Aptitudes de {1}",
+        "string": "+{0} au Niveau de toutes les Aptitudes « {1} »",
         "reminder_text": null,
         "is_markup": null
       },
@@ -506099,7 +507344,14 @@
     "ids": [
       "wolf_and_ice_fragment_non_skill_base_all_damage_%_to_convert_to_lightning"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_4158776678",
+        "text": "#% of Damage with Werewolf and Ice Fragment Skills Converted to Lightning Damage",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": [
       {

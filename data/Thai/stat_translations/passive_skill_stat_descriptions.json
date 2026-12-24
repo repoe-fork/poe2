@@ -2503,7 +2503,7 @@
         "index_handlers": [
           []
         ],
-        "string": "สามารถอัพพาสซีฟที่ไม่ใช่คีย์สโตนใน รัศมีกลาง ของพาสซีฟคีย์สโตนที่อัพได้ โดยไม่ต้องเชื่อมต่อกับตารางของคุณ",
+        "string": "สามารถอัพพาสซีฟที่ไม่ใช่คีย์สโตนใน รัศมีใหญ่มาก ของพาสซีฟคีย์สโตนที่อัพได้ โดยไม่ต้องเชื่อมต่อกับตารางของคุณ",
         "reminder_text": null,
         "is_markup": null
       }
@@ -3427,7 +3427,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within its radius",
+        "string": "สื่อนำพลังแห่งทะเลพายุ [Trigger|ทริกเกอร์] สายฟ้าโค้งไบรน์ร็อทเช่นกัน เมื่อคุณใช้การ[Strike|ฟาด]ในรัศมีของมัน",
         "reminder_text": null,
         "is_markup": null
       }
@@ -5329,7 +5329,7 @@
         "index_handlers": [
           []
         ],
-        "string": "คุณมีสถานะ [Onslaught|เร่งราวี] ขณะที่มีสถานะ [Satiated|อิ่มเอิบ] เต็ม",
+        "string": "คุณมีสถานะ [Onslaught|เร่งราวี] ขณะที่มีสถานะ [Satiated|อิ่มหนำ] เต็ม",
         "reminder_text": null,
         "is_markup": null
       }
@@ -5365,7 +5365,7 @@
         "index_handlers": [
           []
         ],
-        "string": "ได้รับสถานะ [Satiated|อิ่มเอิบ] 1 ระดับต่อวินาที ขณะที่ยืนอยู่บน [BloodGround|พื้นโลหิต]",
+        "string": "ได้รับสถานะ [Satiated|อิ่มหนำ] 1 ระดับต่อวินาที ขณะที่ยืนอยู่บน [BloodGround|พื้นโลหิต]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -5385,7 +5385,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "ได้รับสถานะ [Satiated|อิ่มเอิบ] 1 ระดับทุก {0} วินาที ขณะที่ยืนอยู่บน [BloodGround|พื้นโลหิต]",
+        "string": "ได้รับสถานะ [Satiated|อิ่มหนำ] 1 ระดับทุก {0} วินาที ขณะที่ยืนอยู่บน [BloodGround|พื้นโลหิต]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -6053,7 +6053,7 @@
         "index_handlers": [
           []
         ],
-        "string": "สถานะ[Bleeding|เลือดไหล]ที่คุณสร้างจะ [Aggravate|เลือดไหลรุนแรง]\nระยะเวลาพื้นฐานของสถานะ [Bleeding|เลือดไหล] กลายเป็น 1 วินาที\nเพิ่ม[BuffMagnitude|จำนวนค่า]ของสถานะ [Bleeding|เลือดไหล] ที่คุณสร้าง อีก 50%",
+        "string": "สถานะ [Bleeding|เลือดไหล] ที่คุณสร้างจะ [Aggravate|เลือดไหลรุนแรง]\nระยะเวลาพื้นฐานของสถานะ [Bleeding|เลือดไหล] กลายเป็น 1 วินาที\nเพิ่ม[BuffMagnitude|จำนวนค่า]ของสถานะ [Bleeding|เลือดไหล] ที่คุณสร้าง อีก 50%",
         "reminder_text": null,
         "is_markup": null
       }
@@ -9023,6 +9023,42 @@
   {
     "English": null,
     "ids": [
+      "trap_critical_strike_multiplier_+"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "เพิ่ม[CriticalDamageBonus|โบนัสความเสียหายคริติคอล]ด้วย [Trap|กับดัก] {0}%",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "unravelling_cycling_buff_every_x_ms"
     ],
     "trade_stats": null,
@@ -9565,7 +9601,7 @@
           [],
           []
         ],
-        "string": "• สกิลที่เลือก มี[Efficiency|ประสิทธิภาพ]การใช้งาน[Ward|วอร์ดอักขระ] เพิ่มขึ้น {0}% และไม่มีค่าสำรอง",
+        "string": "• สกิลที่เลือก มี[Efficiency|ประสิทธิภาพ]การใช้งาน[Ward|วอร์ดอักขระ] เพิ่มขึ้น {0}% และไม่มีค่าสำรองพื้นฐาน",
         "reminder_text": null,
         "is_markup": null
       }

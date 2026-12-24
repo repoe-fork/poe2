@@ -687,6 +687,60 @@
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
+  "Metadata/Items/SoulCores/IdolBat": {
+    "categories": {
+      "Boots": {
+        "bonded_stat_text": [
+          "Regeneriert 2% des maximalen Lebens pro Sekunde w\u00e4hrend des Sprintens"
+        ],
+        "bonded_stats": [
+          {
+            "id": "life_regeneration_per_minute_%_while_sprinting",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Hinterlasst [BloodGround|blutigen Boden] w\u00e4hrend in Bewegung, der 25% Eures\nmaximalen Lebens pro Sekunde als [Physical|physischen] Schaden verursacht"
+        ],
+        "stats": [
+          {
+            "id": "bat_idol_drop_blood_ground_while_moving",
+            "local": false
+          }
+        ],
+        "target": [
+          "Stiefel"
+        ]
+      },
+      "Sceptre": {
+        "bonded_stat_text": [
+          "Wenn Kreaturen durch ihre [Hit|Treffer] Leben [LifeLeech|rauben],\n[LifeLeech|raubt] Ihr auch 25% dieser Menge an Leben"
+        ],
+        "bonded_stats": [
+          {
+            "id": "minion_life_leeched_from_hits_also_leeches_x%_to_parent",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Kreaturen [LifeLeech|rauben] 8% des [Physical|physischen] [Attack|Angriffs]schadens als Leben"
+        ],
+        "stats": [
+          {
+            "id": "minion_base_life_leech_from_physical_attack_damage_permyriad",
+            "local": false
+          }
+        ],
+        "target": [
+          "Zepter"
+        ]
+      }
+    },
+    "limit": "1",
+    "required_level": 50,
+    "type_id": "Idol",
+    "type_name": "[Idol|G\u00f6tze]"
+  },
   "Metadata/Items/SoulCores/IdolCorrupted1": {
     "categories": {
       "Martial Weapon Wand or Staff": {

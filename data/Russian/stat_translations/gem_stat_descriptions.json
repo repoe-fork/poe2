@@ -11470,7 +11470,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения получают [MedvedsFelling|Неистовство Медведя], если вы способны израсходовать {0}% от максимума здоровья за каждые 5 [Rage|свирепости]",
+        "string": "Усиленные умения получают [MedvedsFelling|Неистовство Медведя], если способны израсходовать {0}% от максимума здоровья за каждые 5 [Rage|свирепости]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -12058,7 +12058,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "Supported Skills [Consume] a [Charges|Frenzy Charge] if able to cause [BuriedBlade|Buried Blades] they [Trigger] to create [ChilledGround|Chilled Ground]",
+        "string": "Усиленные умения [Consume|поглощают] [Charges|заряд ярости], если это возможно, и заставляет [Trigger|сработавшие] от них [BuriedBlade|вкопанные клинки] создавать [ChilledGround|замерзшую землю]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -12990,7 +12990,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения [Strike|ударов] с {0}% шансом могуть даровать дополнительное [Combo|комбо] при нанесении [Hit|удара]",
+        "string": "Усиленные умения [Strike|ударов] с {0}% шансом могут даровать дополнительное [Combo|комбо] при нанесении [Hit|удара]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -15743,6 +15743,60 @@
   {
     "English": null,
     "ids": [
+      "base_added_cooldown_count"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": [
+      {
+        "condition": [
+          {
+            "min": -1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0} к количеству зарядов усиленных умений",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0} к количеству зарядов усиленных умений",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "base_all_ailment_duration_+%"
     ],
     "trade_stats": null,
@@ -16173,7 +16227,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Projectile|Projectiles] from Supported Skills have {0}% [Surpassing] chance to [Pierce] a target",
+        "string": "[Projectile|Снаряды] от усиленных умений с {0}% [Surpassing|превосходящим] шансом могут [Pierce|пронзить] врага",
         "reminder_text": null,
         "is_markup": null
       }
@@ -22852,7 +22906,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Skills [Consume] [ArmourBreak|Fully Broken Armour] on [Hit] to [Trigger] Implosion",
+        "string": "Усиленные умения [Consume|поглощают] [ArmourBreak|полностью разрушенную броню] при нанесении [Hit|удара] и [Trigger|вызывают срабатывание] имплозии",
         "reminder_text": null,
         "is_markup": null
       }
@@ -26600,7 +26654,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]",
+        "string": "[Empowered|Улучшенные] [Hit|Удары] усиленными умениями с {0}% шансом учитывают значение [Resistances|сопротивления] [ElementalDamage|стихиям] врага как противоположное",
         "reminder_text": null,
         "is_markup": null
       },
@@ -26618,7 +26672,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]",
+        "string": "[Empowered|Улучшенные] [Hit|Удары] усиленными умениями учитывают значение [Resistances|сопротивления] [ElementalDamage|стихиям] врага как противоположное",
         "reminder_text": null,
         "is_markup": null
       }
@@ -30955,7 +31009,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[IceCrystals|Ice Crystals] created by Supported Skills [Impale] on [Hit]",
+        "string": "Созданные усиленными умениями [IceCrystals|ледяные кристаллы] накладывают [Impale|Прокол] при нанесении [Hit|удара]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -30973,7 +31027,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[IceCrystals|Ice Crystals] created by Supported Skills [Impale] {0} times on [Hit]",
+        "string": "Созданные усиленными умениями [IceCrystals|ледяные кристаллы] накладывают [Impale|Прокол] {0} раз(-а) при нанесении [Hit|удара]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -44519,7 +44573,7 @@
             "divide_by_ten_1dp_if_required"
           ]
         ],
-        "string": "You and [Allies] deal {0}% more [Melee] damage with [Melee] [MartialWeapon|Weapons] per Supported [BuriedBlade|Buried Blade] within {1} metre, up to a maximum of 5 Blades",
+        "string": "Вы и [Allies|союзники] наносите на {0}% больше урона в [Melee|ближнем бою] [MartialWeapon|оружием] [Melee|ближнего боя] за каждый усиленный [BuriedBlade|вкопанный клинок] в радиусе {1} м, вплоть до 5 клинков",
         "reminder_text": null,
         "is_markup": null
       },
@@ -44546,7 +44600,7 @@
             "divide_by_ten_1dp_if_required"
           ]
         ],
-        "string": "You and [Allies] deal {0}% more [Melee] damage with [Melee] [MartialWeapon|Weapons] per Supported [BuriedBlade|Buried Blade] within {1} metres, up to a maximum of 5 Blades",
+        "string": "Вы и [Allies|союзники] наносите на {0}% больше урона в [Melee|ближнем бою] [MartialWeapon|оружием] [Melee|ближнего боя] за каждый усиленный [BuriedBlade|вкопанный клинок] в радиусе {1} м, вплоть до 5 клинков",
         "reminder_text": null,
         "is_markup": null
       }
@@ -45106,7 +45160,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Skills deal {0}% more Damage for each previous [Trap] [Trigger|Triggered] when leaving [Stealth]",
+        "string": "Усиленные умения наносят на {0}% больше урона за каждую предыдущую [Trigger|сработавшую] [Trap|ловушку] при выходе из состояния [Stealth|скрытности]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -45126,7 +45180,7 @@
             "negate"
           ]
         ],
-        "string": "Supported Skills deal {0}% less Damage for each previous [Trap] [Trigger|Triggered] when leaving [Stealth]",
+        "string": "Усиленные умения наносят на {0}% меньше урона за каждую предыдущую [Trigger|сработавшую] [Trap|ловушку] при выходе из состояния [Stealth|скрытности]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -46355,7 +46409,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Skills deal {0}% more [Cold] damage while you have a [Cold] [ElementalInfusion|Infusion]",
+        "string": "Усиленные умения наносят на {0}% больше урона от [Cold|холода], пока у вас есть [ElementalInfusion|Насыщение] [Cold|холодом]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -46375,7 +46429,7 @@
             "negate"
           ]
         ],
-        "string": "Supported Skills deal {0}% less [Cold] damage while you have a [Cold] [ElementalInfusion|Infusion]",
+        "string": "Усиленные умения наносят на {0}% меньше урона от [Cold|холода], пока у вас есть [ElementalInfusion|Насыщение] [Cold|холодом]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -47962,7 +48016,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% больше урона за каждый болт, который был перезаряжен этим умением за последние 4 секунд",
+        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% больше урона за каждый болт,\nкоторый был [Reload|перезаряжен] этим умением за последние 4 секунды",
         "reminder_text": null,
         "is_markup": null
       },
@@ -47982,7 +48036,7 @@
             "negate"
           ]
         ],
-        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% меньше урона за каждый болт, который был перезаряжен этим умением за последние 4 секунд",
+        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% меньше урона за каждый болт,\nкоторый был [Reload|перезаряжен] этим умением за последние 4 секунды",
         "reminder_text": null,
         "is_markup": null
       }
@@ -48018,7 +48072,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% больше урона за каждый болт, который был перезаряжен этим умением за последние 6 секунд",
+        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% больше урона за каждый болт,\nкоторый был [Reload|перезаряжен] этим умением за последние 6 секунд",
         "reminder_text": null,
         "is_markup": null
       },
@@ -48038,7 +48092,7 @@
             "negate"
           ]
         ],
-        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% меньше урона за каждый болт, который был перезаряжен этим умением за последние 6 секунд",
+        "string": "Усиленные умения [Crossbow|самострелов] наносят на {0}% меньше урона за каждый болт,\nкоторый был [Reload|перезаряжен] этим умением за последние 6 секунд",
         "reminder_text": null,
         "is_markup": null
       }
@@ -48074,7 +48128,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения [Crossbow|самострела] наносят на {0}% больше урона\nза каждый болт, перезаряженный этим умение за последние 8 секунд",
+        "string": "Усиленные умения [Crossbow|самострела] наносят на {0}% больше урона\nза каждый болт, [Reload|перезаряженный] этим умением за последние 8 секунд",
         "reminder_text": null,
         "is_markup": null
       },
@@ -48094,7 +48148,7 @@
             "negate"
           ]
         ],
-        "string": "Усиленные умения [Crossbow|самострела] наносят на {0}% меньше урона\nза каждый болт, перезаряженный этим умение за последние 8 секунд",
+        "string": "Усиленные умения [Crossbow|самострела] наносят на {0}% меньше урона\nза каждый болт, [Reload|перезаряженный] этим умением за последние 8 секунд",
         "reminder_text": null,
         "is_markup": null
       }
@@ -48500,7 +48554,7 @@
             "divide_by_ten_1dp_if_required"
           ]
         ],
-        "string": "Supported Skills consume {0} [Corpse|Corpses] within {1} metres when entering [Stealth]",
+        "string": "Усиленные умения поглощают {0} [Corpse|трупа(-ов)] в радиусе {1} мпри переходе в состояние [Stealth|скрытности]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -48544,7 +48598,7 @@
           [],
           []
         ],
-        "string": "Supported Skills recover {0}% of maximum Life per [Corpse] consumed\nSupported Skills recover {1}% of maximum Mana per [Corpse] consumed",
+        "string": "Усиленные умения восстанавливают {0}% от максимума здоровья за каждый поглощенный [Corpse|труп]\nУсиленные умения восстанавливают {1}% от максимума маны за каждый поглощенный [Corpse|труп]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -49808,7 +49862,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Enemies [Electrocute|Electrocuted] by Supported Skills [Trigger] Voltaic Fulmination on death",
+        "string": "Усиленные умения [Trigger|вызывают срабатывание] Бушующего грома при смерти [Electrocute|наэлектризованных] врагов",
         "reminder_text": null,
         "is_markup": null
       }
@@ -49956,7 +50010,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения наносят на {0}% больше урона от [ElementalDamage|стихий] за каждое\nиспользованное умение различных [ElementalDamage|типов стихий] за последние 8 секунд",
+        "string": "Усиленные умения наносят на {0}% больше урона от [ElementalDamage|стихий] за каждое\nза каждый отличный [ElementalDamage|тип стихий] использованных за последние 8 секунд умений",
         "reminder_text": null,
         "is_markup": null
       },
@@ -49976,7 +50030,7 @@
             "negate"
           ]
         ],
-        "string": "Усиленные умения наносят на {0}% меньше урона от [ElementalDamage|стихий] за каждое\nиспользованное умение различных [ElementalDamage|типов стихий] за последние 8 секунд",
+        "string": "Усиленные умения наносят на {0}% меньше урона от [ElementalDamage|стихий] за каждое\nза каждый отличный [ElementalDamage|тип стихий] использованных за последние 8 секунд умений",
         "reminder_text": null,
         "is_markup": null
       }
@@ -50012,7 +50066,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Усиленные умения наносят на {0}% больше урона от [ElementalDamage|стихий]\nза каждое [Recently|недавно] использованное умение различных [ElementalDamage|типов стихий]",
+        "string": "Усиленные умения наносят на {0}% больше урона от [ElementalDamage|стихий]\nза каждый отличный [ElementalDamage|тип стихий] использованных [Recently|недавно] умений",
         "reminder_text": null,
         "is_markup": null
       },
@@ -50032,7 +50086,7 @@
             "negate"
           ]
         ],
-        "string": "Усиленные умения наносят на {0}% меньше урона от [ElementalDamage|стихий]\nза каждое [Recently|недавно] использованное умение различных [ElementalDamage|типов стихий]",
+        "string": "Усиленные умения наносят на {0}% меньше урона от [ElementalDamage|стихий]\nза каждый отличный [ElementalDamage|тип стихий] использованных [Recently|недавно] умений",
         "reminder_text": null,
         "is_markup": null
       }
@@ -51140,7 +51194,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Skills deal {0}% more [Fire] damage while you have a [Fire] [ElementalInfusion|Infusion]",
+        "string": "Усиленные умения наносят на {0}% больше урона от [Fire|огня], пока у вас есть [ElementalInfusion|Насыщение] [Fire|огнем]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -51160,7 +51214,7 @@
             "negate"
           ]
         ],
-        "string": "Supported Skills deal {0}% less [Fire] damage while you have a [Fire] [ElementalInfusion|Infusion]",
+        "string": "Усиленные умения наносят на {0}% меньше урона от [Fire|огня], пока у вас есть [ElementalInfusion|Насыщение] [Fire|огнем]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -53302,7 +53356,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Skills grant Ice Bite [Buff] when [Freeze|Freezing] a target\nIce Bite grants {0}% of Damage [Gain|Gained] as Extra [Cold] Damage",
+        "string": "Усиленные умения даруют [Buff|положительный эффект] Укус льда при [Freeze|заморозке] цели\nУкус льда дарует {0}% от [Gain|наносимого] урона в виде дополнительного урона от [Cold|холода]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -53338,7 +53392,7 @@
         "index_handlers": [
           []
         ],
-        "string": "{0}% more Ice Bite duration when [Freeze|Freezing] a [Rarity|Unique] target",
+        "string": "На {0}% больше длительности Укуса льда при [Freeze|заморозке] [Rarity|уникальной] цели",
         "reminder_text": null,
         "is_markup": null
       }
@@ -53376,7 +53430,7 @@
             "milliseconds_to_seconds"
           ]
         ],
-        "string": "Ice Bite duration is {0} second",
+        "string": "Длительность Укуса льда - {0} секунда",
         "reminder_text": null,
         "is_markup": null
       },
@@ -53396,7 +53450,7 @@
             "milliseconds_to_seconds"
           ]
         ],
-        "string": "Ice Bite duration is {0} seconds",
+        "string": "Длительность Укуса льда - {0} секунд(-ы)",
         "reminder_text": null,
         "is_markup": null
       }
@@ -55161,7 +55215,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Skills deal {0}% more [Lightning] damage while you have a [Lightning] [ElementalInfusion|Infusion]",
+        "string": "Усиленные умения наносят на {0}% больше урона от [Lightning|молнии], пока у вас есть [ElementalInfusion|Насыщение] [Lightning|молнией]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -55181,7 +55235,7 @@
             "negate"
           ]
         ],
-        "string": "Supported Skills deal {0}% less ]Lightning] damage ehile you have a [Lightning] [ElementalInfusion|Infusion]",
+        "string": "Усиленные умения наносят на {0}% меньше урона от [Lightning|молнии], пока у вас есть [ElementalInfusion|Насыщение] [Lightning|молнией]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -61387,6 +61441,98 @@
   {
     "English": null,
     "ids": [
+      "support_scattered_fragments_projectile_speed_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "На {0}% больше скорости [Projectile|снаряда] усиленных умений",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "На {0}% меньше скорости [Projectile|снаряда] усиленных умений",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_variation_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Каждый выпущенный усиленными умениями [Fragment|фрагмент] имеет\nслучайную скорость [Projectile|снаряда] и значение угла",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "support_scattershot_skill_speed_+%_final"
     ],
     "trade_stats": null,
@@ -64921,7 +65067,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "Targets grant [ForgedInFlame|Forged in Flame] when [HeavyStun|Heavily Stunned] by Supported Skills, or when [Hit] by [Strike|Strikes] while [HeavyStun|Heavily Stunned] by Supported Skills\nEach Targets can grant [ForgedInFlame|Forged in Flame] this way no more than once per different [Strike] every {0} seconds",
+        "string": "Цели даруют заряд [ForgedInFlame|Закаленого в пламени] при получении [HeavyStun|сильного оглушения] усиленными умениями, или при получении [Hit|удара] умениями [Strike|ударов] при получении [HeavyStun|сильного оглушения] усиленными умениями\nКаждая цель может даровать заряд [ForgedInFlame|Закаленого в пламени] таким образом не чаще одного раза за каждое умение [Strike|удара] каждые {0} секунд(-ы)",
         "reminder_text": null,
         "is_markup": null
       }
@@ -64957,7 +65103,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Rarity|Normal] and [Rarity|Magic] targets grant {0} [ForgedInFlame|Forged in Flame]",
+        "string": "[Rarity|Обычные] и [Rarity|волшебные] цели даруют {0} [ForgedInFlame|Ковки в пламени]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -64993,7 +65139,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Rarity|Rare] targets grant {0} [ForgedInFlame|Forged in Flame]",
+        "string": "[Rarity|Редкие] цели даруют {0} [ForgedInFlame|Ковки в пламени]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -65029,7 +65175,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Rarity|Unique] targets grant {0} [ForgedInFlame|Forged in Flame]",
+        "string": "[Rarity|Уникальные] цели даруют {0} [ForgedInFlame|Ковки в пламени]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -65602,7 +65748,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Враги в радиусе усиленных [Banner|знамен] {0}% [Exposure|восприимчивости к стихиям] за 1000 [Armour|брони] у игрока, вплоть до 50%",
+        "string": "Враги в радиусе размещенных вами усиленных [Banner|знамен] имеют {0}% [Exposure|восприимчивости к стихиям] за 1000 [Armour|брони] у игрока, вплоть до 50%",
         "reminder_text": null,
         "is_markup": null
       }
@@ -66058,6 +66204,62 @@
   {
     "English": null,
     "ids": [
+      "support_toxic_residue_poison_effect_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Projectile|Снаряды], прошедшие через созданные усиленными умениями облака газа, [Poison|отравляют] при нанесении [Hit|удара] с на {0}% большей [BuffMagnitude|силой]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[Projectile|Снаряды], прошедшие через созданные усиленными умениями облака газа, [Poison|отравляют] при нанесении [Hit|удара] с на {0}% меньшей [BuffMagnitude|силой]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "support_trap_hit_damage_+%_final"
     ],
     "trade_stats": null,
@@ -66220,7 +66422,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "Supported Skills have {0}% chance to [Trigger] Buried Blade on [Hit], no more than once every second",
+        "string": "Усиленные умения с {0}% шансом могут [Trigger|активировать] вкопанный клинок при нанесении [Hit|удара], но не чаще одного удара в секунду",
         "reminder_text": null,
         "is_markup": null
       },
@@ -66247,7 +66449,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "Supported Skills have {0}% chance to [Trigger] Buried Blade on [Hit], no more than once every {1} seconds",
+        "string": "Усиленные умения с {0}% шансом могут [Trigger|активировать] вкопанный клинок при нанесении [Hit|удара], но не чаще одного удара каждые {1} секунд(-ы)",
         "reminder_text": null,
         "is_markup": null
       },
@@ -66274,7 +66476,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "Supported Skills [Trigger] Buried Blade on [Hit], no more than once every second",
+        "string": "Усиленные умения активируют [Trigger|вкопанный клинок] при нанесении [Hit|удара], но не чаще одного удара в секунду",
         "reminder_text": null,
         "is_markup": null
       },
@@ -66301,7 +66503,7 @@
             "milliseconds_to_seconds_2dp_if_required"
           ]
         ],
-        "string": "Supported Skills [Trigger] Buried Blade on [Hit], no more than once every {1} seconds",
+        "string": "Усиленные умения активируют [Trigger|вкопанный клинок] при нанесении [Hit|удара], но не чаще одного удара каждые {1} секунд(-ы)",
         "reminder_text": null,
         "is_markup": null
       }

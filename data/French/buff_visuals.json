@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+          "name": "Transience"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "Vous utilisez Incinération",
+          "description": "Votre Incinération inflige davantage de dégâts et couvre une zone plus grande",
           "name": "Incinération"
         }
       ]
@@ -22001,7 +22009,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "[Debuff] inflicts [Chaos] damage over time. ",
-          "name": "Wasting Torment"
+          "name": "Tourment débilitant"
         }
       ]
     },
@@ -33513,7 +33521,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Carnage "
+          "name": "Série d'éliminations"
         }
       ]
     },
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -51443,7 +51475,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Movement speed [Slow|Slowed] by each attached Viper.",
-          "name": "Cloud of Vipers"
+          "name": "Nuage de vipères"
         }
       ]
     },
@@ -56395,7 +56427,7 @@
           "buff_category": null,
           "item": null,
           "description": "Vous puisez des [Charges|Charges] de pouvoir dans la Terre.",
-          "name": "Lignes telluriques de puissance"
+          "name": "Lignes telluriques de pouvoir"
         }
       ]
     },
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Vous subissez des Dégâts de [Lightning|Foudre] sur la durée tant que vous vous trouvez dans le Rayon.",
+          "description": "Vous subissez des Dégâts de [Fire|Feu] sur la durée tant que vous vous trouvez dans le Rayon.",
           "name": "Chair électrisée"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "La nuée infectée se repaît de votre chair, infligeant des dégâts [Physical|Physiques] sur la durée.",
+          "description": "La nuée infectée a faim de chair, infligeant des dégâts [Physical|Physiques] sur la durée.",
           "name": "Nuée de Rats"
         }
       ]
@@ -59454,7 +59486,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Chaque cumul Augmente de 10% les Dégâts [Physical|Physiques] et de [Chaos|Chaos] que vous subissez.",
+          "description": "Chaque cumul Augmente de 10% les Dégâts [Physical|Physiques] et de [Chaos|Chaos] subis.",
           "name": "Acidic Coating"
         }
       ]
@@ -60882,7 +60914,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Grants [ForgedInFlame|Forged in Flame] when target is [Hit] by a [Strike].",
-          "name": "Stunforged"
+          "name": "Forgé par l'étourdissement"
         }
       ]
     },
@@ -60993,7 +61025,7 @@
           "buff_category": null,
           "item": null,
           "description": "The Durability of your Tempest.",
-          "name": "Tempest of the Snowy Peaks"
+          "name": "Tempête des cimes enneigées"
         }
       ]
     },
@@ -61224,28 +61256,12 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "You are applying Corrupted Blood to enemies",
-          "name": "Romira's Detrition Shrine"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "You are applying Corrupted Blood to enemies",
-          "name": "Romira's Detrition Shrine"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
           "item": null,
           "description": "You have a chance to [EatenSoul|Eat Souls] of monsters you kill.",
-          "name": "Romira's Soul Shrine"
+          "name": "Autel de l'Âme de Romira"
         }
       ]
     },
@@ -61264,7 +61280,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "Enemies you kill attract the Sanguar.",
-          "name": "Romira's Servitude Shrine"
+          "name": "Autel de la Servitude de Romira"
         },
         {
           "id": "shrine_vampire_beyond_monster",
@@ -61272,7 +61288,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "Enemies you kill attract the Sanguar.",
-          "name": "Romira's Servitude Shrine"
+          "name": "Autel de la Servitude de Romira"
         }
       ]
     },
@@ -61291,7 +61307,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "All damage you deal inflicts [Bleeding] on [Hit] and you have increased [Bleeding] magnitude.",
-          "name": "Romira's Laceration Shrine"
+          "name": "Autel de la Lacération de Romira"
         }
       ]
     },
@@ -61310,7 +61326,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "You have [CullingStrike|Culling Strike] and increased [CullingStrike|Culling Strike] Threshold.",
-          "name": "Romira's Finality Shrine"
+          "name": "Autel de la Fatalité de Romira"
         },
         {
           "id": "shrine_vampire_cull_monster",
@@ -61318,7 +61334,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "You have [CullingStrike|Culling Strike] and increased [CullingStrike|Culling Strike] Threshold.",
-          "name": "Romira's Finality Shrine"
+          "name": "Autel de la Fatalité de Romira"
         }
       ]
     },
@@ -61337,7 +61353,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "You [LifeLeech|Leech Life] from all damage you deal and a portion of [LifeLeech|Life Leech] is instant.",
-          "name": "Romira's Invigoration Shrine"
+          "name": "Autel de la Revigoration de Romira"
         }
       ]
     },
@@ -61356,7 +61372,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "Your [OpeningBlow|Opening Blows] inflict [CorruptedBlood|Corrupted Blood].",
-          "name": "Romira's Portent Shrine"
+          "name": "Autel de l'Augure de Romira"
         }
       ]
     },
@@ -61375,7 +61391,7 @@
           "buff_category": "Buff shrine",
           "item": null,
           "description": "You have a chance to [EatenSoul|Eat Souls] of monsters you kill.",
-          "name": "Romira's Soul Shrine"
+          "name": "Autel de l'Âme de Romira"
         }
       ]
     },
@@ -61645,7 +61661,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "More [BuffEffect|Effect] of  [Poison] on this target.",
+          "description": "More [BuffEffect|Effect] of [Poison] on this target.",
           "name": "Festering Wounds"
         }
       ]
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "You cause [BloodLoss|Blood Loss] with [Physical] [Hit|Hits] and [LifeLeech|Leech] Life based on enemy [BloodLoss|Blood Loss].",
           "name": "Blood of the Arena"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Extra [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+          "name": "Autel de la Nuée de Romira"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+          "name": "Autel de la Nuée de Romira"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+          "name": "Autel du Fauchage de Romira"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+          "name": "Autel du Fauchage de Romira"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are taking [Physical] damage over time.",
+          "name": "Vampire Bat Swarm"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "The remaining lifeforce of nearby corpses is extracted and launched at you.",
+          "name": "Every Last Drop"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You are applying [CorruptedBlood|Corrupted Blood] to enemies",
+          "name": "Autel de la Détrition de Romira"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Applies [CorruptedBlood|Corrupted Blood] to enemies",
+          "name": "Autel de la Détrition de Romira"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are being inflicted with [CorruptedBlood|Corrupted Blood]",
+          "name": "Forced Transfusion"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+          "name": "Sanguine Surge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+          "name": "Sanguine Surge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You [LifeLeech|Leech Life] from all damage you deal.",
+          "name": "Quenchless Thirst"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are slower and deal reduced damage.",
+          "name": "Compulsive Glare"
         }
       ]
     },

@@ -6153,7 +6153,8 @@
       "Metadata/Items/Gems/SupportGemChaosMastery",
       "Metadata/Items/Gem/SupportGemDomain",
       "Metadata/Items/Gem/SupportGemSuffuse",
-      "Metadata/Items/Gems/SupportGemCloudOfVipers"
+      "Metadata/Items/Gems/SupportGemCloudOfVipers",
+      "Metadata/Items/Gem/SupportGemToxicResidue"
     ],
     "requirement_weights": {
       "dexterity": 100,
@@ -6207,7 +6208,7 @@
       "Metadata/Items/Gems/SupportGemFireInfusion",
       "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
       "Metadata/Items/Gem/SupportGemExpedite",
-      "Metadata/Items/Gems/SupportGemElementalFocus",
+      "Metadata/Items/Gem/SupportGemToxicResidue",
       "Metadata/Items/Gem/SupportGemExpediteTwo",
       "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo"
     ],
@@ -11115,7 +11116,8 @@
     "grants_skills": [
       "ShadowIllusionPlayer",
       "ShadowIllusionSpawnPlayer",
-      "ExplodeShadowIllusionPlayer"
+      "ExplodeShadowIllusionPlayer",
+      "ExplodeShadowIllusionSprintingPlayer"
     ],
     "icon_dds_file": "Art/2DArt/SkillIcons/4k/GloomForm.dds",
     "recommended_supports": [
@@ -14069,7 +14071,8 @@
       "Metadata/Items/Gem/SupportGemExpedite",
       "Metadata/Items/Gem/SupportGemExpediteTwo",
       "Metadata/Items/Gems/SupportGemRendingApex",
-      "Metadata/Items/Gem/SupportGemLongFuseTwo"
+      "Metadata/Items/Gem/SupportGemLongFuseTwo",
+      "Metadata/Items/Gems/SupportGemScatteredFragments"
     ],
     "requirement_weights": {
       "dexterity": 0,
@@ -21627,7 +21630,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [Melee] [Attack|Attacks] that [Hit]. Supported Skills deal more [Melee] damage if you have struck with a [Projectile] [Attack] [Hit] in the last two seconds, but cannot themselves deal [Projectile] damage.",
+    "support_text": "Supports [Melee] [Attack|Attacks] that [Hit]. Supported Skills deal more [Melee] damage if you have struck with a [Projectile] [Attack] [Hit] in the last four seconds, but cannot themselves deal [Projectile] damage.",
     "tags": [
       "support",
       "attack",
@@ -21981,7 +21984,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [Banner] Skills, causing those affected by [Aura|Auras] they create to gain Refractive Plating, a [Buff] which grants [Deflect|Deflection Rating] and causes [Armour] to partially apply to [ElementalDamage|Elemental Hit damage].",
+    "support_text": "Supports [Banner] Skills, causing those affected by [Aura|Auras] of [Banner|Banners] you place to gain Refractive Plating, a [Buff] which grants [Deflect|Deflection Rating] and causes [Armour] to partially apply to [ElementalDamage|Elemental Hit damage].",
     "tags": [
       "support",
       "buff",
@@ -22014,7 +22017,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [Banner] Skills, causing enemies within their area to have lowered [Resistances|Elemental Resistances].",
+    "support_text": "Supports [Banner] Skills, causing enemies within the area of [Banner|Banners] you place to have lowered [Resistances|Elemental Resistances].",
     "tags": [
       "support",
       "buff",
@@ -22047,7 +22050,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [Banner] Skills, causing those affected by [Aura|Auras] they create to gain Refractive Plating, a [Buff] which grants [Deflect|Deflection Rating] and causes [Armour] to partially apply to [ElementalDamage|Elemental Hit damage].",
+    "support_text": "Supports [Banner] Skills, causing those affected by [Aura|Auras] of [Banner|Banners] you place to gain Refractive Plating, a [Buff] which grants [Deflect|Deflection Rating] and causes [Armour] to partially apply to [ElementalDamage|Elemental Hit damage].",
     "tags": [
       "support",
       "buff",
@@ -24271,6 +24274,39 @@
       "area",
       "physical",
       "duration"
+    ],
+    "tutorial_video": null,
+    "ui_image": null
+  },
+  "Metadata/Items/Gem/SupportGemToxicResidue": {
+    "base_item": {
+      "display_name": "Toxic Residue",
+      "id": "Metadata/Items/Gem/SupportGemToxicResidue",
+      "release_state": "released"
+    },
+    "color": "g",
+    "crafting_level": 3,
+    "crafting_types": [
+      "Dagger & Trap"
+    ],
+    "gem_type": "support",
+    "grants_skills": [
+      "SupportToxicResiduePlayer"
+    ],
+    "icon_dds_file": "Art/2DArt/SkillIcons/Support/4k/ToxicResidueSupport.dds",
+    "is_lineage": false,
+    "requirement_weights": {
+      "dexterity": 100,
+      "intelligence": 0,
+      "strength": 0
+    },
+    "skill_name": null,
+    "support_name": null,
+    "support_text": "Supports Skills that create [Poison|Poisonous] gas clouds, causing them to apply a [Poison] coating to [Projectile|Projectiles] fired by you or your [Allies] that pass through the cloud. Coated [Projectile|Projectiles] [Poison] on [Hit].",
+    "tags": [
+      "support",
+      "projectile",
+      "chaos"
     ],
     "tutorial_video": null,
     "ui_image": null
@@ -27599,7 +27635,6 @@
     ],
     "icon_dds_file": "Art/2DArt/SkillIcons/4k/FluttermothSkillIcon.dds",
     "recommended_supports": [
-      "Metadata/Items/Gems/SupportGemFeedingFrenzy",
       "Metadata/Items/Gems/SupportGemMinionMastery",
       "Metadata/Items/Gems/SupportGemBlind",
       "Metadata/Items/Gems/SupportGemBlindTwo",
@@ -27611,9 +27646,7 @@
       "Metadata/Items/Gems/SupportGemColdExposure",
       "Metadata/Items/Gems/SupportGemPrimalArmament",
       "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
-      "Metadata/Items/Gems/SupportGemPrimalArmamentThree",
-      "Metadata/Items/Gems/SupportGemMeatShield",
-      "Metadata/Items/Gems/SupportGemMeatShieldTwo"
+      "Metadata/Items/Gems/SupportGemPrimalArmamentThree"
     ],
     "requirement_weights": {
       "dexterity": 0,
@@ -30720,6 +30753,7 @@
       "attack",
       "trigger",
       "trap",
+      "projectile",
       "area",
       "duration",
       "payoff",
@@ -31791,6 +31825,7 @@
       "dexterity",
       "intelligence",
       "grants_active_skill",
+      "spell",
       "trap",
       "detonator"
     ],
@@ -34121,7 +34156,7 @@
       "Metadata/Items/Gems/SupportGemSkitterbots",
       "Metadata/Items/Gems/SupportGemExcision",
       "Metadata/Items/Gems/SupportGemMultitrap",
-      "Metadata/Items/Gems/SupportGemPrimalArmamentThree"
+      "Metadata/Items/Gems/SupportGemScatteredFragments"
     ],
     "requirement_weights": {
       "dexterity": 50,
@@ -37826,7 +37861,7 @@
       "Metadata/Items/Gem/SupportGemProfanity",
       "Metadata/Items/Gem/SupportGemSuffuse",
       "Metadata/Items/Gems/SupportGemMartialTempo",
-      "Metadata/Items/Gem/SupportGemDeliberation",
+      "Metadata/Items/Gem/SupportGemToxicResidue",
       "Metadata/Items/Gems/SupportGemChaosInfusion",
       "Metadata/Items/Gems/SupportGemMartialTempoTwo",
       "Metadata/Items/Gem/SupportGemLongFuse",
@@ -37966,7 +38001,7 @@
       "Metadata/Items/Gems/SupportGemBurstingPlague",
       "Metadata/Items/Gem/SupportGemSuffuse",
       "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-      "Metadata/Items/Gems/SupportGemIngenuity",
+      "Metadata/Items/Gem/SupportGemToxicResidue",
       "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
       "Metadata/Items/Gems/SupportGemSecondWindThree",
       "Metadata/Items/Gems/SupportGemCloudOfVipers",
@@ -52175,7 +52210,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [BuriedBlade|Buried Blade] skills, causing you and [Allies] to gain damage from neaby supported  Buried Blades.",
+    "support_text": "Supports [BuriedBlade|Buried Blade] skills, causing you and [Allies] to gain damage from nearby supported  Buried Blades.",
     "tags": [
       "support"
     ],
@@ -54855,7 +54890,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [Trap] Skills, making them throw an additional [Trap] but deal less damage. Each [Trap] thrown spends a Cooldown use.",
+    "support_text": "Supports [Trap] Skills, making them throw additional [Trap|Traps] but have one less Cooldown use. This can cause the Skill to become unusable if it has no Cooldown uses.",
     "tags": [
       "support",
       "trap"
@@ -56800,6 +56835,38 @@
     "tutorial_video": null,
     "ui_image": null
   },
+  "Metadata/Items/Gems/SupportGemScatteredFragments": {
+    "base_item": {
+      "display_name": "Scattered Fragments",
+      "id": "Metadata/Items/Gems/SupportGemScatteredFragments",
+      "release_state": "released"
+    },
+    "color": "g",
+    "crafting_level": 5,
+    "crafting_types": [
+      "Dagger & Trap"
+    ],
+    "gem_type": "support",
+    "grants_skills": [
+      "SupportScatteredFragmentsPlayer"
+    ],
+    "icon_dds_file": "Art/2DArt/SkillIcons/Support/4k/ScatteredFragmentsSupport.dds",
+    "is_lineage": false,
+    "requirement_weights": {
+      "dexterity": 100,
+      "intelligence": 0,
+      "strength": 0
+    },
+    "skill_name": null,
+    "support_name": null,
+    "support_text": "Supports Skills which create [Fragment|Fragments], causing those [Fragment|Fragments] to be ejected with highly variable angle and speed to spread over a wider area.",
+    "tags": [
+      "support",
+      "projectile"
+    ],
+    "tutorial_video": null,
+    "ui_image": null
+  },
   "Metadata/Items/Gems/SupportGemScattershot": {
     "base_item": {
       "display_name": "Multishot I",
@@ -57785,7 +57852,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Supports [Strike|Strikes] you use yourself, cvausing enemies [HeavyStun|Heavily Stunned] bythose [Strike|Strikes] to grant [ForgedInFlame|Forged in Flame] when [Strike|Struck].",
+    "support_text": "Supports [Strike|Strikes] you use yourself, causing enemies [HeavyStun|Heavily Stunned] by those [Strike|Strikes] to grant [ForgedInFlame|Forged in Flame] when [Strike|Struck].",
     "tags": [
       "support",
       "attack",

@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "你增加了[SkillSpeed|技能速度]和[CooldownRecovery|冷卻時間恢復率]。",
+          "name": "瞬息"
         }
       ]
     },
@@ -15503,7 +15511,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "賦予生命回復、生命[Recoup|補償]、[Mana Recoup|魔力補償]以及[Recoup|補償]速度。",
+          "description": "賦予生命回復、生命[Recoup|補償]、魔力[Recoup|補償]以及[Recoup|補償]速度。",
           "name": "溫暖光環"
         }
       ]
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "你正在使用燒毀",
+          "description": "你的燒毀造成更多傷害，且範圍更大",
           "name": "燒毀"
         }
       ]
@@ -33513,7 +33521,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "暴怒"
+          "name": "連殺"
         }
       ]
     },
@@ -45855,7 +45863,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "部分的[Armour護甲]被[ArmourBreak|破壞]。",
+          "description": "部分的[Armour|護甲]被[ArmourBreak|破壞]。",
           "name": "護甲破壞"
         }
       ]
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -58300,7 +58332,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[Gain|獲得]額外[Fire|火焰]傷害。",
+          "description": "[Gain|獲得]等同於傷害的額外[Fire|火焰]傷害。",
           "name": "狂怒"
         }
       ]
@@ -58988,7 +59020,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "附近的[Buried Blade|埋藏之刃]正在賦予你更多傷害。",
+          "description": "附近的[BuriedBlade|埋藏之刃]正在賦予你更多傷害。",
           "name": "雷導利刃"
         }
       ]
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "當站在光束中時，你正承受持續[Lightning|閃電]傷害。",
+          "description": "當站在光束中時，你正承受持續[Fire|火焰]傷害。",
           "name": "血肉奔湧"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "受感染的蟲群渴望你的肉體，造成[Physical|物理]持續傷害。",
+          "description": "受感染的巢群渴望血肉，造成[Physical|物理]持續傷害。",
           "name": "鼠潮"
         }
       ]
@@ -59923,7 +59955,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "目標處於[Blind|致盲]狀態，且被[Impale|穿刺]時會賦予 1 點[Darkness|黑暗]。\r\n[EngulfInDarkness|沒於影中]技能會在特定條件下引爆，造成[Chaos|混沌]傷害並創造一道[Darkness|黑暗][Remnant|痕跡]。",
+          "description": "目標處於[Blind|致盲]狀態，且被[Impale|穿刺]時會賦予 1 點[Darkness|黑暗]。\r\n[EngulfedInDarkness|沒於影中]技能會在特定條件下引爆，造成[Chaos|混沌]傷害並創造一道[Darkness|黑暗][Remnant|痕跡]。",
           "name": "沒於影中"
         }
       ]
@@ -61224,22 +61256,6 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "你正在對敵人施加腐化之血。",
-          "name": "羅米拉的磨損神殿"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "你正在對敵人施加腐化之血。",
-          "name": "羅米拉的磨損神殿"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "你的[Physical|物理][Hit|擊中]會造成[BloodLoss|失血]，並根據敵人的[BloodLoss|失血]量進行生命[LifeLeech|偷取]。",
           "name": "競技場之血"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "你獲得等同一定傷害比例的額外物理傷害，且周圍環繞著一陣吸血蝙蝠漩渦。",
+          "name": "羅米拉的群潮神殿"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "你獲得等同一定傷害比例的額外物理傷害，且周圍環繞著一陣吸血蝙蝠漩渦。",
+          "name": "羅米拉的群潮神殿"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "你獲得等同一定傷害比例的額外物理傷害，且撕裂之鐮會定期在你周圍揮斬。",
+          "name": "羅米拉的收割神殿"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "你獲得等同一定傷害比例的額外物理傷害，且撕裂之鐮會定期在你周圍揮斬。",
+          "name": "羅米拉的收割神殿"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "你正在承受[Physical|物理]持續傷害。",
+          "name": "吸血蝙蝠群"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "附近屍體的殘餘生命力正被抽取並朝你射來。",
+          "name": "最後的每一滴"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "你正在對敵人施加腐化之血。",
+          "name": "羅米拉的磨損神殿"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "你正在對敵人施加腐化之血。",
+          "name": "羅米拉的磨損神殿"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "你正在承受[CorruptedBlood|腐化之血]",
+          "name": "強制轉換"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "你在[Hit|擊中]時有機率施加[Bleeding|流血]，且你獲得額外[Physical|物理]傷害。",
+          "name": "腥紅衝動"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "你在[Hit|擊中]時有機率施加[Bleeding|流血]，且你獲得額外[Physical|物理]傷害。",
+          "name": "腥紅衝動"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "你造成的任何傷害皆能[LifeLeech|偷取生命]。",
+          "name": "無休渴望"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "你的速度減緩，且造成的傷害降低。",
+          "name": "誘惑凝視"
         }
       ]
     },

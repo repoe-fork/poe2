@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "У вас повышена [SkillSpeed|скорость умений] и [CooldownRecovery|скорость перезарядки].",
+          "name": "Быстротечность"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "Вы используете Испепеление.",
+          "description": "Ваше Испепеление усилено и наносит больше урона",
           "name": "Испепеление"
         }
       ]
@@ -22001,7 +22009,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "[Debuff] inflicts [Chaos] damage over time. ",
-          "name": "Wasting Torment"
+          "name": "Изнуряющие мучения"
         }
       ]
     },
@@ -24649,7 +24657,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Отрицательный эффект наносит постепенный урон [Chaos|хаосом].",
-          "name": "Разложение"
+          "name": "[DNT-UNUSED] No Longer Decay"
         }
       ]
     },
@@ -25015,7 +25023,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Передвижение [Slow|замедлено], получает увеличенный урон от [Fire|огня]",
+          "description": "Отрицательный эффект увеличивает [BuffMagnitude|силу] [Flammability|горючести], накладываемой на цель.",
           "name": "Покрыт пеплом"
         }
       ]
@@ -28949,7 +28957,7 @@
     "custom_frame": null
   },
   "the_beast_blood_ground_p1": {
-    "description": "You are [Slow|Slowed] and taking [Physical] damage over time.",
+    "description": "Вы [Slow|замедлены] и получаете постепенный [Physical|физический] урон.",
     "icon": "Art/2DArt/BuffIcons/Quicksand.dds",
     "name": "Writhing Blood",
     "sources": {
@@ -28959,7 +28967,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "You are [Slow|Slowed] and taking [Physical] damage over time.",
+          "description": "Вы [Slow|замедлены] и получаете постепенный [Physical|физический] урон.",
           "name": "Writhing Blood"
         }
       ]
@@ -33513,7 +33521,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Буйство"
+          "name": "Череда убийств"
         }
       ]
     },
@@ -35311,7 +35319,7 @@
           "buff_category": "Buff",
           "item": null,
           "description": "Each Daresso's Dance causes you to Gain [Deflect|Deflection Rating] equal to 10% of [Evasion|Evasion Rating] and 2% increased [SkillSpeed|Skill Speed].",
-          "name": "Daresso's Dance"
+          "name": "Танец Дарессо"
         }
       ]
     },
@@ -37114,8 +37122,8 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "You are taking [Chaos] damage over time.",
-          "name": "Entropic Wasting"
+          "description": "Вы получаете постепенный урон [Chaos|хаосом].",
+          "name": "Энтропийное истощение"
         }
       ]
     },
@@ -40476,7 +40484,7 @@
           "buff_id": null,
           "buff_category": "Link",
           "item": null,
-          "description": "Вы даруете цели этой Связи дополнительный урон от огня.",
+          "description": "Вы даруете [Attack|атакам], совершаемым целью этой [Link|Связи], дополнительный урон от [Fire|огня].",
           "name": "Пламенная связь"
         }
       ]
@@ -40495,7 +40503,7 @@
           "buff_id": null,
           "buff_category": "Link",
           "item": null,
-          "description": "Вы наносите дополнительный урон от огня.",
+          "description": "Положительный эффект дарует [Attack|атакам] дополнительный урон от [Fire|огня].",
           "name": "Пламенная связь"
         }
       ]
@@ -45365,8 +45373,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Your spells are empowered with lightning damage.",
-          "name": "Mana Battery"
+          "description": "Ваши чары улучшены уроном от молнии.",
+          "name": "Накопитель маны"
         }
       ]
     },
@@ -45392,8 +45400,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "10% increased Mana Battery effect per stack.",
-          "name": "Growing Power"
+          "description": "10% усиление эффекта Накопителя маны за каждую стадию.",
+          "name": "Растущая мощь"
         }
       ]
     },
@@ -47078,7 +47086,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Spirits of Solerai"
+          "name": "Духи Солераи"
         }
       ]
     },
@@ -47134,7 +47142,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Вы порождаете рои насекомых каждые несколько секунд.",
+          "description": "Вы порождаете рои насекомых, которые быстро атакуют врагов.",
           "name": "Прожорливый рой"
         }
       ]
@@ -47908,8 +47916,8 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Build up [Affinity] by dealing [ElementalDamage|Elemental Damage].",
-          "name": "Trinity"
+          "description": "Накапливает [Affinity|Родство] при нанесении [ElementalDamage|урона от стихий].",
+          "name": "Триединство"
         }
       ]
     },
@@ -48412,7 +48420,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "В состоянии Безудержности вы наносите больше урона от стихий, накапливаете больше шкалы стихийных состояний и с большим шансом можете наложить стихийные состояния",
+          "description": "В состоянии Безудержности вы наносите больше урона от стихий и весь урон от [Hit|ударов] влияет на накопление [Shock|шока], [Ignite|поджога], [Chill|охлаждения] и [Freeze|заморозки].",
           "name": "Безудержность"
         }
       ]
@@ -48896,7 +48904,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Снижает порог [EnemyStunThreshold|оглушения] и [AilmentThreshold|наложения состояний] на врагов.",
+          "description": "Меньший порог [EnemyStunThreshold|оглушения] и [AilmentThreshold|наложения состояний] на врагов.",
           "name": "Подавляющее присутствие"
         }
       ]
@@ -49183,7 +49191,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "У вас на 80% увеличены [Armour|броня], [Evasion|уклонение] и [EnergyShield|энергетический щит] и на 40% – шанс [Block|блока]",
+          "description": "У вас на 80% увеличены [Armour|броня], [Evasion|уклонение] и [EnergyShield|энергетический щит] и на 40% – шанс [Block|блока], и вы получаете заряд выносливости каждые 6 секунд",
           "name": "Панцирь пауа"
         }
       ]
@@ -49202,7 +49210,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Вы получаете 10 [Rage|свирепости] при нанесении удара [Attack|атакой] и ваша [SkillSpeed|скорость умений] повышена на 20%",
+          "description": "Вы получаете 10 [Rage|свирепости] при нанесении удара [Attack|атакой], ваша [SkillSpeed|скорость умений] повышена на 20% и вы наносите урон по площади ударами ближнего боя",
           "name": "Набат войны"
         }
       ]
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -51442,8 +51474,8 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Movement speed [Slow|Slowed] by each attached Viper.",
-          "name": "Cloud of Vipers"
+          "description": "Передвижение [Slow|замедлено] за каждую гадюку.",
+          "name": "Облако гадюк"
         }
       ]
     },
@@ -52392,7 +52424,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Вы наносите увеличенный на 50% урон.",
+          "description": "Вы наносите увеличенный на 50% урон и приобретаете 25% превосходящий шанс вызвать остаточную волну умениями мощных ударов",
           "name": "Рёв нефритового колосса"
         }
       ]
@@ -52648,7 +52680,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Chaos Infusion"
+          "name": "Насыщение хаосом"
         }
       ]
     },
@@ -53612,7 +53644,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Расход ресурсов на умения увеличен, вы регенерируете здоровье, а ваши [Attack|атаки] [Projectile|снарядами] создают токсичные пустулы на [Hit|поражённых] врагах.",
+          "description": "Расход ресурсов на умения увеличен, вы регенерируете здоровье, а ваши [Attack|атаки] [Projectile|снарядами] создают токсичные пустулы на [Hit|поражённых] врагах. Используемые умения [Plant|растений] [Plant|разрастаются].",
           "name": "Ядовитое цветение"
         }
       ]
@@ -53688,7 +53720,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Этот тип душ дарует 30% повышение шанса [Block|блока] за каждую душу.",
+          "description": "Этот тип душ дарует 10% повышение шанса [Block|блока] за каждую душу.",
           "name": "Теневая душа"
         }
       ]
@@ -53707,7 +53739,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Этот тип душ дарует 30% [BuffMagnitude|усиление] [Impale|прокола] каждую душу.",
+          "description": "Этот тип душ дарует 20% [BuffMagnitude|усиление] [Impale|прокола] каждую душу.",
           "name": "Теневая душа"
         }
       ]
@@ -53745,7 +53777,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Этот тип душ дарует 25% шанс [Pierce|пронзить] за каждую душу.",
+          "description": "Этот тип душ дарует +25% к [Surpassing|превосходящему] шансу [Pierce|пронзить] за каждую душу.",
           "name": "Теневая душа"
         }
       ]
@@ -53764,7 +53796,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Этот тип душ [Gain|добавляет] 12% урона в виде дополнительного урона от [Cold|холода] за каждую душу.",
+          "description": "Этот тип душ [Gain|добавляет] 10% урона в виде дополнительного урона от [Cold|холода] за каждую душу.",
           "name": "Теневая душа"
         }
       ]
@@ -53802,7 +53834,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Этот тип душ дарует 30% [BuffMagnitude|усиление] [Ignite|поджога] каждую душу.",
+          "description": "Этот тип душ дарует 20% [BuffMagnitude|усиление] [Ignite|поджога] каждую душу.",
           "name": "Теневая душа"
         }
       ]
@@ -53821,7 +53853,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Этот тип душ дарует 20% повышение максимума энергетического щита за каждую душу.",
+          "description": "Этот тип душ дарует 15% повышение максимума энергетического щита за каждую душу.",
           "name": "Теневая душа"
         }
       ]
@@ -54406,7 +54438,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Вы наносите дополнительный урон от [Lightning|молнии].",
+          "description": "Вы наносите [Gain|дополнительный] урон от [Lightning|молнии].",
           "name": "Азарт убийства"
         }
       ]
@@ -54893,7 +54925,7 @@
           "buff_category": "Active skill",
           "item": null,
           "description": null,
-          "name": "Shard of Winter Stages"
+          "name": "Стадии Осколка зимы"
         }
       ]
     },
@@ -54912,7 +54944,7 @@
           "buff_category": "Active skill",
           "item": null,
           "description": null,
-          "name": "Arohongui's Blood Moon Stages"
+          "name": "Стадии Кровавой луны Арохонгуи"
         }
       ]
     },
@@ -57445,7 +57477,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "You receive [HeavyStun|Heavy Stun] buildup when you use Skills.",
+          "description": "Вы накапливаете [HeavyStun|сильное оглушение] при использовании умений.",
           "name": "Запах удовольствия"
         },
         {
@@ -57453,7 +57485,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "You receive [HeavyStun|Heavy Stun] buildup when you use Skills.",
+          "description": "Вы накапливаете [HeavyStun|сильное оглушение] при использовании умений.",
           "name": "Запах удовольствия"
         }
       ]
@@ -57472,7 +57504,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Каждая пластина Чешуи левиафана дарует 5% повышение [Armour|брони] и +20% [Armour|брони] также применяется к урону от [Lightning|молнии].\r\n\r\nВы теряете одну пластину каждый раз, когда получаете [Hit|удар].",
+          "description": "Каждая пластина Чешуи левиафана дарует:\r\n• на 4% больше [Armour|брони]\r\n• +25% [Armour|брони] также применяется к урону от [Lightning|молнии]\r\n\r\nВы теряете одну пластину каждый раз, когда получаете [Stun|оглушение].",
           "name": "Чешуя левиафана"
         }
       ]
@@ -57846,8 +57878,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[Deflect|Deflected] taken [Hit|Hits].\r\nLose 1 Magic Barrier when taking damage from a [Deflect|Deflected] [Hit].",
-          "name": "Magic Barrier"
+          "description": "[Deflect|Отклоняет] полученные [Hit|удары].\r\nТеряет 1 волшебный барьер при получении урона от [Deflect|отклонённого] [Hit|удара].",
+          "name": "Волшебный барьер"
         }
       ]
     },
@@ -58081,7 +58113,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Stores some of the [Physical] damage that you prevent from [Hit|Hits] you take.",
+          "description": "Запасает часть предотвращённого вами [Physical|физического] урона от полученных вами [Hit|ударов].",
           "name": "Каменный барьер"
         }
       ]
@@ -58170,7 +58202,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "У вас повышена [SkillSpeed|скорость умений]",
+          "description": "Отслеживает количество сотворённых вашими куклами чар и дарует 3% повышение скорости умений за каждые.",
           "name": "Праздные руки"
         }
       ]
@@ -58262,7 +58294,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Вы теряете 1 Касание Жнеца, если возможно, при [Hit|нанесении удара] по [MonsterRarity|обычной] или [MonsterRarity|волшебной] цели, чтобы придать этому [Hit|удару] бесконечный [CullingStrike|порог добивания]. ",
+          "description": "Вы теряете 1 Касание Жнеца при [Hit|нанесении удара] по [MonsterRarity|обычному] или [MonsterRarity|волшебному] монстру, чтобы немедленно [CullingStrike|добить] его независимо от его здоровья. ",
           "name": "Касание Жнеца"
         }
       ]
@@ -58339,7 +58371,7 @@
           "buff_category": "Buff",
           "item": null,
           "description": "Вы наносите дополнительный урон от [Fire|огня] [Attack|атаками].",
-          "name": "Combustion"
+          "name": "Сжигание"
         }
       ]
     },
@@ -58384,7 +58416,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Вы получаете постепенный [Physical|физический] урон.",
+          "description": "Ваша скорость передвижения снижена и вы получаете постепенный [Physical|физический] урон.",
           "name": "Священный раскол"
         }
       ]
@@ -58808,7 +58840,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "You are taking [Physical] damage over time.",
-          "name": "Shattered Amber"
+          "name": "Расколотый янтарь"
         }
       ]
     },
@@ -58989,7 +59021,7 @@
           "buff_category": "Buff",
           "item": null,
           "description": "Ближайшие Вкопанные клинки даруют вам больше урона.",
-          "name": "Galvanising Blades"
+          "name": "Побуждающие клинки"
         }
       ]
     },
@@ -59118,7 +59150,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Пока звенят колокола, босс не может быть убит",
+          "description": "За каждый звенящий колокол урон по боссу уменьшается",
           "name": "Святая какофония"
         }
       ]
@@ -59137,8 +59169,8 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "You have liquified Buried Blades.",
-          "name": "Seething Metal"
+          "description": "У вас есть превращённые Вкопанные клинки.",
+          "name": "Бурлящий металл"
         }
       ]
     },
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Вы получаете постепенный урон от [Lightning|молнии], пока стоите в луче.",
+          "description": "Вы получаете постепенный урон от [Fire|огня], пока стоите в луче.",
           "name": "Coursing Flesh"
         }
       ]
@@ -59267,7 +59299,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Вы получаете дополнительное [Evasion|уклонение] и [Gain|приобретаете] дополнительный [Cold|урон от холода]",
+          "description": "Вы получаете дополнительное [Evasion|уклонение].",
           "name": "Чемпион маракетов"
         }
       ]
@@ -59286,7 +59318,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Вы получаете дополнительную [Armour|броню] и [Gain|приобретаете] дополнительный [Fire|урон от  огня]",
+          "description": "Вы получаете дополнительную [Armour|броню].",
           "name": "Чемпион каруи"
         }
       ]
@@ -59305,7 +59337,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Вы [Recoup|восполняете] часть полученного урона в виде здоровья и [Gain|приобретаете] дополнительный [Physical|физический урон]",
+          "description": "Вы [Recoup|восполняете] часть полученного урона в виде здоровья.",
           "name": "Чемпион ваал"
         }
       ]
@@ -59360,7 +59392,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Siege of Sands Stages"
+          "name": "Стадии Песчаной осады"
         }
       ]
     },
@@ -59378,8 +59410,8 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "[Slow|Slows] target.",
-          "name": "Reprieve"
+          "description": "[Slow|Замедляет] цель.",
+          "name": "Отведение"
         }
       ]
     },
@@ -59398,7 +59430,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Eternal Screams"
+          "name": "Вечные крики"
         }
       ]
     },
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Заражённый рой жаждет вашей плоти, нанося постепенный [Physical|физический] урон.",
+          "description": "Заражённый рой жаждет вашей плоти, нанося постепенный [Physical|физический] урон. ",
           "name": "Рой крыс"
         }
       ]
@@ -59454,7 +59486,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Вы получаете увеличенный на 10% [Physical|физический] урон и урон [Chaos|хаосом] за каждую стадию.",
+          "description": "Каждая стадия увеличивает получаемный [Physical|физический] урон и урон [Chaos|хаосом] на 10%.",
           "name": "Кислотная жижа"
         }
       ]
@@ -59801,7 +59833,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Вы получаете постепенный урон от [Fire|огня].",
-          "name": "Горящая земля"
+          "name": "Опаляющий взрыв"
         }
       ]
     },
@@ -59923,7 +59955,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Цель [Blind|ослеплена] и дарует 1 [Darkness|тьмы], будучи [Impale|проколотой].\r\nУмение [EngulfInDarkness|Погружение во тьму] взорвётся при определённых условиях, нанося урон [Chaos|хаосом] и создавая [Remnant|сгусток] [Darkness|тьмы].",
+          "description": "Цель [Blind|ослеплена], дарует 1 [Darkness|тьмы], будучи [Impale|проколотой], и взорвётся при определённых условиях.",
           "name": "Погружённость во тьму"
         }
       ]
@@ -60259,7 +60291,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Taking [Chaos] damage causes other enemies afflicted by this [Debuff] to [LifeLoss|Lose Life] based on the damage taken.",
-          "name": "Whispers of the Damned"
+          "name": "Шёпот проклятых"
         }
       ]
     },
@@ -60286,7 +60318,7 @@
           "buff_category": "Buff",
           "item": null,
           "description": "[Bleeding] you Inflict deals Damage 10% faster and your [Armour] is increased by 30%.",
-          "name": "[BloodGladiator|Champion of Theopolis]"
+          "name": "[BloodGladiator|Чемпион Теополиса]"
         }
       ]
     },
@@ -60305,7 +60337,7 @@
           "buff_category": "Buff",
           "item": null,
           "description": "[SkillSpeed|Skill Speed] is increased by 10% and your [Evasion|Evasion Rating] is increased by 30%.",
-          "name": "[SandGladiator|Champion of Sarn]"
+          "name": "[SandGladiator|Чемпион Сарна]"
         }
       ]
     },
@@ -60324,7 +60356,7 @@
           "buff_category": "Buff",
           "item": null,
           "description": "[Bleeding] you Inflict deals Damage 15% faster, [SkillSpeed|Skill Speed] is increased by 15%, [Armour] and [Evasion|Evasion Rating] is increased by 30%. Cannot gain [BloodGladiator|Champion of Theopolis] or [SandGladiator|Champion of Sarn] while this [Buff] is active.",
-          "name": "[MasterGladiator|Master of the Arena]"
+          "name": "[MasterGladiator|Мастер арены]"
         }
       ]
     },
@@ -60624,8 +60656,8 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Вы [Paralysis|парализованы] и получаете увеличенный урон [Chaos|хаосом]. ",
-          "name": "Парализован"
+          "description": "Получает увеличенный на 20% урон [Chaos|хаосом], не может действовать и не может двигаться, если не является игроком.",
+          "name": "Нейротоксин"
         }
       ]
     },
@@ -61012,7 +61044,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "At 100%, the target will be unable to act, and unable to move if not a player.",
-          "name": "Нейротоксин"
+          "name": "Накопление нейротоксина"
         }
       ]
     },
@@ -61223,22 +61255,6 @@
     "name": null,
     "sources": {
       "BuffDefinitions": [
-        {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "You are applying Corrupted Blood to enemies",
-          "name": "Romira's Detrition Shrine"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "You are applying Corrupted Blood to enemies",
-          "name": "Romira's Detrition Shrine"
-        },
         {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
@@ -61645,7 +61661,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "More [BuffEffect|Effect] of  [Poison] on this target.",
+          "description": "More [BuffEffect|Effect] of [Poison] on this target.",
           "name": "Festering Wounds"
         }
       ]
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "You cause [BloodLoss|Blood Loss] with [Physical] [Hit|Hits] and [LifeLeech|Leech] Life based on enemy [BloodLoss|Blood Loss].",
           "name": "Blood of the Arena"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Extra [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+          "name": "Romira's Swarming Shrine"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+          "name": "Romira's Swarming Shrine"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+          "name": "Romira's Reaping Shrine"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+          "name": "Romira's Reaping Shrine"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are taking [Physical] damage over time.",
+          "name": "Vampire Bat Swarm"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "The remaining lifeforce of nearby corpses is extracted and launched at you.",
+          "name": "Every Last Drop"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You are applying [CorruptedBlood|Corrupted Blood] to enemies",
+          "name": "Romira's Detrition Shrine"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Applies [CorruptedBlood|Corrupted Blood] to enemies",
+          "name": "Romira's Detrition Shrine"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are being inflicted with [CorruptedBlood|Corrupted Blood]",
+          "name": "Forced Transfusion"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+          "name": "Sanguine Surge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+          "name": "Sanguine Surge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You [LifeLeech|Leech Life] from all damage you deal.",
+          "name": "Quenchless Thirst"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are slower and deal reduced damage.",
+          "name": "Compulsive Glare"
         }
       ]
     },

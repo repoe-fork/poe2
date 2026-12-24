@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "你增加了[SkillSpeed|技能速度]和[CooldownRecovery|冷卻時間恢復率]。",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "瞬息",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -3974,7 +3974,7 @@
     "stack_limit": null
   },
   "player_aura_recoup": {
-    "description": "賦予生命回復、生命[Recoup|補償]、[Mana Recoup|魔力補償]以及[Recoup|補償]速度。",
+    "description": "賦予生命回復、生命[Recoup|補償]、魔力[Recoup|補償]以及[Recoup|補償]速度。",
     "invisible": false,
     "name": "溫暖光環",
     "removable": false,
@@ -7648,7 +7648,7 @@
   "rampage_stack": {
     "description": "",
     "invisible": false,
-    "name": "暴怒",
+    "name": "連殺",
     "removable": false,
     "stats": [],
     "visuals": "killstreak",
@@ -39402,7 +39402,7 @@
     "stack_limit": null
   },
   "armour_break_tracker": {
-    "description": "部分的[Armour護甲]被[ArmourBreak|破壞]。",
+    "description": "部分的[Armour|護甲]被[ArmourBreak|破壞]。",
     "invisible": false,
     "name": "護甲破壞",
     "removable": false,
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "你正在使用燒毀",
+    "description": "你的燒毀造成更多傷害，且範圍更大",
     "invisible": false,
     "name": "燒毀",
     "removable": false,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -56435,7 +56436,7 @@
     "stack_limit": null
   },
   "fury": {
-    "description": "[Gain|獲得]額外[Fire|火焰]傷害。",
+    "description": "[Gain|獲得]等同於傷害的額外[Fire|火焰]傷害。",
     "invisible": false,
     "name": "狂怒",
     "removable": false,
@@ -57384,7 +57385,7 @@
     "stack_limit": null
   },
   "support_buried_blade_damage_fountain_aura": {
-    "description": "附近的[Buried Blade|埋藏之刃]正在賦予你更多傷害。",
+    "description": "附近的[BuriedBlade|埋藏之刃]正在賦予你更多傷害。",
     "invisible": false,
     "name": "雷導利刃",
     "removable": false,
@@ -57615,7 +57616,7 @@
     "stack_limit": null
   },
   "the_beast_boss_beam": {
-    "description": "當站在光束中時，你正承受持續[Lightning|閃電]傷害。",
+    "description": "當站在光束中時，你正承受持續[Fire|火焰]傷害。",
     "invisible": false,
     "name": "血肉奔湧",
     "removable": false,
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "受感染的蟲群渴望你的肉體，造成[Physical|物理]持續傷害。",
+    "description": "受感染的巢群渴望血肉，造成[Physical|物理]持續傷害。",
     "invisible": false,
     "name": "鼠潮",
     "removable": false,
@@ -58228,7 +58229,7 @@
     "stack_limit": null
   },
   "engulfed_in_darkness": {
-    "description": "目標處於[Blind|致盲]狀態，且被[Impale|穿刺]時會賦予 1 點[Darkness|黑暗]。\r\n[EngulfInDarkness|沒於影中]技能會在特定條件下引爆，造成[Chaos|混沌]傷害並創造一道[Darkness|黑暗][Remnant|痕跡]。",
+    "description": "目標處於[Blind|致盲]狀態，且被[Impale|穿刺]時會賦予 1 點[Darkness|黑暗]。\r\n[EngulfedInDarkness|沒於影中]技能會在特定條件下引爆，造成[Chaos|混沌]傷害並創造一道[Darkness|黑暗][Remnant|痕跡]。",
     "invisible": false,
     "name": "沒於影中",
     "removable": false,
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "[Hit|擊中]會施加等同於25%傷害的[CorruptedBlood|腐化之血]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "[ElementalDamage|元素傷害]也會[Contributes|貢獻]至[Bleeding|流血][BuffMagnitude|幅度]",
+          "[Hit|擊中]時[Bleeding|流血]",
+          "增加50%你所施加之[Bleeding|流血]的[BuffMagnitude|幅度]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "對[LowLife|貧血狀態]的敵人增加33%[Hit|擊中]傷害"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "更多鮮血",
+          "對[LowLife|貧血狀態]的敵人增加33%[Hit|擊中]傷害"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "20%的[Thorns|荊棘]傷害[LifeLeech|偷取為生命]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "20%的[Spell|法術]傷害[LifeLeech|偷取為生命]",
+          "20%的[Thorns|荊棘]傷害[LifeLeech|偷取為生命]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "增加20%[Attack|攻擊]和施法速度"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "你獲得等同一定傷害比例的額外物理傷害，且周圍環繞著一陣吸血蝙蝠漩渦。",
+    "invisible": false,
+    "name": "羅米拉的群潮神殿",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|獲得]等同於傷害50%的額外[Physical|物理]傷害"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "你獲得等同一定傷害比例的額外物理傷害，且周圍環繞著一陣吸血蝙蝠漩渦。",
+    "invisible": false,
+    "name": "羅米拉的群潮神殿",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|獲得]等同於傷害30%的額外[Physical|物理]傷害"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|獲得]等同於傷害30%的額外[Physical|物理]傷害"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "你正在承受[Physical|物理]持續傷害。",
+    "invisible": false,
+    "name": "吸血蝙蝠群",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "你獲得等同一定傷害比例的額外物理傷害，且撕裂之鐮會定期在你周圍揮斬。",
+    "invisible": false,
+    "name": "羅米拉的收割神殿",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|獲得]等同於傷害50%的額外[Physical|物理]傷害"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "你獲得等同一定傷害比例的額外物理傷害，且撕裂之鐮會定期在你周圍揮斬。",
+    "invisible": false,
+    "name": "羅米拉的收割神殿",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|獲得]等同於傷害30%的額外[Physical|物理]傷害"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|獲得]等同於傷害30%的額外[Physical|物理]傷害"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "附近屍體的殘餘生命力正被抽取並朝你射來。",
+    "invisible": false,
+    "name": "最後的每一滴",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "你正在承受[CorruptedBlood|腐化之血]",
+    "invisible": false,
+    "name": "強制轉換",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "你在[Hit|擊中]時有機率施加[Bleeding|流血]，且你獲得額外[Physical|物理]傷害。",
+    "invisible": false,
+    "name": "腥紅衝動",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "你在[Hit|擊中]時有機率施加[Bleeding|流血]，且你獲得額外[Physical|物理]傷害。",
+    "invisible": false,
+    "name": "腥紅衝動",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "你造成的任何傷害皆能[LifeLeech|偷取生命]。",
+    "invisible": false,
+    "name": "無休渴望",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "你的速度減緩，且造成的傷害降低。",
+    "invisible": false,
+    "name": "誘惑凝視",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "減少25%行動速度",
+          "減少90%傷害"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

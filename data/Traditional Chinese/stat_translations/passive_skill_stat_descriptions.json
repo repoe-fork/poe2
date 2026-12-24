@@ -473,7 +473,7 @@
             "per_minute_to_per_second"
           ]
         ],
-        "string": "每個暴擊球增加{0}%每秒魔力回復",
+        "string": "每顆暴擊球增加{0}%每秒魔力回復",
         "reminder_text": null,
         "is_markup": null
       }
@@ -2504,7 +2504,7 @@
         "index_handlers": [
           []
         ],
-        "string": "天賦樹中在已配置的關鍵天賦中型範圍內未連結的非關鍵天賦仍然可以配置",
+        "string": "天賦樹中在已配置的關鍵天賦非常大型範圍內未連結的非關鍵天賦仍然可以配置",
         "reminder_text": null,
         "is_markup": null
       }
@@ -3428,7 +3428,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within its radius",
+        "string": "怒海導引會在你於其範圍內使用[Strike|打擊]時[Trigger|觸發]布琳洛特電弧",
         "reminder_text": null,
         "is_markup": null
       }
@@ -8485,13 +8485,13 @@
         ],
         "format": [
           "#",
-          "ignore"
+          "#"
         ],
         "index_handlers": [
           [],
           []
         ],
-        "string": "當你施放[Spell|法術]時，[Sacrifice|犧牲]{0}%最大能量護盾\n犧牲完成後該[Spell|法術]造成{0}%更多傷害",
+        "string": "當你施放[Spell|法術]時，[Sacrifice|犧牲]{0}%最大能量護盾\n犧牲完成後該[Spell|法術]造成{1}%更多傷害",
         "reminder_text": null,
         "is_markup": null
       },
@@ -8510,7 +8510,7 @@
         ],
         "format": [
           "#",
-          "ignore"
+          "#"
         ],
         "index_handlers": [
           [
@@ -8518,7 +8518,7 @@
           ],
           []
         ],
-        "string": "當你施放[Spell|法術]時，[Sacrifice|犧牲]{0}%最大能量護盾\n犧牲完成後該[Spell|法術]造成{0}%更少傷害",
+        "string": "當你施放[Spell|法術]時，[Sacrifice|犧牲]{0}%最大能量護盾\n犧牲完成後該[Spell|法術]造成{1}%更少傷害",
         "reminder_text": null,
         "is_markup": null
       }
@@ -9015,6 +9015,42 @@
           ]
         ],
         "string": "若你的[Totem|圖騰]已被召喚超過{0}秒，其會賦予其[Presence|存在範圍]內的友方[Onslaught|猛攻]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ]
+  },
+  {
+    "English": null,
+    "ids": [
+      "trap_critical_strike_multiplier_+"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "增加{0}%[Trap|陷阱]的[CriticalDamageBonus|暴擊傷害加成]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -9566,7 +9602,7 @@
           [],
           []
         ],
-        "string": "• 選中的技能會增加{0}%[Ward|符文保護]消耗[Efficiency|效用]，且沒有保留",
+        "string": "• 選中的技能會增加{0}%[Ward|符文保護]消耗[Efficiency|效用]，且沒有基礎保留",
         "reminder_text": null,
         "is_markup": null
       }

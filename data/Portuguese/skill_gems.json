@@ -6153,7 +6153,8 @@
       "Metadata/Items/Gems/SupportGemChaosMastery",
       "Metadata/Items/Gem/SupportGemDomain",
       "Metadata/Items/Gem/SupportGemSuffuse",
-      "Metadata/Items/Gems/SupportGemCloudOfVipers"
+      "Metadata/Items/Gems/SupportGemCloudOfVipers",
+      "Metadata/Items/Gem/SupportGemToxicResidue"
     ],
     "requirement_weights": {
       "dexterity": 100,
@@ -6207,7 +6208,7 @@
       "Metadata/Items/Gems/SupportGemFireInfusion",
       "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
       "Metadata/Items/Gem/SupportGemExpedite",
-      "Metadata/Items/Gems/SupportGemElementalFocus",
+      "Metadata/Items/Gem/SupportGemToxicResidue",
       "Metadata/Items/Gem/SupportGemExpediteTwo",
       "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo"
     ],
@@ -11115,7 +11116,8 @@
     "grants_skills": [
       "ShadowIllusionPlayer",
       "ShadowIllusionSpawnPlayer",
-      "ExplodeShadowIllusionPlayer"
+      "ExplodeShadowIllusionPlayer",
+      "ExplodeShadowIllusionSprintingPlayer"
     ],
     "icon_dds_file": "Art/2DArt/SkillIcons/4k/GloomForm.dds",
     "recommended_supports": [
@@ -14069,7 +14071,8 @@
       "Metadata/Items/Gem/SupportGemExpedite",
       "Metadata/Items/Gem/SupportGemExpediteTwo",
       "Metadata/Items/Gems/SupportGemRendingApex",
-      "Metadata/Items/Gem/SupportGemLongFuseTwo"
+      "Metadata/Items/Gem/SupportGemLongFuseTwo",
+      "Metadata/Items/Gems/SupportGemScatteredFragments"
     ],
     "requirement_weights": {
       "dexterity": 0,
@@ -21627,7 +21630,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Refor\u00e7a [HitDamage|ataques] [Melee|corpo a corpo] capazes de [Hit|atingir]. Essas habilidades causam mais dano [Melee|corpo a corpo] se voc\u00ea tiver acertado um [Hit|ataque] de [Projectile|proj\u00e9til] nos \u00faltimos 2 segundos, mas elas n\u00e3o podem causar dano de [Projectile|proj\u00e9til] diretamente.",
+    "support_text": "Refor\u00e7a [HitDamage|ataques] [Melee|corpo a corpo] capazes de [Hit|atingir]. Essas habilidades causam mais dano [Melee|corpo a corpo] se voc\u00ea tiver acertado um [Hit|ataque] de [Projectile|proj\u00e9til] nos \u00faltimos 4 segundos, mas elas n\u00e3o podem causar dano de [Projectile|proj\u00e9til] diretamente.",
     "tags": [
       "support",
       "attack",
@@ -21981,7 +21984,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Refor\u00e7a habilidades de [Banner|estandarte]. As [Aura|auras] dessas habilidades concedem Blindagem Refrativa, um [Buff|b\u00f4nus] que concede [Deflect|deflex\u00e3o] e faz a [Armour|armadura] reduzir parte do [ElementalDamage|dano de ataque elemental].",
+    "support_text": "Refor\u00e7a habilidades de [Banner|estandarte]. As [Aura|auras] dos [Banner|estandartes] posicionados por voc\u00ea ganham Blindagem Refrativa, um [Buff|b\u00f4nus] que concede [Deflect|deflex\u00e3o] e faz a [Armour|armadura] reduzir parte do [ElementalDamage|dano de ataque elemental].",
     "tags": [
       "support",
       "buff",
@@ -22014,7 +22017,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Refor\u00e7a habilidades de [Banner|estandarte], reduzindo as [Resistances|resist\u00eancias elementais] dos inimigos na \u00e1rea delas.",
+    "support_text": "Refor\u00e7a habilidades de [Banner|estandarte], reduzindo as [Resistances|resist\u00eancias elementais] dos inimigos na \u00e1rea dos [Banner|estandartes] posicionados por voc\u00ea.",
     "tags": [
       "support",
       "buff",
@@ -22047,7 +22050,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Refor\u00e7a habilidades de [Banner|estandarte]. As [Aura|auras] dessas habilidades concedem Blindagem Refrativa, um [Buff|b\u00f4nus] que concede [Deflect|deflex\u00e3o] e faz a [Armour|armadura] reduzir parte do [ElementalDamage|dano de ataque elemental].",
+    "support_text": "Refor\u00e7a habilidades de [Banner|estandarte]. As [Aura|auras] dos [Banner|estandartes] posicionados por voc\u00ea ganham Blindagem Refrativa, um [Buff|b\u00f4nus] que concede [Deflect|deflex\u00e3o] e faz a [Armour|armadura] reduzir parte do [ElementalDamage|dano de ataque elemental].",
     "tags": [
       "support",
       "buff",
@@ -24271,6 +24274,39 @@
       "area",
       "physical",
       "duration"
+    ],
+    "tutorial_video": null,
+    "ui_image": null
+  },
+  "Metadata/Items/Gem/SupportGemToxicResidue": {
+    "base_item": {
+      "display_name": "Res\u00edduo T\u00f3xico",
+      "id": "Metadata/Items/Gem/SupportGemToxicResidue",
+      "release_state": "released"
+    },
+    "color": "g",
+    "crafting_level": 3,
+    "crafting_types": [
+      "Adaga e Armadilha"
+    ],
+    "gem_type": "support",
+    "grants_skills": [
+      "SupportToxicResiduePlayer"
+    ],
+    "icon_dds_file": "Art/2DArt/SkillIcons/Support/4k/ToxicResidueSupport.dds",
+    "is_lineage": false,
+    "requirement_weights": {
+      "dexterity": 100,
+      "intelligence": 0,
+      "strength": 0
+    },
+    "skill_name": null,
+    "support_name": null,
+    "support_text": "Refor\u00e7a habilidades que criam nuvens de g\u00e1s [Poison|venenoso], fazendo com que um revestimento de [Poison|veneno] seja aplicado aos [Projectile|proj\u00e9teis] disparados por voc\u00ea ou por seus [Allies|aliados] que atravessem a nuvem. Os [Projectile|proj\u00e9teis] revestidos aplicam [Poison|veneno] ao [Hit|atingir].",
+    "tags": [
+      "support",
+      "projectile",
+      "chaos"
     ],
     "tutorial_video": null,
     "ui_image": null
@@ -27599,7 +27635,6 @@
     ],
     "icon_dds_file": "Art/2DArt/SkillIcons/4k/FluttermothSkillIcon.dds",
     "recommended_supports": [
-      "Metadata/Items/Gems/SupportGemFeedingFrenzy",
       "Metadata/Items/Gems/SupportGemMinionMastery",
       "Metadata/Items/Gems/SupportGemBlind",
       "Metadata/Items/Gems/SupportGemBlindTwo",
@@ -27611,9 +27646,7 @@
       "Metadata/Items/Gems/SupportGemColdExposure",
       "Metadata/Items/Gems/SupportGemPrimalArmament",
       "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
-      "Metadata/Items/Gems/SupportGemPrimalArmamentThree",
-      "Metadata/Items/Gems/SupportGemMeatShield",
-      "Metadata/Items/Gems/SupportGemMeatShieldTwo"
+      "Metadata/Items/Gems/SupportGemPrimalArmamentThree"
     ],
     "requirement_weights": {
       "dexterity": 0,
@@ -30720,6 +30753,7 @@
       "attack",
       "trigger",
       "trap",
+      "projectile",
       "area",
       "duration",
       "payoff",
@@ -31791,6 +31825,7 @@
       "dexterity",
       "intelligence",
       "grants_active_skill",
+      "spell",
       "trap",
       "detonator"
     ],
@@ -34121,7 +34156,7 @@
       "Metadata/Items/Gems/SupportGemSkitterbots",
       "Metadata/Items/Gems/SupportGemExcision",
       "Metadata/Items/Gems/SupportGemMultitrap",
-      "Metadata/Items/Gems/SupportGemPrimalArmamentThree"
+      "Metadata/Items/Gems/SupportGemScatteredFragments"
     ],
     "requirement_weights": {
       "dexterity": 50,
@@ -37826,7 +37861,7 @@
       "Metadata/Items/Gem/SupportGemProfanity",
       "Metadata/Items/Gem/SupportGemSuffuse",
       "Metadata/Items/Gems/SupportGemMartialTempo",
-      "Metadata/Items/Gem/SupportGemDeliberation",
+      "Metadata/Items/Gem/SupportGemToxicResidue",
       "Metadata/Items/Gems/SupportGemChaosInfusion",
       "Metadata/Items/Gems/SupportGemMartialTempoTwo",
       "Metadata/Items/Gem/SupportGemLongFuse",
@@ -37966,7 +38001,7 @@
       "Metadata/Items/Gems/SupportGemBurstingPlague",
       "Metadata/Items/Gem/SupportGemSuffuse",
       "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-      "Metadata/Items/Gems/SupportGemIngenuity",
+      "Metadata/Items/Gem/SupportGemToxicResidue",
       "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
       "Metadata/Items/Gems/SupportGemSecondWindThree",
       "Metadata/Items/Gems/SupportGemCloudOfVipers",
@@ -54855,7 +54890,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Refor\u00e7a habilidades de [Trap|armadilha], fazendo com que elas arremessem uma [Trap|armadilha] adicional, mas causem menos dano. Cada [Trap|armadilha] arremessada gasta um uso de tempo de recarga.",
+    "support_text": "Refor\u00e7a habilidades de [Trap|armadilha], fazendo com que sejam arremessadas [Trap|armadilhas] adicionais, mas reduzindo em um os usos dispon\u00edveis antes do tempo de recarga. Isso pode tornar a habilidade inutiliz\u00e1vel se n\u00e3o houver mais usos dispon\u00edveis.",
     "tags": [
       "support",
       "trap"
@@ -55042,7 +55077,7 @@
     },
     "skill_name": null,
     "support_name": null,
-    "support_text": "Refor\u00e7a qualquer habilidade capaz de [Hit|atingir], fazendo com que [ManaLeech|roube mana] com base no [ElementalDamage|dano elemental] em vez do dano [Physical|f\u00edsico].",
+    "support_text": "Refor\u00e7a qualquer habilidade capaz de [Hit|atingir], fazendo com que [ManaLeech|roube mana] com base no dano [ElementalDamage|elemental] em vez do dano [Physical|f\u00edsico].",
     "tags": [
       "support",
       "lineage"
@@ -56796,6 +56831,38 @@
     "tags": [
       "support",
       "lightning"
+    ],
+    "tutorial_video": null,
+    "ui_image": null
+  },
+  "Metadata/Items/Gems/SupportGemScatteredFragments": {
+    "base_item": {
+      "display_name": "Fragmentos Espalhados",
+      "id": "Metadata/Items/Gems/SupportGemScatteredFragments",
+      "release_state": "released"
+    },
+    "color": "g",
+    "crafting_level": 5,
+    "crafting_types": [
+      "Adaga e Armadilha"
+    ],
+    "gem_type": "support",
+    "grants_skills": [
+      "SupportScatteredFragmentsPlayer"
+    ],
+    "icon_dds_file": "Art/2DArt/SkillIcons/Support/4k/ScatteredFragmentsSupport.dds",
+    "is_lineage": false,
+    "requirement_weights": {
+      "dexterity": 100,
+      "intelligence": 0,
+      "strength": 0
+    },
+    "skill_name": null,
+    "support_name": null,
+    "support_text": "Refor\u00e7a habilidades que criam [Fragment|fragmentos], fazendo com que os [Fragment|fragmentos] sejam lan\u00e7ados com \u00e2ngulos e velocidades altamente vari\u00e1veis e se espalhem por uma \u00e1rea mais ampla.",
+    "tags": [
+      "support",
+      "projectile"
     ],
     "tutorial_video": null,
     "ui_image": null

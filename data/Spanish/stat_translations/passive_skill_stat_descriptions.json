@@ -2502,7 +2502,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Las habilidades pasivas que no sean piedras angulares y que estén en el radio mediano de las habilidades pasivas de piedra angular asignadas se pueden asignar sin que estén conectadas a tu árbol",
+        "string": "Las habilidades pasivas que no sean piedras angulares y que estén en el radio muy grande de las habilidades pasivas de piedra angular asignadas se pueden asignar sin que estén conectadas a tu árbol",
         "reminder_text": null,
         "is_markup": null
       }
@@ -3426,7 +3426,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within its radius",
+        "string": "Conducto de mares tormentosos también [Trigger|activa] Arco eléctrico de los Salmuera cuando usas un [Strike|golpe] dentro de su radio",
         "reminder_text": null,
         "is_markup": null
       }
@@ -9023,6 +9023,42 @@
   {
     "English": null,
     "ids": [
+      "trap_critical_strike_multiplier_+"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[CriticalDamageBonus|Bonificación de daño crítico] aumentada un {0}% con [Trap|trampas]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "unravelling_cycling_buff_every_x_ms"
     ],
     "trade_stats": null,
@@ -9564,7 +9600,7 @@
           [],
           []
         ],
-        "string": "• La habilidad elegida tiene la [Efficiency|eficiencia] del costo de la [Ward|barrera rúnica] aumentada un {0}% y no tiene reserva",
+        "string": "• La habilidad elegida tiene la [Efficiency|eficiencia] del costo de la [Ward|barrera rúnica] aumentada un {0}% y no tiene reserva base",
         "reminder_text": null,
         "is_markup": null
       }

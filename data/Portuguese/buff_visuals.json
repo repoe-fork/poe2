@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "Você tem [SkillSpeed|velocidade de habilidade] e [CooldownRecovery|velocidade de recarga] aumentadas.",
+          "name": "Transitoriedade"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "Você está usando Incineração.",
+          "description": "Sua habilidade Incineração causa mais dano e cobre uma área maior.",
           "name": "Incineração"
         }
       ]
@@ -33513,7 +33521,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Furor"
+          "name": "Sequência de Mortes"
         }
       ]
     },
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -58300,7 +58332,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[Gain|Ganha] dano como dano de [Fire|fogo] adicional.",
+          "description": "[Gain|Ganha] dano como dano [Physical|físico] adicional.",
           "name": "Furor"
         }
       ]
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Você sofre dano [Lightning|elétrico] degenerativo por permanecer no feixe.",
+          "description": "Você sofre dano de [Fire|fogo] degenerativo por permanecer no feixe.",
           "name": "Carne Pulsante"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "O bando infectado anseia por sua carne, causando dano [Physical|físico] degenerativo.",
+          "description": "O bando infectado anseia por carne, causando dano [Physical|físico] degenerativo.",
           "name": "Bando de Ratos"
         }
       ]
@@ -59454,7 +59486,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "A cada instância, você sofre 10% de dano [Physical|físico] e de [Chaos|caos] aumentado.",
+          "description": "A cada instância, o dano [Physical|físico] e de [Chaos|caos] sofrido aumenta 10%.",
           "name": "Revestimento Ácido"
         }
       ]
@@ -61224,22 +61256,6 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "Você inflige Sangue Corrompido aos inimigos.",
-          "name": "Altar do Desgaste de Romira"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "Você inflige Sangue Corrompido aos inimigos.",
-          "name": "Altar do Desgaste de Romira"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "Você causa [BloodLoss|perda de sangue] com [Hit|acertos] [Physical|físicos] e [LifeLeech|rouba] vida com base na [BloodLoss|perda de sangue] do inimigo.",
           "name": "Sangue da Arena"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Você ganha dano como dano físico e é envolvido por um turbilhão de morcegos vampíricos.",
+          "name": "Altar dos Enxames de Romira"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Você ganha dano como dano físico e é envolvido por um turbilhão de morcegos vampíricos.",
+          "name": "Altar dos Enxames de Romira"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Você ganha dano como dano físico e foices dilacerantes cortam periodicamente ao seu redor.",
+          "name": "Altar da Colheita de Romira"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Você ganha dano como dano físico e foices dilacerantes cortam periodicamente ao seu redor.",
+          "name": "Altar da Colheita de Romira"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Você sofre dano [Physical|físico] degenerativo.",
+          "name": "Enxame de Morcegos Vampiros"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "A força vital remanescente de cadáveres próximos é extraída e lançada contra você.",
+          "name": "Até a Última Gota"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Você inflige Sangue Corrompido aos inimigos.",
+          "name": "Altar do Desgaste de Romira"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Você inflige Sangue Corrompido aos inimigos.",
+          "name": "Altar do Desgaste de Romira"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Você foi afetado por [CorruptedBlood|Sangue Corrompido].",
+          "name": "Transfusão Forçada"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Você tem uma chance de infligir [Bleeding|sangramento] ao [Hit|atingir] e ganha dano como dano [Physical|físico] adicional.",
+          "name": "Surto Sanguíneo"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Você tem uma chance de infligir [Bleeding|sangramento] ao [Hit|atingir] e ganha dano como dano [Physical|físico] adicional.",
+          "name": "Surto Sanguíneo"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Você [LifeLeech|rouba vida] a partir de todo dano causado.",
+          "name": "Sede Insaciável"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Você sofre desaceleração e causa dano reduzido.",
+          "name": "Olhar Compulsivo"
         }
       ]
     },

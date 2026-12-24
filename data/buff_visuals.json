@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+          "name": "Transience"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "You are using Incinerate",
+          "description": "Your Incinerate deals more damage and is larger",
           "name": "Incinerate"
         }
       ]
@@ -17401,7 +17409,7 @@
           "buff_id": "shrine_gloom",
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "You gain a portion of Non-Chaos Damage as extra Chaos Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as Chaos Damage. ",
+          "description": "You [Gain] a portion of Non-Chaos Damage as extra [Chaos] Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as [Chaos] Damage. ",
           "name": "Gloom Shrine"
         },
         {
@@ -17433,7 +17441,7 @@
           "buff_id": "shrine_arakaali",
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "You have increased Chaos Damage, gain some Physical and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.",
+          "description": "You have increased Chaos Damage, [Gain] some [Physical] and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.",
           "name": "Arakaali Shrine"
         }
       ]
@@ -17452,7 +17460,7 @@
           "buff_id": null,
           "buff_category": "Spell shrine",
           "item": null,
-          "description": "You gain Damage as Fire Damage and Meteors rain down around you.",
+          "description": "You [Gain] Damage as [Fire] Damage and Meteors rain down around you.",
           "name": "Meteoric Shrine"
         },
         {
@@ -17479,7 +17487,7 @@
           "buff_id": null,
           "buff_category": "Spell shrine",
           "item": null,
-          "description": "You gain Damage as Lightning Damage and bolts strike the ground around you.",
+          "description": "You [Gain] Damage as [Lightning] Damage and bolts strike the ground around you.",
           "name": "Tempest Shrine"
         },
         {
@@ -17506,7 +17514,7 @@
           "buff_id": null,
           "buff_category": "Spell shrine",
           "item": null,
-          "description": "You gain Damage as Cold Damage and freezing shards fire around you in a spiral.",
+          "description": "You [Gain] Damage as [Cold] Damage and freezing shards fire around you in a spiral.",
           "name": "Freezing Shrine"
         },
         {
@@ -17541,7 +17549,7 @@
           "buff_id": null,
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "You gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.",
+          "description": "You [Gain] Damage as [Chaos] Damage and slain enemies can explode dealing [Chaos] Damage based on their maximum Life.",
           "name": "Gloom Shrine"
         },
         {
@@ -31813,7 +31821,7 @@
           "buff_id": null,
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "You gain a portion of Non-Chaos Damage as extra Chaos Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as Chaos Damage. ",
+          "description": "You [Gain] a portion of Non-Chaos Damage as extra [Chaos] Damage and Enemies you Kill have a chance to Explode, dealing a portion of their Maximum Life as [Chaos] Damage. ",
           "name": "Gloom Shrine"
         }
       ]
@@ -42972,7 +42980,7 @@
           "buff_id": null,
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "You have increased Chaos Damage, gain some Physical and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.",
+          "description": "You have increased Chaos Damage, [Gain] some [Physical] and Elemental Damage as Extra Chaos Damage and take reduced damage from Damage Over Time.",
           "name": "Arakaali Shrine"
         }
       ]
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -51676,7 +51708,7 @@
           "buff_id": "shrine_fire_2",
           "buff_category": "Spell shrine",
           "item": null,
-          "description": "You gain Damage as Fire Damage and Meteors rain down around you.",
+          "description": "You [Gain] Damage as [Fire] Damage and Meteors rain down around you.",
           "name": "Meteoric Shrine"
         }
       ]
@@ -51695,7 +51727,7 @@
           "buff_id": "shrine_lightning_2",
           "buff_category": "Spell shrine",
           "item": null,
-          "description": "You gain Damage as Lightning Damage and bolts strike the ground around you.",
+          "description": "You [Gain] Damage as [Lightning] Damage and bolts strike the ground around you.",
           "name": "Tempest Shrine"
         }
       ]
@@ -51714,7 +51746,7 @@
           "buff_id": "shrine_cold_2",
           "buff_category": "Spell shrine",
           "item": null,
-          "description": "You gain Damage as Cold Damage and freezing shards fire around you in a spiral.",
+          "description": "You [Gain] Damage as [Cold] Damage and freezing shards fire around you in a spiral.",
           "name": "Freezing Shrine"
         }
       ]
@@ -51733,7 +51765,7 @@
           "buff_id": "shrine_gloom_2",
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "You gain Damage as Chaos Damage and slain enemies can explode dealing Chaos Damage based on their maximum Life.",
+          "description": "You [Gain] Damage as [Chaos] Damage and slain enemies can explode dealing [Chaos] Damage based on their maximum Life.",
           "name": "Gloom Shrine"
         }
       ]
@@ -58578,7 +58610,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "You are Gaining Damage as [Fire] with [Attack|Attacks].",
+          "description": "You [Gain] Damage as [Fire] with [Attack|Attacks].",
           "name": "Font of Anger"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "The infected swarm hungers for your flesh, dealing [Physical] damage over time.",
+          "description": "The infected swarm hungers for flesh, dealing [Physical] damage over time.",
           "name": "Swarm of Rats"
         }
       ]
@@ -59454,7 +59486,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Each stack causes you to take 10% Increased [Physical] and [Chaos] Damage.",
+          "description": "Each stack causes 10% increased [Physical] and [Chaos] Damage taken.",
           "name": "Acidic Coating"
         }
       ]
@@ -61224,22 +61256,6 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "You are applying Corrupted Blood to enemies",
-          "name": "Romira's Detrition Shrine"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "You are applying Corrupted Blood to enemies",
-          "name": "Romira's Detrition Shrine"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
@@ -61645,7 +61661,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "More [BuffEffect|Effect] of  [Poison] on this target.",
+          "description": "More [BuffEffect|Effect] of [Poison] on this target.",
           "name": "Festering Wounds"
         }
       ]
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "You cause [BloodLoss|Blood Loss] with [Physical] [Hit|Hits] and [LifeLeech|Leech] Life based on enemy [BloodLoss|Blood Loss].",
           "name": "Blood of the Arena"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Extra [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+          "name": "Romira's Swarming Shrine"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+          "name": "Romira's Swarming Shrine"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+          "name": "Romira's Reaping Shrine"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+          "name": "Romira's Reaping Shrine"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are taking [Physical] damage over time.",
+          "name": "Vampire Bat Swarm"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "The remaining lifeforce of nearby corpses is extracted and launched at you.",
+          "name": "Every Last Drop"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "You are applying [CorruptedBlood|Corrupted Blood] to enemies",
+          "name": "Romira's Detrition Shrine"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Applies [CorruptedBlood|Corrupted Blood] to enemies",
+          "name": "Romira's Detrition Shrine"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are being inflicted with [CorruptedBlood|Corrupted Blood]",
+          "name": "Forced Transfusion"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+          "name": "Sanguine Surge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+          "name": "Sanguine Surge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "You [LifeLeech|Leech Life] from all damage you deal.",
+          "name": "Quenchless Thirst"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "You are slower and deal reduced damage.",
+          "name": "Compulsive Glare"
         }
       ]
     },

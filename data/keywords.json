@@ -552,7 +552,7 @@
     "term": "Bulwark"
   },
   "BuriedBlade": {
-    "definition": "Buried Blade is a [Trigger|Triggered] skill which is [Trigger|Triggered] certain skills and effects, such as Earthrend.\r\n\r\nIt makes a blade emerge from the ground, damaging nearby enemies and persisting for a duration. These Blades can be charged by [Chain|Chaining] [Lightning] beams, causing them to fire their own [Chain] [Lightning] at nearby targets.",
+    "definition": "Buried Blade is a [Trigger|Triggered] skill which is [Trigger|Triggered] by certain skills and effects, such as Earthrend.\r\n\r\nIt makes a blade emerge from the ground, damaging nearby enemies and persisting for a duration. These Blades can be charged by [Chain|Chaining] [Lightning] beams, causing them to fire their own [Chain] [Lightning] at nearby targets.",
     "term": "Buried Blade"
   },
   "Burning": {
@@ -735,6 +735,10 @@
     "definition": "A Beast takes 100% more Lightning Damage.",
     "term": "Beast"
   },
+  "ConquerorsBloodboundEssence": {
+    "definition": "",
+    "term": ""
+  },
   "ConquerorsDamageCold": {
     "definition": "Deals 100% more Damage to Troops Vulnerable to Cold.\nDeals 50% less Damage to Troops Resistant to Cold",
     "term": "Cold Damage"
@@ -766,6 +770,10 @@
   "ConquerorsRecruitmentOutpost": {
     "definition": "Completing a Map connected to a Recruitment Outpost will allow you to recruit Troops from it. Once recruited, they can be used as part of your Army during [EndgameMissions|Endgame Missions].\r\n\r\nThe difficulty of the connected Map when completed determines the number of Troops made available.",
     "term": "Recruitment Outpost"
+  },
+  "ConquerorsSanguarEssence": {
+    "definition": "",
+    "term": ""
   },
   "ConquerorsSiphoned": {
     "definition": "50% less Life",
@@ -1204,7 +1212,7 @@
     "term": "Eldritch Battery"
   },
   "ElectrifiedImpale": {
-    "definition": "Electrified Impales behave identically to [Impale], except that when Extracted they add unscalable [Lightning] damage instead of [Physical] damage, and cause an explosion that deals unscalable [Lightning] damage equal to 40% of the stored damage to the target and all other targets within 1.5 metres. This explosion can [Electrocute].",
+    "definition": "Electrified Impales behave identically to [Impale], except that when Extracted they add unscalable [Lightning] damage instead of [Physical] damage, cause an explosion that deals unscalable [Lightning] damage equal to 40% of the stored damage to the target and all other targets within 1.5 metres, and fire a [Lightning] beam at an enemy within 8 metres dealing the same damage. The damage of the explosion and beam can [Electrocute].",
     "term": "Electrified Impale"
   },
   "Electrocute": {
@@ -1318,6 +1326,14 @@
   "Enraged": {
     "definition": "Enraged is a [Buff] that grants 25% [Toughness] and 25% increased damage.",
     "term": "Enraged"
+  },
+  "EnrichedBloodstoneAmulet": {
+    "definition": "",
+    "term": ""
+  },
+  "EnrichedCrimsonAmulet": {
+    "definition": "",
+    "term": ""
   },
   "EquipArmour": {
     "definition": "Equippable Armours are pieces of equipment that you can wear to provide various defences. Equippable Armours include Helmets, Body Armours, Gloves, Boots, [Shield|Shields] and [Focus|Foci].",
@@ -2059,6 +2075,10 @@
     "definition": "You lose this much less [Honour].\r\nMaximum Honour Resistance is capped at 75% by default and cannot be higher than 90%.",
     "term": "Honour Resistance"
   },
+  "HulkingForm": {
+    "definition": "Hulking Form Grants:\r\n\u2022 7% increased Maximum Life\r\n\u2022 [Gain] 10% of Damage as Extra [Physical] Damage\r\n\u2022 10% increased Area of Effect for [Attack|Attacks]\r\n\r\nMaximum 1 Hulking Form",
+    "term": "Hulking Form"
+  },
   "IceArchon": {
     "definition": "Ice Archon is a type of [Archon] [Buff]. It grants:\r\n\u2022 25% more [Cold] Damage with [Spell|Spells]\r\n\u2022 [StatConversion|Convert] 100% of [ElementalDamage|Elemental] Damage with [Spell|Spells] to [Cold] Damage\r\n\u2022 Cannot deal [Cold|Non-Cold] Damage with [Spell|Spells]\r\n\u2022 [Hit|Hits] with [Spell|Spells] cause 100% more [Freeze] Buildup\r\n\r\nUsing a non-instant [Attack] causes Ice Archon to be removed immediately.",
     "term": "Ice Archon"
@@ -2392,7 +2412,7 @@
     "term": "Killing Blow"
   },
   "Killstreak": {
-    "definition": "Killstreak causes you to become stronger the more monsters you kill within an area, unlocking bonuses at the milestones below.\r\n\r\nMilestone rewards are permanent within each area. If you go 8 seconds without killing an enemy, your Killstreak resets to the highest milestone you've achieved.\r\n\r\nMilestones:\r\n\u2022 25: 15% More [Evasion] and [EnergyShield|Energy Shield]\r\n\u2022 60: Gain 20 [ReapersTouch|Reapers Touch] (once per area)\r\n\u2022 100: Gain 5 life on [OpeningBlow|Opening Blow]\r\n\u2022 150: Enemies in your [Presence] are [Haunted]\r\n\u2022 250: 8% increased [SkillSpeed|Skill Speed]\r\n\u2022 400: [Intimidate] enemies in your [Presence] on kill\r\n\u2022 600: Gain 5% increased [Critical|Critical Hit] chance per second up to 40%, resetting when you [Critical|Critically Hit]\r\n\u2022 800: 50% increased [OpeningBlow|Opening Blow] Threshold\r\n\u2022 1000: [CullingStrike|Culling Strike] against [Rarity|Unique] Enemies, with 100% increased [CullingStrike|Culling Strike] Threshold",
+    "definition": "Killstreak causes you to become stronger the more monsters you kill within an area, unlocking bonuses at the milestones below.\r\n\r\nMilestone rewards are permanent within each area. If you go 8 seconds without killing an enemy, your Killstreak resets to the highest milestone you've achieved.\r\n\r\nMilestones:\r\n\u2022 25: 15% More [Evasion] and [EnergyShield|Energy Shield]\r\n\u2022 60: Gain 20 [ReapersTouch|Reapers Touch] (once per area)\r\n\u2022 100: Gain 5 life on [OpeningBlow|Opening Blow]\r\n\u2022 150: 30% increased Damage\r\n\u2022 200: Enemies in your [Presence] are\r\n[Haunted] for 4 seconds\r\n\u2022 250: 8% increased [SkillSpeed|Skill Speed]\r\n\u2022 350: [Intimidate] enemies in your [Presence] on kill\r\n\u2022 450: 10% increased Movement Speed\r\n\u2022 600: Gain 5% increased [Critical|Critical Hit] chance per second up to 40%, resetting when you [Critical|Critically Hit]\r\n\u2022 800: 50% increased [OpeningBlow|Opening Blow] Threshold\r\n\u2022 1000: [CullingStrike|Culling Strike] against [Rarity|Unique] Enemies, with 100% increased [CullingStrike|Culling Strike] Threshold",
     "term": "Killstreak"
   },
   "KineticRing": {
@@ -3640,7 +3660,7 @@
     "term": "The Realmgate"
   },
   "ReapersTouch": {
-    "definition": "You can have up to 100 Reaper's Touch.\r\n\r\nYou lose 1 Reaper's Touch if able when [Hit|Hitting] a [MonsterRarity|Normal] or [MonsterRarity|Magic] target to give that [Hit] [CullingStrike|Culling Strike] and infinite [CullingStrike|Culling Strike] threshold.\r\n\r\nAll Reaper's Touch is lost if you go 10 seconds without gaining any.",
+    "definition": "You can have up to 100 Reaper's Touch.\r\n\r\nYou lose 1 Reaper's Touch if able when [Hit|Hitting] a [MonsterRarity|Normal] or [MonsterRarity|Magic] target to give that [Hit] [CullingStrike|Culling Strike] and infinite [CullingStrike|Culling Strike] threshold.\r\n\r\nAll Reaper's Touch is lost if you go 15 seconds without gaining any.",
     "term": "Reaper's Touch"
   },
   "Rearm": {
@@ -4332,7 +4352,7 @@
     "term": "Toxic Rune"
   },
   "Trap": {
-    "definition": "Traps are [Two-Handed] ranged weapons that require [Dexterity] and [Intelligence] to equip.\r\n\r\nTraps cannot be used to [Attack] directly. Instead, they can be thrown to a target location, where they will arm after a short delay. Once it is armed, nearby enemies will [Trigger] the Trap. Trap Skills tend to be area of effect explosions, and have cooldowns that can store multiple uses.\r\n\r\nBy default:\r\n\u2022 Traps arm 0.4 seconds after landing, affected by modifiers to [DetonationTime|Detonation Time]\r\n\u2022 Armed Traps [Trigger] if there is an enemy within 1.6 metres of them\r\n\u2022 Your Trap [Limit] is 5\r\n\r\nTraps will not [Trigger] while you are in [Stealth], but throwing a Trap does not break [Stealth]. Entering [Stealth] causes Traps to regain a cooldown use.\r\n\r\nIf multiple Traps would [Trigger] at the same time (such as when you break [Stealth]), they [Trigger] in the order in which they were placed with a short delay between each.",
+    "definition": "Traps are [Two-Handed] ranged weapons that require [Dexterity] and [Intelligence] to equip.\r\n\r\nTraps cannot be used to [Attack] directly. Instead, they can be thrown to a target location, where they will arm after a short delay. Once it is armed, nearby enemies will [Trigger] the Trap. Trap Skills tend to be area of effect explosions, and have cooldowns that can store multiple uses.\r\n\r\nBy default:\r\n\u2022 Traps arm 0.4 seconds after landing, affected by modifiers to [DetonationTime|Detonation Time]\r\n\u2022 Armed Traps [Trigger] if there is an enemy within 1.6 metres of them\r\n\u2022 Your Trap [Limit] is 7\r\n\r\nTraps will not [Trigger] while you are in [Stealth], but throwing a Trap does not break [Stealth]. Entering [Stealth] causes Traps to regain a cooldown use.\r\n\r\nIf multiple Traps would [Trigger] at the same time (such as when you break [Stealth]), they [Trigger] in the order in which they were placed with a short delay between each.",
     "term": "Traps"
   },
   "TrarthanRebellionTechnique": {

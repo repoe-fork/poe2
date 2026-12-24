@@ -687,6 +687,60 @@
     "type_id": "Rune",
     "type_name": "[Rune|Rune]"
   },
+  "Metadata/Items/SoulCores/IdolBat": {
+    "categories": {
+      "Boots": {
+        "bonded_stat_text": [
+          "Regenerate 2% of maximum Life per second while Sprinting"
+        ],
+        "bonded_stats": [
+          {
+            "id": "life_regeneration_per_minute_%_while_sprinting",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Drop [BloodGround|Blood Ground] while moving, dealing 25% of your\nmaximum Life per second as [Physical] Damage"
+        ],
+        "stats": [
+          {
+            "id": "bat_idol_drop_blood_ground_while_moving",
+            "local": false
+          }
+        ],
+        "target": [
+          "Bottes"
+        ]
+      },
+      "Sceptre": {
+        "bonded_stat_text": [
+          "Minions [LifeLeech|Leeching] Life from their [Hit|Hits] also causes\nyou to [LifeLeech|Leech] 25% of that much Life"
+        ],
+        "bonded_stats": [
+          {
+            "id": "minion_life_leeched_from_hits_also_leeches_x%_to_parent",
+            "local": false
+          }
+        ],
+        "stat_text": [
+          "Minions [LifeLeech|Leech] 8% of [Physical] [Attack] Damage as Life"
+        ],
+        "stats": [
+          {
+            "id": "minion_base_life_leech_from_physical_attack_damage_permyriad",
+            "local": false
+          }
+        ],
+        "target": [
+          "Sceptres"
+        ]
+      }
+    },
+    "limit": "1",
+    "required_level": 50,
+    "type_id": "Idol",
+    "type_name": "[Idol|Idole]"
+  },
   "Metadata/Items/SoulCores/IdolCorrupted1": {
     "categories": {
       "Martial Weapon Wand or Staff": {

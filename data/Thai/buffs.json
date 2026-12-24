@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "คุณมี[SkillSpeed|ความเร็วในการใช้สกิล]และ[CooldownRecovery|ความเร็วในการฟื้นฟูคูลดาวน์] เพิ่มขึ้น",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "ชั่วพริบตา",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -7648,7 +7648,7 @@
   "rampage_stack": {
     "description": "",
     "invisible": false,
-    "name": "แรมเพจ",
+    "name": "สังหารต่อเนื่อง",
     "removable": false,
     "stats": [],
     "visuals": "killstreak",
@@ -14389,7 +14389,7 @@
   "old_decay": {
     "description": "ดีบัฟ สร้างความเสียหาย [Chaos|เคออส] ต่อเนื่อง",
     "invisible": false,
-    "name": "เสื่อมสลาย",
+    "name": "DNT",
     "removable": false,
     "stats": [
       "base_chaos_damage_taken_per_minute"
@@ -15077,7 +15077,7 @@
     "stack_limit": null
   },
   "cover_in_ash": {
-    "description": "ความเร็วในการเคลื่อนที่ [Slow|เชื่องช้า]ลง และได้รับความเสียหาย [Fire|ไฟ] เพิ่มขึ้น",
+    "description": "ดีบัฟนี้เพิ่ม[BuffMagnitude|จำนวนค่า]ของสถานะ[Flammability|ไวไฟ]ที่สร้างต่อเป้าหมาย",
     "invisible": false,
     "name": "อาบขี้เถ้า",
     "removable": false,
@@ -31519,7 +31519,7 @@
   "spear_sandstorm": {
     "description": "คุณอยู่ใน พายุทราย ทำให้คุณมีความเร็วในการเคลื่อนที่ ลดลง และติดสถานะ [Blind|ตาบอด]",
     "invisible": false,
-    "name": "ลมวน",
+    "name": "ลมกรด",
     "removable": false,
     "stats": [
       "movement_speed_+%_final_from_whirling_slash_storm"
@@ -33099,7 +33099,7 @@
     "stack_limit": null
   },
   "flame_link_source": {
-    "description": "คุณเสริมความเสียหาย ไฟ ให้กับ เป้าหมายที่ประสาน",
+    "description": "คุณมอบความเสียหาย [Fire|ไฟ] เสริมให้กับการ[Attack|โจมตี]ของเป้าหมายที่คุณ[Link|ประสาน]",
     "invisible": false,
     "name": "ประสานเพลิง",
     "removable": false,
@@ -33111,7 +33111,7 @@
     "stack_limit": null
   },
   "flame_link_target": {
-    "description": "คุณมีการเสริมความเสียหาย ไฟ",
+    "description": "บัฟนี้เสริมความเสียหาย [Fire|ไฟ] ให้กับการ[Attack|โจมตี]",
     "invisible": false,
     "name": "ประสานเพลิง",
     "removable": true,
@@ -38768,9 +38768,9 @@
     "stack_limit": null
   },
   "eternal_mana_tempest_buff": {
-    "description": "Your spells are empowered with lightning damage.",
+    "description": "เวทของคุณได้รับการเสริมพลังด้วยความเสียหายสายฟ้า",
     "invisible": false,
-    "name": "Mana Battery",
+    "name": "แบตเตอรี่มานา",
     "removable": false,
     "stats": [
       "non_skill_base_all_damage_%_to_gain_as_lightning_with_spells",
@@ -38784,9 +38784,9 @@
     "stack_limit": null
   },
   "eternal_mana_tempest_buff_effect": {
-    "description": "10% increased Mana Battery effect per stack.",
+    "description": "ผลของแบตเตอรี่มานา เพิ่มขึ้น 10% ต่อระดับ",
     "invisible": false,
-    "name": "Growing Power",
+    "name": "พลังที่เพิ่มพูน",
     "removable": false,
     "stats": [],
     "visuals": "eternal_mana_tempest_buff_effect",
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "คุณกำลังใช้ เผาให้สิ้น (Incinerate)",
+    "description": "เผาให้สิ้นของคุณ สร้างความเสียหาย เพิ่มขึ้น อีก และมีขนาดใหญ่ขึ้น",
     "invisible": false,
     "name": "เผาให้สิ้น",
     "removable": false,
@@ -44205,7 +44205,7 @@
     "stack_limit": null
   },
   "overwhelming_pressure_aura": {
-    "description": "ลดความยากในการติดสถานะ [EnemyStunThreshold|สตัน] และ [AilmentThreshold|สถานะเจ็บป่วย]",
+    "description": "ความยากในการติดสถานะ [EnemyStunThreshold|สตัน] และ [AilmentThreshold|สถานะเจ็บป่วย] ลดลง อีก",
     "invisible": false,
     "name": "ปรากฏกายท่วมท้น",
     "removable": false,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -45433,9 +45434,9 @@
     "stack_limit": null
   },
   "corrupted_boil_reservation": {
-    "description": "[DNT-UNUSED] Enemies in your [Presence] accumulate blood boils periodically. When they die, the boils pop applying [CorruptedBlood|Corrupted Blood] to targets near them.",
+    "description": "DNT",
     "invisible": false,
-    "name": "[DNT-UNUSED] Corrupted Boil",
+    "name": "DNT",
     "removable": false,
     "stats": [],
     "visuals": "corrupted_boil",
@@ -47926,9 +47927,9 @@
     "stack_limit": null
   },
   "cloud_of_vipers_attached_viper": {
-    "description": "Movement speed [Slow|Slowed] by each attached Viper.",
+    "description": "อสรพิษแต่ละตัวที่เกาะอยู่ทำให้ความเร็วในการเคลื่อนที่[Slow|เชื่องช้า]ลง",
     "invisible": false,
-    "name": "Cloud of Vipers",
+    "name": "กลุ่มเมฆอสรพิษ",
     "removable": false,
     "stats": [
       "cloud_of_vipers_movement_speed_+%_final"
@@ -48628,9 +48629,9 @@
     "stack_limit": null
   },
   "elemental_shred": {
-    "description": "[DNT-UNUSED] Description.",
+    "description": "DNT",
     "invisible": false,
-    "name": "[DNT-UNUSED] Elemental Shred",
+    "name": "DNT",
     "removable": false,
     "stats": [
       "base_resist_all_elements_%"
@@ -48683,7 +48684,7 @@
     "stack_limit": null
   },
   "toxic_domain_buff": {
-    "description": "สกิลของคุณมีค่าใช้งาน เพิ่มขึ้น คุณฟื้นฟูพลังชีวิต และการ[Attack|โจมตี]ด้วย[Projectile|โพรเจกไทล์]ของคุณจะสร้างตุ่มพิษบนศัตรูที่ถูก[Hit|ปะทะ]",
+    "description": "สกิลของคุณมีค่าใช้งาน เพิ่มขึ้น คุณฟื้นฟูพลังชีวิต และการ[Attack|โจมตี]ด้วย[Projectile|โพรเจกไทล์]ของคุณจะสร้างตุ่มพิษบนศัตรูที่ถูก[Hit|ปะทะ] เมื่อใช้[Plant|สกิลต้นไม้] สกิลนั้นจะ[Plant|งอกเงย]",
     "invisible": false,
     "name": "พิษบานสะพรั่ง",
     "removable": false,
@@ -49644,7 +49645,7 @@
   "chaos_infusion": {
     "description": "",
     "invisible": false,
-    "name": "Chaos Infusion",
+    "name": "ชุบพลังเคออส",
     "removable": false,
     "stats": [],
     "visuals": "chaos_infusion",
@@ -50796,7 +50797,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_archer": {
-    "description": "วิญญาณชนิดนี้มอบโอกาส[Pierce|เจาะทะลุ] 25% ต่อจำนวนวิญญาณ",
+    "description": "วิญญาณชนิดนี้มอบ[Surpassing|โอกาสที่ไม่จำกัดอยู่ที่ 100%]ในการ[Pierce|เจาะทะลุ]เป้าหมาย +25% ต่อวิญญาณหนึ่งดวง",
     "invisible": false,
     "name": "วิญญาณใต้พิภพ",
     "removable": false,
@@ -52320,7 +52321,7 @@
   "winter_fusilade_charge_count": {
     "description": "",
     "invisible": false,
-    "name": "Shard of Winter Stages",
+    "name": "ระดับสะเก็ดเหมันต์",
     "removable": false,
     "stats": [],
     "visuals": "winter_fusilade_projectile_count",
@@ -52332,7 +52333,7 @@
   "blood_moon_charge_count": {
     "description": "",
     "invisible": false,
-    "name": "Arohongui's Blood Moon Stages",
+    "name": "ระดับจันทร์สีเลือดของอะโรฮอนงุย",
     "removable": false,
     "stats": [],
     "visuals": "blood_moon_projectile_count",
@@ -53165,7 +53166,7 @@
   "red_queens_visage_debuff": {
     "description": "",
     "invisible": false,
-    "name": "[DNT-UNUSED] get zapped idiot",
+    "name": "DNT",
     "removable": false,
     "stats": [],
     "visuals": "ignited",
@@ -55785,9 +55786,9 @@
     "stack_limit": null
   },
   "magic_barrier": {
-    "description": "[Deflect|Deflected] taken [Hit|Hits].\r\nLose 1 Magic Barrier when taking damage from a [Deflect|Deflected] [Hit].",
+    "description": "[Deflect|ปัดป้อง]การ[Hit|ปะทะ]ที่คุณได้รับ\r\nสูญเสียบาเรียมนตรา 1 ชั้นเมื่อได้รับความเสียหายจากการ[Hit|ปะทะ]ที่[Deflect|ปัดป้อง]",
     "invisible": false,
-    "name": "Magic Barrier",
+    "name": "บาเรียมนตรา",
     "removable": false,
     "stats": [
       "has_magic_barrier_buff",
@@ -55971,9 +55972,9 @@
     "stack_limit": null
   },
   "entropic_wasting": {
-    "description": "You are taking [Chaos] damage over time.",
+    "description": "คุณได้รับความเสียหาย [Chaos|เคออส] ต่อเนื่อง",
     "invisible": false,
-    "name": "Entropic Wasting",
+    "name": "สูญสลายโรยรา",
     "removable": false,
     "stats": [],
     "visuals": "entropic_wasting",
@@ -56108,7 +56109,7 @@
     "stack_limit": null
   },
   "stone_ward_buff": {
-    "description": "Stores some of the [Physical] damage that you prevent from [Hit|Hits] you take.",
+    "description": "เก็บความเสียหาย [Physical|กายภาพ] บางส่วนที่คุณป้องกันได้จากการ[Hit|ปะทะ]ที่คุณได้รับ",
     "invisible": false,
     "name": "วอร์ดศิลา",
     "removable": false,
@@ -56345,9 +56346,9 @@
     "stack_limit": null
   },
   "avatar_of_corruption_stacks": {
-    "description": "[DNT-UNUSED] avatar_of_corruption_stacks",
+    "description": "DNT",
     "invisible": false,
-    "name": "[DNT-UNUSED] avatar_of_corruption_stacks",
+    "name": "DNT",
     "removable": false,
     "stats": [],
     "visuals": "avatar_of_corruption_stacks",
@@ -56435,7 +56436,7 @@
     "stack_limit": null
   },
   "fury": {
-    "description": "นำความเสียหายไป[Gain|เสริมเป็น]ความเสียหาย [Fire|ไฟ] เพิ่มเติม",
+    "description": "นำความเสียหายไป[Gain|เสริมเป็น]ความเสียหาย [Physical|กายภาพ] เพิ่มเติม",
     "invisible": false,
     "name": "โทสะ",
     "removable": false,
@@ -56658,9 +56659,9 @@
     "stack_limit": null
   },
   "daressos_dance": {
-    "description": "Each Daresso's Dance causes you to Gain [Deflect|Deflection Rating] equal to 10% of [Evasion|Evasion Rating] and 2% increased [SkillSpeed|Skill Speed].",
+    "description": "ดาเรสโซ่ร่ายรำแต่ละระดับมอบ[Deflect|อัตราการปัดป้อง]เท่ากับ 10% ของ[Evasion|อัตราการหลบหลีก] และทำให้คุณมี[SkillSpeed|ความเร็วในการใช้สกิล] เพิ่มขึ้น 2%",
     "invisible": false,
-    "name": "Daresso's Dance",
+    "name": "ดาเรสโซ่ร่ายรำ",
     "removable": false,
     "stats": [
       "base_deflection_rating_%_of_evasion_rating",
@@ -57615,7 +57616,7 @@
     "stack_limit": null
   },
   "the_beast_boss_beam": {
-    "description": "คุณได้รับความเสียหาย [Lightning|สายฟ้า] ต่อเนื่องขณะยืนอยู่ในลำแสง",
+    "description": "คุณได้รับความเสียหาย [Fire|ไฟ] ต่อเนื่องขณะยืนอยู่ในลำแสง",
     "invisible": false,
     "name": "มวลเนื้อไหลบ่า",
     "removable": false,
@@ -57751,7 +57752,7 @@
   "sandstorm_waltz_stages": {
     "description": "",
     "invisible": false,
-    "name": "Siege of Sands Stages",
+    "name": "ระดับทรายล้อมเมือง",
     "removable": false,
     "stats": [],
     "visuals": "sandstorm_waltz_stage",
@@ -57761,9 +57762,9 @@
     "stack_limit": null
   },
   "time_reprieve": {
-    "description": "[Slow|Slows] target.",
+    "description": "ทำให้เป้าหมาย[Slow|เชื่องช้า]ลง",
     "invisible": true,
-    "name": "Reprieve",
+    "name": "คลายทุกข์",
     "removable": false,
     "stats": [
       "action_speed_+%_final_from_time_reprieve"
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "ฝูงหนูติดเชื้อกระหายเนื้อของคุณ สร้างความเสียหาย [Physical|กายภาพ] ต่อเนื่อง",
+    "description": "ฝูงหนูติดเชื้อกระหายเนื้อ สร้างความเสียหาย [Physical|กายภาพ] ต่อเนื่อง",
     "invisible": false,
     "name": "ฝูงหนู",
     "removable": false,
@@ -57886,7 +57887,7 @@
   "summon_spirits_of_solerai_buff": {
     "description": "",
     "invisible": false,
-    "name": "Spirits of Solerai",
+    "name": "วิญญาณแห่งโซเลอร์ไร",
     "removable": false,
     "stats": [],
     "visuals": "raging_spirits_buff",
@@ -58048,7 +58049,7 @@
     "stack_limit": null
   },
   "agility": {
-    "description": "Grants the benefits of [Sprint|Sprinting].",
+    "description": "ทำให้ได้รับประโยชน์ของการ[Sprint|วิ่ง]",
     "invisible": false,
     "name": "ความคล่องแคล่ว",
     "removable": false,
@@ -58063,9 +58064,9 @@
     "stack_limit": null
   },
   "empowered_medallion": {
-    "description": "Increases bonuses gained from your [Equipped] Amulet.",
+    "description": "เพิ่มโบนัสที่ได้รับจากสร้อยที่คุณ[Equipped|สวมใส่]",
     "invisible": false,
-    "name": "Empowered Medallion",
+    "name": "เหรียญตราเสริมฤทธิ์",
     "removable": false,
     "stats": [
       "equipped_amulet_effect_of_bonuses_+%"
@@ -58228,7 +58229,7 @@
     "stack_limit": null
   },
   "engulfed_in_darkness": {
-    "description": "เป้าหมาย[Blind|ตาบอด]และมอบ[Darkness|ความมืด] 1 หน่วยหากถูก[Impale|ทิ่มแทง]\r\nสกิล[EngulfInDarkness|อาบความมืด]จะระเบิดเมื่อเข้าเงื่อนไขบางอย่าง สร้างความเสียหาย [Chaos|เคออส] และสร้าง[Remnant|หยาด][Darkness|ความมืด]",
+    "description": "เป้าหมายจะ[Blind|ตาบอด] มอบ[Darkness|ความมืด] 1 หน่วยหากถูก[Impale|ทิ่มแทง] และจะระเบิดเมื่อเข้าเงื่อนไขบางอย่าง",
     "invisible": false,
     "name": "อาบความมืด",
     "removable": false,
@@ -58509,9 +58510,9 @@
     "stack_limit": null
   },
   "warcry_physical_dark_whispers": {
-    "description": "เมื่อศัตรูได้รับความเสียหาย [Physical|กายภาพ] ศัตรูตัวอื่นๆ ที่ติด[Debuff|ดีบัฟ]นี้จะ[LifeLoss|สูญเสียพลังชีวิต]เท่ากับความเสียหายที่ได้รับ",
+    "description": "เมื่อศัตรูได้รับความเสียหาย [Chaos|เคออส] ศัตรูตัวอื่นๆ ที่ติด[Debuff|ดีบัฟ]นี้จะ[LifeLoss|สูญเสียพลังชีวิต]ตามความเสียหายที่ศัตรูตัวดังกล่าวได้รับ",
     "invisible": false,
-    "name": "Whispers of the Damned",
+    "name": "เสียงกระซิบผู้ต้องสาป",
     "removable": false,
     "stats": [],
     "visuals": "warcry_physical_dark_whispers",
@@ -59954,9 +59955,9 @@
     "stack_limit": null
   },
   "blood_sacrament": {
-    "description": "[Attack] [Hit|Hits] always inflict [Bleeding].\r\nEnemies in your [Presence] gain [CorruptedBlood|Corrupted Blood] every second.",
+    "description": "การ[Hit|ปะทะ]ด้วยการ[Attack|โจมตี]จะสร้างสถานะ[Bleeding|เลือดไหล]เสมอ\r\nศัตรูใน[Presence|ระยะปรากฏกาย]ของคุณได้รับ[CorruptedBlood|โลหิตมลทิน]ทุกวินาที",
     "invisible": false,
-    "name": "Blood Sacrament",
+    "name": "สัตยาบันโลหิต",
     "removable": false,
     "stats": [
       "attacks_inflict_bleeding_on_hit",
@@ -60115,9 +60116,9 @@
     "stack_limit": null
   },
   "stunforged_anvil": {
-    "description": "Grants [ForgedInFlame|Forged in Flame] when target is [Hit] by a [Strike].",
+    "description": "มอบสถานะ[ForgedInFlame|หลอมด้วยเพลิง]เมื่อเป้าหมายถูก[Hit|ปะทะ]ด้วยการ[Strike|ฟาด]",
     "invisible": false,
-    "name": "Stunforged",
+    "name": "หลอมสตัน",
     "removable": false,
     "stats": [
       "has_stunforged_anvil"
@@ -60143,7 +60144,7 @@
   "maligaros_perfection_stack_count": {
     "description": "",
     "invisible": false,
-    "name": "Maligaro's Extraction",
+    "name": "การสกัดของมาลิกาโร",
     "removable": false,
     "stats": [],
     "visuals": "maligaros_perfection_stack_count",
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "การ[Hit|ปะทะ] สร้าง[CorruptedBlood|โลหิตมลทิน] เท่ากับ 25% ของ ความเสียหาย"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "[ElementalDamage|ความเสียหาย ธาตุ] [Contributes|ส่งผล]ต่อ [BuffMagnitude|จำนวนค่า]ของสถานะ [Bleeding|เลือดไหล] เช่นกัน",
+          "สร้างสถานะ [Bleeding|เลือดไหล] เมื่อ[Hit|ปะทะ]",
+          "เพิ่ม[BuffMagnitude|จำนวนค่า]ของสถานะ [Bleeding|เลือดไหล] ที่คุณสร้าง 50%"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "เพิ่มความเสียหาย [Hit|ปะทะ] 33% ต่อศัตรูที่มี [LowLife|พลังชีวิตเหลือน้อย]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "เอฟเฟค Extra Gore",
+          "เพิ่มความเสียหาย [Hit|ปะทะ] 33% ต่อศัตรูที่มี [LowLife|พลังชีวิตเหลือน้อย]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "[LifeLeech|ดูดพลังชีวิต] 20% จากความเสียหาย [Thorns|ผิวหนาม]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "[LifeLeech|ดูดพลังชีวิต] 20% จากความเสียหาย [Spell|เวท]",
+          "[LifeLeech|ดูดพลังชีวิต] 20% จากความเสียหาย [Thorns|ผิวหนาม]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "เพิ่มความเร็วในการ[Attack|โจมตี]และร่าย 20%"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61068,9 +61154,9 @@
     "stack_limit": null
   },
   "assassins_mark": {
-    "description": "Increases Immobilisation Buildup taken.",
+    "description": "ได้รับค่าการสะสมสถานะขยับไม่ได้ เพิ่มขึ้น",
     "invisible": false,
-    "name": "Assassin's Mark",
+    "name": "คำแช่งนักฆ่า",
     "removable": false,
     "stats": [
       "hit_damage_immobilisation_multiplier_+%_taken",
@@ -61083,9 +61169,9 @@
     "stack_limit": null
   },
   "vampire_queen_conq_blood_ocean": {
-    "description": "You are taking [Physical] Damage over time and are being inflicted with [CorruptedBlood|Corrupted Blood] while you wade through the Sanguine Sea.",
+    "description": "คุณได้รับความเสียหาย [Physical|กายภาพ] ต่อเนื่องและติดสถานะ[CorruptedBlood|โลหิตมลทิน]ขณะลุยผ่านทะเลสีเลือด",
     "invisible": false,
-    "name": "Sanguine Sea",
+    "name": "ทะเลสีเลือด",
     "removable": false,
     "stats": [
       "base_physical_damage_taken_per_minute",
@@ -61122,9 +61208,9 @@
     "stack_limit": null
   },
   "vampire_queen_conq_blood_mist": {
-    "description": "You are taking [Physical] damage over time.",
+    "description": "คุณได้รับความเสียหาย [Physical|กายภาพ] ต่อเนื่อง",
     "invisible": false,
-    "name": "Blood Mist",
+    "name": "ม่านหมอกโลหิต",
     "removable": false,
     "stats": [
       "base_physical_damage_taken_per_minute"
@@ -61366,9 +61452,9 @@
     "stack_limit": null
   },
   "vampire_queen_conq_blood_vacuum": {
-    "description": "Your blood is being siphoned; causing you to take [Physical] Damage over time and empowering Sevira's blood beams.",
+    "description": "คุณกำลังถูกดูดโลหิต ทำให้ได้รับความเสียหาย [Physical|กายภาพ] ต่อเนื่องและเสริมพลังให้ลำแสงโลหิตของเซวิร่า",
     "invisible": false,
-    "name": "Life Siphon",
+    "name": "ดูดพลังชีวิต",
     "removable": false,
     "stats": [
       "base_physical_damage_taken_per_minute"
@@ -61392,7 +61478,7 @@
     "stack_limit": null
   },
   "vampiric_bloodbound_aura": {
-    "description": "มอนสเตอร์กรำเลือดกำลังทำให้คุณติดสถานะ[CorruptedBlood|โลหิตมลทิน]",
+    "description": "มอนสเตอร์กรำเลือด ทำให้คุณติด[CorruptedBlood|โลหิตมลทิน]",
     "invisible": false,
     "name": "รัศมีโลหิต",
     "removable": true,
@@ -61547,9 +61633,9 @@
     "stack_limit": null
   },
   "redblade_forge_durability": {
-    "description": "The Durability of your Forge.",
+    "description": "ค่าความทนทานของเตาของคุณ",
     "invisible": false,
-    "name": "Forge of the Molten One",
+    "name": "เตาของเทพผู้หลอมละลาย",
     "removable": false,
     "stats": [],
     "visuals": "redblade_forge_strike_buff",
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "ฝูงค้างคาวดูดเลือดบินวนรอบตัวคุณ",
+    "invisible": false,
+    "name": "แท่นบูชาฝูงค้างคาวของโรมิร่า",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "นำความเสียหาย 50% ไป[Gain|เสริม]เป็น [Physical|กายภาพ]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "ฝูงค้างคาวดูดเลือดบินวนรอบตัวคุณ",
+    "invisible": false,
+    "name": "แท่นบูชาฝูงค้างคาวของโรมิร่า",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "นำความเสียหาย 30% ไป[Gain|เสริม]เป็น [Physical|กายภาพ]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "นำความเสียหาย 30% ไป[Gain|เสริม]เป็น [Physical|กายภาพ]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "คุณได้รับความเสียหาย [Physical|กายภาพ] ต่อเนื่อง",
+    "invisible": false,
+    "name": "ฝูงค้างคาวดูดเลือด",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "เคียวจะกวาดฟันฉีกรอบตัวคุณเป็นระยะ",
+    "invisible": false,
+    "name": "แท่นบูชาเก็บเกี่ยวของโรมิร่า",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "นำความเสียหาย 50% ไป[Gain|เสริม]เป็น [Physical|กายภาพ]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "เคียวจะกวาดฟันฉีกรอบตัวคุณเป็นระยะ",
+    "invisible": false,
+    "name": "แท่นบูชาเก็บเกี่ยวของโรมิร่า",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "นำความเสียหาย 30% ไป[Gain|เสริม]เป็น [Physical|กายภาพ]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "นำความเสียหาย 30% ไป[Gain|เสริม]เป็น [Physical|กายภาพ]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "พลังแห่งชีวิตที่หลงเหลืออยู่ในศพใกล้เคียงจะถูกสกัดออกมาแล้วยิงใส่คุณ",
+    "invisible": false,
+    "name": "ทุกหยาดหยด",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "คุณกำลังติด[CorruptedBlood|โลหิตมลทิน]",
+    "invisible": false,
+    "name": "ถ่ายเลือดอย่างมิอาจเลี่ยง",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "คุณมีโอกาสสร้างสถานะ [Bleeding|เลือดไหล] เมื่อ[Hit|ปะทะ] และคุณนำความเสียหายไปเสริมเป็นความเสียหาย [Physical|กายภาพ] เพิ่มเติม",
+    "invisible": false,
+    "name": "กระแสโลหิต",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "คุณมีโอกาสสร้างสถานะ [Bleeding|เลือดไหล] เมื่อ[Hit|ปะทะ] และคุณนำความเสียหายไปเสริมเป็นความเสียหาย [Physical|กายภาพ] เพิ่มเติม",
+    "invisible": false,
+    "name": "กระแสโลหิต",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "คุณ[LifeLeech|ดูดพลังชีวิต]จากความเสียหายทั้งหมดที่คุณสร้าง",
+    "invisible": false,
+    "name": "กระหายไม่รู้ลืม",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "ไม่สามารถกระทำการใดๆ ได้ และไม่สามารถเคลื่อนที่ได้หากไม่ใช่ผู้เล่น",
+    "invisible": false,
+    "name": "เนตรดลใจ",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "ลดความเร็วในการกระทำ 25%",
+          "ลดความเสียหาย 90%"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

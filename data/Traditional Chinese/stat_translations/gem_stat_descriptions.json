@@ -14764,7 +14764,7 @@
         "index_handlers": [
           []
         ],
-        "string": "被輔助的技能施加的[Poison|中毒]也會\n[ArmourBreak|破壞]等同於造成的[Poison|中毒]傷害{0}%的[Armour|護甲值]",
+        "string": "被輔助的技能施加的[Poison|中毒]也會\n[ArmourBreak|破壞]等同於{0}%造成[Poison|中毒]傷害的[Armour|護甲值]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -15733,6 +15733,60 @@
           ]
         ],
         "string": "被輔助技能發射的投射物減少{0}%投射物擴散",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ]
+  },
+  {
+    "English": null,
+    "ids": [
+      "base_added_cooldown_count"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": [
+      {
+        "condition": [
+          {
+            "min": -1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "被輔助的技能擁有{0}冷卻使用次數",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "被輔助的技能擁有{0}冷卻使用次數",
         "reminder_text": null,
         "is_markup": null
       }
@@ -25848,7 +25902,7 @@
         "index_handlers": [
           []
         ],
-        "string": "被輔助的技能擊中時造成腐化，每秒造成{0}混沌傷害，持續8秒",
+        "string": "被輔助的技能擊中時造成衰敗，每秒造成{0}混沌傷害，持續8秒",
         "reminder_text": null,
         "is_markup": null
       }
@@ -48633,7 +48687,7 @@
         "index_handlers": [
           []
         ],
-        "string": "被輔助的技能施加{0}%更多[Decay|腐蝕]",
+        "string": "被輔助的技能施加{0}%更多[Decay|衰敗]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -48653,7 +48707,7 @@
             "negate"
           ]
         ],
-        "string": "被輔助的技能施加{0}%更少[Decay|腐蝕]",
+        "string": "被輔助的技能施加{0}%更少[Decay|衰敗]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -58895,7 +58949,7 @@
         "index_handlers": [
           []
         ],
-        "string": "被輔助的[Attack|攻擊]會造成等同於造成的[Physical|物理]傷害{0}%的[Daze|目眩]累積",
+        "string": "被輔助的[Attack|攻擊]會造成等同於{0}%造成[Physical|物理]傷害的[Daze|目眩]累積",
         "reminder_text": null,
         "is_markup": null
       }
@@ -61373,6 +61427,98 @@
           []
         ],
         "string": "由被輔助技能創造的沙盤所造成的[Hit|擊中]會[ArmourBreak|破壞]{0}[Armour|護甲]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ]
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "被輔助的技能擁有{0}%更多[Projectile|投射物]速度",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "被輔助的技能擁有{0}%更少[Projectile|投射物]速度",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ]
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_variation_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "被輔助技能所發射的[Fragment|碎片]擁有\n隨機的[Projectile|投射物]速度和角度種類",
         "reminder_text": null,
         "is_markup": null
       }
@@ -66044,6 +66190,62 @@
           ]
         ],
         "string": "被輔助的技能有{0}%更少[Projectile|投射物]速度",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ]
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_toxic_residue_poison_effect_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "穿過由被輔助技能所創造毒霧的[Projectile|投射物]會於[Hit|擊中]時施加[Poison|中毒]，且擁有{0}%更多[BuffMagnitude|幅度]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "穿過由被輔助技能所創造毒霧的[Projectile|投射物]會於[Hit|擊中]時施加[Poison|中毒]，且擁有{0}%更少[BuffMagnitude|幅度]",
         "reminder_text": null,
         "is_markup": null
       }

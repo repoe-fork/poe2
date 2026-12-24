@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "Ihr habt erhöhte [SkillSpeed|Fertigkeitengeschwindigkeit] und [CooldownRecovery|Abklingzeit-Rate].",
+          "name": "Vergänglichkeit"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "Ihr verwendet 'Verbrennen'.",
+          "description": "Euer Verbrennen verursacht mehr Schaden und ist größer.",
           "name": "Verbrennen"
         }
       ]
@@ -24649,7 +24657,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Schwächung verursacht [Chaos|Chaos]schaden über Zeit.",
-          "name": "Verfall"
+          "name": "[DNT-UNUSED] No Longer Decay"
         }
       ]
     },
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -58300,7 +58332,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "Ihr [Gain|verursacht] Schaden als extra [Fire|Feuer]schaden.",
+          "description": "Ihr [Gain|verursacht] Schaden als extra [Physical|physischen] Schaden.",
           "name": "Wut"
         }
       ]
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Ihr erleidet [Lightning|Blitz]schaden über Zeit, während Ihr Euch im Strahl aufhaltet.",
+          "description": "Ihr erleidet [Fire|Feuer]schaden über Zeit, während Ihr Euch im Strahl aufhaltet.",
           "name": "Fleischjagd"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Der infizierte Schwarm giert nach Eurem Fleisch und verursacht [Physical|physischen] Schaden über Zeit.",
+          "description": "Der infizierte Schwarm giert nach Fleisch und verursacht [Physical|physischen] Schaden über Zeit.",
           "name": "Rattenschwarm"
         }
       ]
@@ -59454,7 +59486,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Mit jedem Stapel erleidet Ihr 10% erhöhten [Physical|physischen] und [Chaos|Chaos]schaden.",
+          "description": "Jeder Stapel lässt 10% erhöhten [Physical|physischen] und [Chaos|Chaos]schaden erleiden.",
           "name": "Mit Säure benetzt"
         }
       ]
@@ -61224,22 +61256,6 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "Ihr wendet auf Gegner verderbtes Blut an.",
-          "name": "Romiras Schrein der Zerreibung"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "Ihr wendet auf Gegner verderbtes Blut an.",
-          "name": "Romiras Schrein der Zerreibung"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
@@ -61355,7 +61371,7 @@
           "buff_id": null,
           "buff_category": "Buff shrine",
           "item": null,
-          "description": "Eure [OpeningBlow|Erstschläge] verursachen [CorruptedBlood|verderbtes Blut].",
+          "description": "Eure [OpeningBlow|Eröffnungsschläge] verursachen [CorruptedBlood|verderbtes Blut].",
           "name": "Romiras Schrein der Vorzeichen"
         }
       ]
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "Ihr verursacht mit [Physical|physischen] [Hit|Treffern] [BloodLoss|Blutverlust] und [LifeLeech|raubt] Leben, das auf dem gegnerischen [BloodLoss|Blutverlust] basiert.",
           "name": "Blut der Arena"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ihr verursacht Schaden als physischen Schaden und werdet von einem Schwarm von vampirischen Fledermäusen umgeben.",
+          "name": "Romiras Schrein des Schwarms"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ihr verursacht Schaden als physischen Schaden und werdet von einem Schwarm von vampirischen Fledermäusen umgeben.",
+          "name": "Romiras Schrein des Schwarms"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ihr verursacht Schaden als physischen Schaden, und schneidende Sensen fliegen in regelmäßigen Abständen um Euch herum.",
+          "name": "Romiras Schrein der Sense"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ihr verursacht Schaden als physischen Schaden, und schneidende Sensen fliegen in regelmäßigen Abständen um Euch herum.",
+          "name": "Romiras Schrein der Sense"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Ihr erleidet [Physical|physischen] Schaden über Zeit.",
+          "name": "Vampir-Fledermausschwarm"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "Die verbleibende Lebenskraft von Leichen im Umkreis wird entzogen und auf Euch entfesselt.",
+          "name": "Jeder letzte Tropfen"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ihr wendet auf Gegner verderbtes Blut an.",
+          "name": "Romiras Schrein der Zerreibung"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ihr wendet auf Gegner verderbtes Blut an.",
+          "name": "Romiras Schrein der Zerreibung"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Bei Euch wird [CorruptedBlood|verderbtes Blut] verursacht.",
+          "name": "Zwangstransfusion"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Ihr habt eine Chance, bei [Hit|Treffer] [Bleeding|Bluten] zu verursachen und verursacht einen Teil des Schadens als extra [Physical|physischen] Schaden.",
+          "name": "Blutwoge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Ihr habt eine Chance, bei [Hit|Treffer] [Bleeding|Bluten] zu verursachen und verursacht einen Teil des Schadens als extra [Physical|physischen] Schaden.",
+          "name": "Blutwoge"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Ihr [LifeLeech|raubt Leben] durch sämtlichen Schaden, den Ihr verursacht.",
+          "name": "Unstillbarer Durst"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Ihr seid langsamer und verursacht verringerten Schaden.",
+          "name": "Zwanghafter Blick"
         }
       ]
     },

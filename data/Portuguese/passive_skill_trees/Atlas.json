@@ -4973,7 +4973,7 @@
       "skill_points": 0,
       "stat_text": [
         "Chance de manifestar [FracturingMirrorShard|lascas] de chefes [Rarity|\u00fanicas] adicionais dentro da [ContainsDelirium|n\u00e9voa de Del\u00edrio] aumentada em 25%",
-        "Matar monstros [Rarity|\u00fanicos] pausa o temporizador do Espelho de [ContainsDelirium|Del\u00edrio] por 10 segundos"
+        "Matar monstros [Rarity|\u00fanicos] pausa o temporizador do Espelho de [ContainsDelirium|Del\u00edrio] por 10 s"
       ],
       "stats": {
         "map_affliction_encounter_boss_chance_+%": 25,
@@ -9488,10 +9488,12 @@
       "name": "Segredos dos Antigos",
       "skill_points": 0,
       "stat_text": [
-        "Adiciona [IncursionRestrictedRoom|salas proibidas] de pesquisa sobre terraforma\u00e7\u00e3o que conferem b\u00f4nus de [Biome|bioma] ao templo"
+        "Adiciona [IncursionRestrictedRoom|salas proibidas] de pesquisa sobre terraforma\u00e7\u00e3o que conferem b\u00f4nus de [Biome|bioma] ao templo",
+        "Cada sala de Pesquisa sobre Terraforma\u00e7\u00e3o obtida ao derrotar o Arquiteto permite a coloca\u00e7\u00e3o de uma [IncursionRestrictedRoom|sala proibida] adicional"
       ],
       "stats": {
-        "map_incursion_biome_reward_rooms_unlocked": 1
+        "map_incursion_biome_reward_rooms_unlocked": 1,
+        "map_incursion_reward_room_extra_for_each_biome_room": 1
       },
       "weapon_set_points": 0
     },
@@ -10992,7 +10994,7 @@
       "name": "No Vento",
       "skill_points": 0,
       "stat_text": [
-        "Seleciona entre [AzmeriSpirit|Esp\u00edritos Azmeri] mais r\u00e1pidos ou est\u00e1veis"
+        "Ajusta o comportamento dos [AzmeriSpirit|Esp\u00edritos Azmeri]"
       ],
       "stats": {
         "dummy_display_azmeri_spirit_speed_selector": 1
@@ -11200,7 +11202,7 @@
       "name": "N\u00e3o estou mais sozinho!",
       "skill_points": 0,
       "stat_text": [
-        "[AzmeriSpirit|Esp\u00edritos Azmeri] dentro da n\u00e9voa de [ContainsDelirium|Del\u00edrio] manifestam um [FracturingMirror|espelho fractal] a cada 10 segundos"
+        "[AzmeriSpirit|Esp\u00edritos Azmeri] dentro da n\u00e9voa de [ContainsDelirium|Del\u00edrio] manifestam um [FracturingMirror|espelho fractal] a cada 10 s"
       ],
       "stats": {
         "map_azmeri_spirits_spawn_fractured_mirrors_in_fog_while_chased_every_X_ms": 10000
@@ -13228,17 +13230,17 @@
       "is_free": false,
       "is_icon_only": false,
       "is_jewel_socket": false,
-      "is_keystone": false,
+      "is_keystone": true,
       "is_multiple_choice": false,
       "is_multiple_choice_option": false,
-      "is_notable": true,
-      "name": "Armamentos dos Mal",
+      "is_notable": false,
+      "name": "Armamentos do Mal",
       "skill_points": 0,
       "stat_text": [
-        "[Equipment|Equipamentos] [Rarity|raros] de n\u00edvel 5 largados de monstros [ContainsAbyss|abissais] t\u00eam um [Abyssalify|modificador profanado]"
+        "Atualiza [Equipment|equipamentos] [Rarity|raros] de n\u00edvel 5 largados por monstros [ContainsAbyss|abissais]"
       ],
       "stats": {
-        "map_abyss_monsters_drop_desecrated_tier_5_rares": 1
+        "dummy_display_abyss_tier_5_rare_selector": 1
       },
       "weapon_set_points": 0
     },
@@ -14047,7 +14049,7 @@
       "name": "Ferimento da Realidade",
       "skill_points": 0,
       "stat_text": [
-        "[ContainsBreach|Fendas] Inst\u00e1veis levam 10 segundos a mais para colapsar ap\u00f3s o cron\u00f4metro ser completado"
+        "[ContainsBreach|Fendas] Inst\u00e1veis levam 10 s a mais para colapsar ap\u00f3s o cron\u00f4metro ser completado"
       ],
       "stats": {
         "map_unstable_breach_additional_x_seconds_before_collapse": 10

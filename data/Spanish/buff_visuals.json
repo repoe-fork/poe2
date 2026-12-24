@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "Tienes la [SkillSpeed|velocidad de las habilidades] y la [CooldownRecovery|velocidad de recuperación del enfriamiento] aumentadas.",
+          "name": "Fugacidad"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "Estás usando Incinerar",
+          "description": "Tu Incinerar inflige más daño y es más grande",
           "name": "Incinerar"
         }
       ]
@@ -24649,7 +24657,7 @@
           "buff_category": "Debuff",
           "item": null,
           "description": "Este efecto nocivo aplica daño de [Chaos|caos] degenerativo.",
-          "name": "Decaimiento"
+          "name": "[DNT-UNUSED] No Longer Decay"
         }
       ]
     },
@@ -25015,7 +25023,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Tu velocidad de movimiento está [Slow|ralentizada] y recibes daño de [Fire|fuego] aumentado.",
+          "description": "El efecto nocivo aumenta la [BuffMagnitude|magnitud] de la [Flammability|inflamabilidad] que se aplica al objetivo.",
           "name": "Cubierto de ceniza "
         }
       ]
@@ -33513,7 +33521,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "Desenfreno"
+          "name": "Racha de asesinatos"
         }
       ]
     },
@@ -40476,7 +40484,7 @@
           "buff_id": null,
           "buff_category": "Link",
           "item": null,
-          "description": "Le otorgas daño de fuego adicional al objetivo de este vínculo.",
+          "description": "Le otorgas al objetivo de este [Link|vínculo] daño de [Fire|fuego] agregado para sus [Attack|ataques].",
           "name": "Vínculo de llamas"
         }
       ]
@@ -40495,7 +40503,7 @@
           "buff_id": null,
           "buff_category": "Link",
           "item": null,
-          "description": "Tienes daño de fuego adicional.",
+          "description": "El efecto beneficioso otorga daño de [Fire|fuego] agregado a los [Attack|ataques].",
           "name": "Vínculo de llamas"
         }
       ]
@@ -48896,7 +48904,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Umbrales de [EnemyStunThreshold|aturdimiento] y [AilmentThreshold|estados alterados] reducidos.",
+          "description": "Menos [EnemyStunThreshold|umbral de aturdimiento] y [AilmentThreshold|umbral de estados alterados].",
           "name": "Presencia abrumadora"
         }
       ]
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -53745,7 +53777,7 @@
           "buff_id": null,
           "buff_category": null,
           "item": null,
-          "description": "Este tipo de alma otorga un 25% de probabilidad de [Pierce|perforar] por cada alma.",
+          "description": "Este tipo de alma otorga +25% de probabilidad [Surpassing|sobrepasante] de [Pierce|perforar] a un objetivo por cada alma.",
           "name": "Alma de la umbra"
         }
       ]
@@ -58300,7 +58332,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[Gain|Ganas] el daño como daño de [Fire|fuego] extra.",
+          "description": "[Gain|Ganas] el daño como daño [Physical|físico] extra.",
           "name": "Ferocidad"
         }
       ]
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Recibes daño de [Lightning|rayo] degenerativo mientras estés en el haz.",
+          "description": "Recibes daño de [Fire|fuego] degenerativo mientras estés en el haz.",
           "name": "Carne palpitante"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "El enjambre infectado ansía devorar tu carne e inflige daño [Physical|físico] degenerativo.",
+          "description": "El enjambre infectado ansía devorar la carne e inflige daño [Physical|físico] degenerativo.",
           "name": "Enjambre de ratas"
         }
       ]
@@ -59454,7 +59486,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Cada acumulación hace que recibas el daño [Physical|físico] y de [Chaos|caos] aumentado un 10%.",
+          "description": "Cada acumulación aplica daño [Physical|físico] y de [Chaos|caos] recibido aumentado un 10%.",
           "name": "Recubrimiento ácido"
         }
       ]
@@ -61224,22 +61256,6 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "Aplicas sangre corrupta a los enemigos",
-          "name": "Santuario corrosivo de Romira"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "Aplicas sangre corrupta a los enemigos",
-          "name": "Santuario corrosivo de Romira"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
@@ -61645,7 +61661,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "Más [BuffEffect|efecto] de [Poison|veneno] en este objetivo.",
+          "description": "Más [BuffEffect|efecto] del [Poison|veneno] en este objetivo.",
           "name": "Heridas infectadas"
         }
       ]
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "Aplicas [BloodLoss|pérdida de sangre] con los [Hit|impactos] [Physical|físicos] y [LifeLeech|absorbes] vida en función de la [BloodLoss|pérdida de sangre] del enemigo.",
           "name": "Sangre de la arena"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ganas el daño como daño físico y estás rodeado por un vórtice de murciélagos vampíricos.",
+          "name": "Santuario de murciélagos de Romira"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ganas el daño como daño físico y estás rodeado por un vórtice de murciélagos vampíricos.",
+          "name": "Santuario de murciélagos de Romira"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ganas el daño como daño físico y unas guadañas despedazadoras cortan a tu alrededor de forma periódica.",
+          "name": "Santuario de siega de Romira"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Ganas el daño como daño físico y unas guadañas despedazadoras cortan a tu alrededor de forma periódica.",
+          "name": "Santuario de siega de Romira"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Recibes daño [Physical|físico] degenerativo.",
+          "name": "Enjambre de murciélagos vampíricos"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "La fuerza vital restante de los cadáveres cercanos se extrae y se lanza hacia ti.",
+          "name": "Hasta la última gota"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Aplicas sangre corrupta a los enemigos",
+          "name": "Santuario corrosivo de Romira"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "Aplicas sangre corrupta a los enemigos",
+          "name": "Santuario corrosivo de Romira"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Te están aplicando [CorruptedBlood|sangre corrupta]",
+          "name": "Transfusión forzada"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Tienes una probabilidad de aplicar [Bleeding|sangrado] al [Hit|impactar] y ganas daño como daño [Physical|físico] extra.",
+          "name": "Sobrecarga sanguina"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "Tienes una probabilidad de aplicar [Bleeding|sangrado] al [Hit|impactar] y ganas daño como daño [Physical|físico] extra.",
+          "name": "Sobrecarga sanguina"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "[LifeLeech|Absorbes vida] de todo el daño que infliges.",
+          "name": "Sed insaciable"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "Eres más lento e infliges el daño reducido.",
+          "name": "Mirada fulminante compulsiva"
         }
       ]
     },

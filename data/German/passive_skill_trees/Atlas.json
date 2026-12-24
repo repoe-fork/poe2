@@ -9488,10 +9488,12 @@
       "name": "Geheimnisse der Uralten",
       "skill_points": 0,
       "stat_text": [
-        "F\u00fcgt [IncursionRestrictedRoom|eingeschr\u00e4nkte R\u00e4ume] f\u00fcr Terraforming-Forschung hinzu, die [Biome|Biom]-Boni zum Tempel hinzuf\u00fcgen"
+        "F\u00fcgt [IncursionRestrictedRoom|eingeschr\u00e4nkte R\u00e4ume] f\u00fcr Terraforming-Forschung hinzu, die [Biome|Biom]-Boni zum Tempel hinzuf\u00fcgen",
+        "Jeder Raum f\u00fcr Weltenformungsforschung vom Besiegen des Architekten erlaubt die Platzierung eines zus\u00e4tzlichen [IncursionRestrictedRoom|eingeschr\u00e4nkten Raumes]"
       ],
       "stats": {
-        "map_incursion_biome_reward_rooms_unlocked": 1
+        "map_incursion_biome_reward_rooms_unlocked": 1,
+        "map_incursion_reward_room_extra_for_each_biome_room": 1
       },
       "weapon_set_points": 0
     },
@@ -10992,7 +10994,7 @@
       "name": "Vom Winde getragen",
       "skill_points": 0,
       "stat_text": [
-        "W\u00e4hlt zwischen schnelleren oder best\u00e4ndigeren [AzmeriSpirit|Azmeri-Geistern]"
+        "Bestimmt das Verhalten von [AzmeriSpirit|Azmeri-Geistern]"
       ],
       "stats": {
         "dummy_display_azmeri_spirit_speed_selector": 1
@@ -13228,17 +13230,17 @@
       "is_free": false,
       "is_icon_only": false,
       "is_jewel_socket": false,
-      "is_keystone": false,
+      "is_keystone": true,
       "is_multiple_choice": false,
       "is_multiple_choice_option": false,
-      "is_notable": true,
+      "is_notable": false,
       "name": "Waffen des B\u00f6sen",
       "skill_points": 0,
       "stat_text": [
-        "[Rarity|Seltene] [Equipment|Ausr\u00fcstung] des Levels 5, die von [ContainsAbyss|Abgrund]-Monstern fallen gelassen wird, hat einen [Abyssalify|entweihten Modifikator]"
+        "Wertet [Rarity|seltene] [Equipment|Ausr\u00fcstung] des Levels 5 auf, die von [ContainsAbyss|Abgrund]-Monstern fallen gelassen wird"
       ],
       "stats": {
-        "map_abyss_monsters_drop_desecrated_tier_5_rares": 1
+        "dummy_display_abyss_tier_5_rare_selector": 1
       },
       "weapon_set_points": 0
     },

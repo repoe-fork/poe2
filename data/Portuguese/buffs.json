@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "Você tem [SkillSpeed|velocidade de habilidade] e [CooldownRecovery|velocidade de recarga] aumentadas.",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "Transitoriedade",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -7648,7 +7648,7 @@
   "rampage_stack": {
     "description": "",
     "invisible": false,
-    "name": "Furor",
+    "name": "Sequência de Mortes",
     "removable": false,
     "stats": [],
     "visuals": "killstreak",
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "Você está usando Incineração.",
+    "description": "Sua habilidade Incineração causa mais dano e cobre uma área maior.",
     "invisible": false,
     "name": "Incineração",
     "removable": false,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -56435,7 +56436,7 @@
     "stack_limit": null
   },
   "fury": {
-    "description": "[Gain|Ganha] dano como dano de [Fire|fogo] adicional.",
+    "description": "[Gain|Ganha] dano como dano [Physical|físico] adicional.",
     "invisible": false,
     "name": "Furor",
     "removable": false,
@@ -57615,7 +57616,7 @@
     "stack_limit": null
   },
   "the_beast_boss_beam": {
-    "description": "Você sofre dano [Lightning|elétrico] degenerativo por permanecer no feixe.",
+    "description": "Você sofre dano de [Fire|fogo] degenerativo por permanecer no feixe.",
     "invisible": false,
     "name": "Carne Pulsante",
     "removable": false,
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "O bando infectado anseia por sua carne, causando dano [Physical|físico] degenerativo.",
+    "description": "O bando infectado anseia por carne, causando dano [Physical|físico] degenerativo.",
     "invisible": false,
     "name": "Bando de Ratos",
     "removable": false,
@@ -57855,7 +57856,7 @@
     "stack_limit": null
   },
   "rat_king_goop_ball": {
-    "description": "A cada instância, você sofre 10% de dano [Physical|físico] e de [Chaos|caos] aumentado.",
+    "description": "A cada instância, o dano [Physical|físico] e de [Chaos|caos] sofrido aumenta 10%.",
     "invisible": false,
     "name": "Revestimento Ácido",
     "removable": false,
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "[Hit|Acertos] infligem [CorruptedBlood|Sangue Corrompido] equivalente a 25% do dano"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "[ElementalDamage|Dano elemental] também [Contributes|contribui] para a [BuffMagnitude|intensidade] de [Bleeding|sangramento]",
+          "Inflige [Bleeding|sangramentos] ao [Hit|atingir]",
+          "[BuffMagnitude|Intensidade] dos [Bleeding|sangramentos] infligidos por você aumentada em 50%"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "33% de dano aumentado com [Hit|ataques] contra inimigos em [LowLife|vida baixa]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "Violência Adicional",
+          "33% de dano aumentado com [Hit|ataques] contra inimigos em [LowLife|vida baixa]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "20% do dano de [Thorns|espinhos] é [LifeLeech|roubado como vida]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "20% do dano [Spell|mágico] é [LifeLeech|roubado como vida]",
+          "20% do dano de [Thorns|espinhos] é [LifeLeech|roubado como vida]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "Velocidade de [Attack|ataque] e de conjuração aumentada em 20%"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "Você ganha dano como dano físico e é envolvido por um turbilhão de morcegos vampíricos.",
+    "invisible": false,
+    "name": "Altar dos Enxames de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|Ganha] 50% do dano como dano [Physical|físico] adicional"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "Você ganha dano como dano físico e é envolvido por um turbilhão de morcegos vampíricos.",
+    "invisible": false,
+    "name": "Altar dos Enxames de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganha] 30% do dano como dano [Physical|físico] adicional"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganha] 30% do dano como dano [Physical|físico] adicional"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "Você sofre dano [Physical|físico] degenerativo.",
+    "invisible": false,
+    "name": "Enxame de Morcegos Vampiros",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "Você ganha dano como dano físico e foices dilacerantes cortam periodicamente ao seu redor.",
+    "invisible": false,
+    "name": "Altar da Colheita de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|Ganha] 50% do dano como dano [Physical|físico] adicional"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "Você ganha dano como dano físico e foices dilacerantes cortam periodicamente ao seu redor.",
+    "invisible": false,
+    "name": "Altar da Colheita de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganha] 30% do dano como dano [Physical|físico] adicional"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganha] 30% do dano como dano [Physical|físico] adicional"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "A força vital remanescente de cadáveres próximos é extraída e lançada contra você.",
+    "invisible": false,
+    "name": "Até a Última Gota",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "Você foi afetado por [CorruptedBlood|Sangue Corrompido].",
+    "invisible": false,
+    "name": "Transfusão Forçada",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "Você tem uma chance de infligir [Bleeding|sangramento] ao [Hit|atingir] e ganha dano como dano [Physical|físico] adicional.",
+    "invisible": false,
+    "name": "Surto Sanguíneo",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "Você tem uma chance de infligir [Bleeding|sangramento] ao [Hit|atingir] e ganha dano como dano [Physical|físico] adicional.",
+    "invisible": false,
+    "name": "Surto Sanguíneo",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "Você [LifeLeech|rouba vida] a partir de todo dano causado.",
+    "invisible": false,
+    "name": "Sede Insaciável",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "Você sofre desaceleração e causa dano reduzido.",
+    "invisible": false,
+    "name": "Olhar Compulsivo",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "Velocidade de ação reduzida em 25%",
+          "Dano reduzido em 90%"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

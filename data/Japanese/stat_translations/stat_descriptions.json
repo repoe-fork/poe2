@@ -48471,7 +48471,7 @@
         "index_handlers": [
           []
         ],
-        "string": "トラップの[Critical|クリティカルヒット率]が{0}%増加する",
+        "string": "[Trap|トラップ]の[Critical|クリティカルヒット率]が{0}%増加する",
         "reminder_text": null,
         "is_markup": null
       },
@@ -48491,7 +48491,7 @@
             "negate"
           ]
         ],
-        "string": "トラップの[Critical|クリティカルヒット率]が{0}%減少する",
+        "string": "[Trap|トラップ]の[Critical|クリティカルヒット率]が{0}%減少する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -48731,7 +48731,7 @@
         "index_handlers": [
           []
         ],
-        "string": "トラップの[CriticalDamageBonus|クリティカルダメージボーナス] {0}%",
+        "string": "[Trap|トラップ]の[CriticalDamageBonus|クリティカルダメージボーナス] {0}%",
         "reminder_text": null,
         "is_markup": null
       }
@@ -75996,7 +75996,7 @@
         "index_handlers": [
           []
         ],
-        "string": "元素耐性が{0}%増加する",
+        "string": "[ElementalDamage|元素]耐性が{0}%増加する",
         "reminder_text": null,
         "is_markup": null
       },
@@ -118112,42 +118112,6 @@
           []
         ],
         "string": "敵を連続して倒すとランページボーナスが付与される",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
-    "Korean": null,
-    "Portuguese": null,
-    "Russian": null,
-    "Spanish": null,
-    "Thai": null,
-    "Traditional Chinese": null
-  },
-  {
-    "English": null,
-    "ids": [
-      "map_beyond_rules"
-    ],
-    "trade_stats": null,
-    "hidden": null,
-    "French": null,
-    "German": null,
-    "Japanese": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "ignore"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "敵どうしが近くにいる状態で同時に倒すとこの世界の外からのビヨンドからモンスターを呼び寄せる",
         "reminder_text": null,
         "is_markup": null
       }
@@ -214919,6 +214883,42 @@
   {
     "English": null,
     "ids": [
+      "ascendancy_infiltrator_damage_+%_final_if_detonated_by_detonator"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Detonator|デトネーター]により起爆されたスキルはダメージが{0}%上昇する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "ascendancy_lich_spells_consume_power_charges_for_spell_damage_+%_final"
     ],
     "trade_stats": null,
@@ -214961,6 +214961,62 @@
           ]
         ],
         "string": "既に[Charges|パワーチャージ]を消費しない[Spell|スペル]は可能ならば[Charges|パワーチャージ]を消費しダメージが{0}%低下する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "ascendancy_martial_artist_rage_effect_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Rage|憤怒]の効果が{0}%上昇する",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[Rage|憤怒]の効果が{0}%低下する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -228117,6 +228173,42 @@
   {
     "English": null,
     "ids": [
+      "base_mana_cost_+_with_non_channelling_spells_%_maximum_mana"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "チャネリング以外の[Spell|スペル]はプレイヤーの最大マナの{0}%を追加のコストとする",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "base_mana_cost_efficiency_+%"
     ],
     "trade_stats": null,
@@ -230757,6 +230849,42 @@
           ]
         ],
         "string": "ブレードトラップの回転数 {0}",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "bat_idol_drop_blood_ground_while_moving"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "移動中に[BloodGround|流血領域]を生成し\n毎秒プレイヤーの最大ライフの25%を[Physical|物理]ダメージとして与える",
         "reminder_text": null,
         "is_markup": null
       }
@@ -240797,7 +240925,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Bone|ボーン]スキルのダメージが{0}%増加する",
+        "string": "[BoneSkill|ボーンスキル]のダメージが{0}%増加する",
         "reminder_text": null,
         "is_markup": null
       },
@@ -240817,7 +240945,7 @@
             "negate"
           ]
         ],
-        "string": "[Bone|ボーン]スキルのダメージが{0}%減少する",
+        "string": "[BoneSkill|ボーンスキル]のダメージが{0}%減少する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -257541,7 +257669,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Bone|ボーンスキル]で[MonsterRarity|レアまたはユニーク]の対象に[Hit|ヒット]した時に{0}%の確率で[Defiler|冒涜者]を1獲得する",
+        "string": "[BoneSkill|ボーンスキル]で[MonsterRarity|レアまたはユニーク]の対象に[Hit|ヒット]した時に{0}%の確率で[Defiler|冒涜者]を1獲得する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -303495,6 +303623,60 @@
   {
     "English": null,
     "ids": [
+      "empowered_spells_inflict_%_of_damage_as_corrupted_blood_on_hit"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Empowered] [Spell|Spells] are [Corrupting]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Empowered] [Spell|Spells] inflict [CorruptedBlood|Corrupted Blood] on\n[Hit] equal to {0}% of Damage Dealt",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "enable_chakras"
     ],
     "trade_stats": null,
@@ -305019,7 +305201,7 @@
   {
     "English": null,
     "ids": [
-      "enemies_in_presence_are_haunted"
+      "enemies_in_presence_are_haunted_for_x_ms"
     ],
     "trade_stats": null,
     "hidden": null,
@@ -305029,18 +305211,40 @@
       {
         "condition": [
           {
-            "min": 1,
+            "min": 1000,
+            "max": 1000,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
+        ],
+        "string": "プレイヤーの[Presence|存在下]の敵は{0}秒間[Haunted|心霊憑き]になる",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1001,
             "max": null,
             "negated": null
           }
         ],
         "format": [
-          "ignore"
+          "#"
         ],
         "index_handlers": [
-          []
+          [
+            "milliseconds_to_seconds_2dp_if_required"
+          ]
         ],
-        "string": "プレイヤーの[Presence|存在下]の敵は[Haunted|心霊憑き]になる",
+        "string": "プレイヤーの[Presence|存在下]の敵は{0}秒間[Haunted|心霊憑き]になる",
         "reminder_text": null,
         "is_markup": null
       }
@@ -323023,6 +323227,42 @@
   {
     "English": null,
     "ids": [
+      "gain_X_glory_on_reaching_maximum_rage"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Rage|憤怒]が最大値に達した時に{0}の[Glory|グローリー]を獲得する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "gain_X_glory_when_a_shade_is_created"
     ],
     "trade_stats": null,
@@ -335343,6 +335583,49 @@
           []
         ],
         "string": "[Executioner|処刑人]を持つ",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "has_hulking_form"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3444701933",
+        "text": "Hulking Form",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[HulkingForm|Hulking Form]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -348226,7 +348509,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Hit|Hits] Ignore enemy [Fire] Resistance",
+        "string": "[Hit|ヒット]は敵の[Fire|火]耐性を無視する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -360957,6 +361240,44 @@
   {
     "English": null,
     "ids": [
+      "life_regeneration_per_minute_%_while_sprinting"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "per_minute_to_per_second"
+          ]
+        ],
+        "string": "スプリント中に毎秒最大ライフの{0}%を自動回復する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "life_regeneration_per_minute_per_1%_uncapped_fire_damage_resistance"
     ],
     "trade_stats": null,
@@ -367366,7 +367687,7 @@
         "index_handlers": [
           []
         ],
-        "string": "武器ダメージの{0}%の[RallyAura|ラリィ]を行う",
+        "string": "武器ダメージの{0}%の[RallyAura|鼓舞]を行う",
         "reminder_text": null,
         "is_markup": null
       }
@@ -375690,6 +376011,42 @@
   {
     "English": null,
     "ids": [
+      "local_num_freeze_consumptions_is_1"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "この武器で付与した[Freeze|凍結]は取り除かれるまでに1回だけ[Consume|消費]できる",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "local_physical_damage_roll_always_min_or_max"
     ],
     "trade_stats": null,
@@ -376022,42 +376379,6 @@
           []
         ],
         "string": "[Hit|ヒット]は{0}%の確率で[Bleeding|出血]持続時間を更新する",
-        "reminder_text": null,
-        "is_markup": null
-      }
-    ],
-    "Korean": null,
-    "Portuguese": null,
-    "Russian": null,
-    "Spanish": null,
-    "Thai": null,
-    "Traditional Chinese": null
-  },
-  {
-    "English": null,
-    "ids": [
-      "local_repeatable_attacks_repeat_chance_%"
-    ],
-    "trade_stats": null,
-    "hidden": null,
-    "French": null,
-    "German": null,
-    "Japanese": [
-      {
-        "condition": [
-          {
-            "min": null,
-            "max": null,
-            "negated": null
-          }
-        ],
-        "format": [
-          "#"
-        ],
-        "index_handlers": [
-          []
-        ],
-        "string": "[DNT-UNUSED] {0}% chance for [Repeat|Repeatable] [Attack|Attacks] to [Repeat]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -376641,7 +376962,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Slam|スラム]スキルは[Hit|ヒット]時に[Impales|串刺し]を{0}回付与する",
+        "string": "[Slam|スラム]スキルは[Hit|ヒット]時に[Impale|串刺し]を{0}回付与する",
         "reminder_text": null,
         "is_markup": null
       },
@@ -376659,7 +376980,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Slam|スラム]スキルは[Hit|ヒット]時に[Impales|串刺し]を{0}回付与する",
+        "string": "[Slam|スラム]スキルは[Hit|ヒット]時に[Impale|串刺し]を{0}回付与する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -376952,6 +377273,49 @@
           ]
         ],
         "string": "サフィックスの効果が{0}%減少する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "local_tablet_cannot_be_applied_to_hunting_grounds"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3674114622",
+        "text": "Cannot be applied to Hunting Grounds",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Cannot be applied to Hunting Grounds",
         "reminder_text": null,
         "is_markup": null
       }
@@ -389997,6 +390361,96 @@
   {
     "English": null,
     "ids": [
+      "map_azmeri_spirit_spawn_x_vampiric_spirits"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains a [VampiricAzmeriSpirit|Bloodbound Feeder]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} [VampiricAzmeriSpirit|Bloodbound Feeders]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_azmeri_spirit_vampiric_spirits_enabled"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "All [ExtraContent|Extra Content] in Map has a chance to be infuenced by the Sanguar",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_bestiary_monster_damage_+%_final"
     ],
     "trade_stats": null,
@@ -390341,6 +390795,42 @@
           []
         ],
         "string": "ビヨンドのポータルはビヨンドデーモンを追加で1体スポーンさせる",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_beyond_rules"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Blood from slain Enemies in Map merge to summon the Sanguar",
         "reminder_text": null,
         "is_markup": null
       }
@@ -397487,6 +397977,49 @@
   {
     "English": null,
     "ids": [
+      "map_essence_monsters_are_vampiric_chance_%"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1987995822",
+        "text": "Essence Monsters in Map are Bloodbound",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Essence] Monsters in Map are Bloodbound",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_essence_monsters_have_additional_essences"
     ],
     "trade_stats": null,
@@ -404069,6 +404602,322 @@
   {
     "English": null,
     "ids": [
+      "map_monster_additional_standalone_boss-chimerawetlands"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_2771409108",
+        "text": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-crowbell"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains The Black Crow and many packs of bramble beasts",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-greatwhiteone"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains The Sandstrider and many packs aquatic mutations",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-mudburrowerhead"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_286272493",
+        "text": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Gorian, the Moving Earth and many packs of their brood of vermin",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-mutantbird2"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-quadrilla"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_1269385073",
+        "text": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-rathbreaker"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Caedron, the Hyena Lord and many packs of lesser beasts",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_monster_additional_standalone_boss-shakari"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_3289135505",
+        "text": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains Karash, The Dune Dweller and many packs of arachnoids",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_monster_and_player_onslaught_effect_+%"
     ],
     "trade_stats": null,
@@ -408691,6 +409540,67 @@
           ]
         ],
         "string": "エリアには[StoneSummoningCircle|サモニングサークル]が出現する\nエリアには再アクティベートのルーンが{0}個出現する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_num_extra_vampire_shrines"
+    ],
+    "trade_stats": [
+      {
+        "id": "explicit.stat_900830418",
+        "text": "Contains an additional Shrine to Romira",
+        "type": "explicit",
+        "option": null
+      }
+    ],
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Contains an additional [Shrine|Shrine] to Romira",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Contains {0} additional [Shrine|Shrines] to Romira",
         "reminder_text": null,
         "is_markup": null
       }
@@ -415799,6 +416709,60 @@
   {
     "English": null,
     "ids": [
+      "map_rogue_exile_spawn_x_vampiric_exiles"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains an additional Bloodbound [RogueExile|Rogue Exile]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains {0} additional Bloodbound [RogueExile|Rogue Exiles]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_rogue_exiles_are_doubled"
     ],
     "trade_stats": null,
@@ -416885,6 +417849,42 @@
   {
     "English": null,
     "ids": [
+      "map_stone_circle_are_vampiric_chance_%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[StoneSummoningCircle|Summoning Circles] are bent to the will of Romira",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "map_stone_circle_chance_+%"
     ],
     "trade_stats": null,
@@ -416983,6 +417983,42 @@
           ]
         ],
         "string": "テンペストエフェクトの効果範囲が{0}%減少する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_strongbox_are_vampiric_chance_%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 100,
+            "max": 100,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Strongbox|Strongboxes] in Map summon Bloodbound [Rarity|Rare] monsters",
         "reminder_text": null,
         "is_markup": null
       }
@@ -423145,6 +424181,42 @@
           []
         ],
         "string": "モンスターのライフが{0}%上昇する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "map_wildwood_is_vampiric"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Map contains The Crimson Wildwood",
         "reminder_text": null,
         "is_markup": null
       }
@@ -431617,6 +432689,44 @@
   {
     "English": null,
     "ids": [
+      "minion_base_life_leech_from_physical_attack_damage_permyriad"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "divide_by_one_hundred"
+          ]
+        ],
+        "string": "ミニオンは[Physical|物理][Attack|アタック]ダメージの{0}%をライフとして[LifeLeech|リーチ]する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "minion_base_maximum_cold_damage_resistance_%"
     ],
     "trade_stats": null,
@@ -433883,6 +434993,42 @@
           []
         ],
         "string": "ミニオンのライフが最大値を超過した火耐性により増加する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "minion_life_leeched_from_hits_also_leeches_x%_to_parent"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "ミニオンが[Hit|ヒット]からライフを[LifeLeech|リーチ]すると\nプレイヤーに同量のライフの{0}%を[LifeLeech|リーチ]が起きる",
         "reminder_text": null,
         "is_markup": null
       }
@@ -441983,6 +443129,42 @@
           []
         ],
         "string": "投射物以外の連鎖する雷スキルは{0}回連鎖する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "non_skill_base_all_damage_%_to_gain_as_fire_with_non_channelling_spells_per_100_current_mana"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "プレイヤーが現在持っているマナ100ごとにチャネリング以外の[Spell|スペル]はダメージの{0}%を追加[Fire|火]ダメージとして[Gain|獲得]する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -452291,14 +453473,7 @@
     "ids": [
       "poison_on_ambushing_hit"
     ],
-    "trade_stats": [
-      {
-        "id": "explicit.stat_2540310085",
-        "text": "Ambushing Hits inflict Poison",
-        "type": "explicit",
-        "option": null
-      }
-    ],
+    "trade_stats": null,
     "hidden": null,
     "French": null,
     "German": null,
@@ -452317,7 +453492,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[Ambushing] [Hit|Hits] inflict [Poison]",
+        "string": "[Ambushing|奇襲][Hit|ヒット]は[Poison|毒]を付与する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -461330,14 +462505,7 @@
     "ids": [
       "recover_4_life_per_30_life_regeneration_per_minute_every_4_seconds"
     ],
-    "trade_stats": [
-      {
-        "id": "explicit.stat_2262081212",
-        "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
-        "type": "explicit",
-        "option": null
-      }
-    ],
+    "trade_stats": null,
     "hidden": null,
     "French": null,
     "German": null,
@@ -461356,7 +462524,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+        "string": "4秒ごとに自動回復による毎秒のライフ回復0.5ごとに4のライフを回復する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -492633,6 +493801,62 @@
   {
     "English": null,
     "ids": [
+      "trap_arming_duration_+%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[Trap|トラップ][DetonationTime|起爆時間]が{0}%減少する",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Trap|トラップ][DetonationTime|起爆時間]が{0}%増加する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "trap_implicit_trap_rearm_time_override_ms"
     ],
     "trade_stats": null,
@@ -504455,7 +505679,7 @@
         "index_handlers": [
           []
         ],
-        "string": "数値が50%より低い[Elemental|元素][Resistances|耐性]ごとに[Armour|アーマー]の{0}%を[ElementalDamage|元素ダメージ]に適用する",
+        "string": "数値が50%より低い[ElementalDamage|元素][Resistances|耐性]ごとに[Armour|アーマー]の{0}%を[ElementalDamage|元素ダメージ]に適用する",
         "reminder_text": null,
         "is_markup": null
       }

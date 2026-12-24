@@ -9488,10 +9488,12 @@
       "name": "Secrets des Anciens",
       "skill_points": 0,
       "stat_text": [
-        "Ajoute des [IncursionRestrictedRoom|Salles restreintes] de Recherche en terraformation qui conf\u00e8rent des Bonus de [Biome|Biome] au Temple"
+        "Ajoute des [IncursionRestrictedRoom|Salles restreintes] de Recherche en terraformation qui conf\u00e8rent des Bonus de [Biome|Biome] au Temple",
+        "Each Terraforming Research Room from defeating the Architect allows placement of an additional [IncursionRestrictedRoom|Restricted Room]"
       ],
       "stats": {
-        "map_incursion_biome_reward_rooms_unlocked": 1
+        "map_incursion_biome_reward_rooms_unlocked": 1,
+        "map_incursion_reward_room_extra_for_each_biome_room": 1
       },
       "weapon_set_points": 0
     },
@@ -9538,7 +9540,7 @@
       "name": "Precursor Influence",
       "skill_points": 0,
       "stat_text": [
-        "50% chance to add an [BonusMapEvent|Ancient Modifier] to a nearby Map when completing [BonusMapEvent|Ancient Modifier] Maps"
+        "50% de chances d'ajouter un [BonusMapEvent|Modificateur Antique] \u00e0 une Carte \u00e0 proximit\u00e9 lorsque vous terminez des Cartes de [BonusMapEvent|Modificateur Antique]"
       ],
       "stats": {
         "map_ancient_modifier_add_atlas_event_when_complete_chance_%": 50
@@ -9680,7 +9682,7 @@
       "skill_points": 0,
       "stat_text": [
         "33% d'Augmentation du rayon de r\u00e9v\u00e9lation des [PrecursorTower|Tour des Pr\u00e9d\u00e9cesseurs]",
-        "Completing [PrecursorTower|Precursor Towers] adds 3 [BonusMapEvent|Ancient Modifiers] to 3 different nearby Maps"
+        "Terminer une [PrecursorTower|Tour des Pr\u00e9d\u00e9cesseurs] ajoute 3 [BonusMapEvent|Modificateurs Antiques] \u00e0 3 Cartes diff\u00e9rentes \u00e0 proximit\u00e9"
       ],
       "stats": {
         "dummy_display_tower_extra_reveal_radius_+%": 33,
@@ -10992,7 +10994,7 @@
       "name": "On the Wind",
       "skill_points": 0,
       "stat_text": [
-        "Choisissez entre des [AzmeriSpirit|Esprits azm\u00e9riens] plus rapides ou stables"
+        "Adjust how [AzmeriSpirit|Azmeri Spirits] behave"
       ],
       "stats": {
         "dummy_display_azmeri_spirit_speed_selector": 1
@@ -11055,7 +11057,7 @@
       "name": "History of the Precursors",
       "skill_points": 0,
       "stat_text": [
-        "Select a bonus from Precursor energy for [Biome|City] Areas"
+        "S\u00e9lectionnez un bonus conf\u00e9r\u00e9 par l'\u00e9nergie des Pr\u00e9d\u00e9cesseurs pour les Zones de Biome [Biome|Cit\u00e9]"
       ],
       "stats": {
         "dummy_display_city_precursor_history_multichoice": 1
@@ -13228,17 +13230,17 @@
       "is_free": false,
       "is_icon_only": false,
       "is_jewel_socket": false,
-      "is_keystone": false,
+      "is_keystone": true,
       "is_multiple_choice": false,
       "is_multiple_choice_option": false,
-      "is_notable": true,
+      "is_notable": false,
       "name": "Armement du mal",
       "skill_points": 0,
       "stat_text": [
-        "Les objets d'[Equipment|\u00c9quipement] [Rarity|Rares] de Palier 5 c\u00e9d\u00e9s par les monstres [ContainsAbyss|Abyssaux] ont un [Abyssalify|Modificateur Profan\u00e9]"
+        "Upgrade Tier 5 [Rarity|Rare] [Equipment] dropped by [ContainsAbyss|Abyssal] monsters"
       ],
       "stats": {
-        "map_abyss_monsters_drop_desecrated_tier_5_rares": 1
+        "dummy_display_abyss_tier_5_rare_selector": 1
       },
       "weapon_set_points": 0
     },

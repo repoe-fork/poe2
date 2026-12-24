@@ -15741,6 +15741,60 @@
   {
     "English": null,
     "ids": [
+      "base_added_cooldown_count"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": -1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "サポートされたスキルのクールダウン使用回数 {0}",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "サポートされたスキルのクールダウン使用回数 {0}",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "base_all_ailment_duration_+%"
     ],
     "trade_stats": null,
@@ -55176,7 +55230,7 @@
             "negate"
           ]
         ],
-        "string": "[Lightning|雷][ElementalInfusion|インフュージョン]を持っている間、サポートされたスキルの雷ダメージが{0}%低下する",
+        "string": "[Lightning|雷][ElementalInfusion|インフュージョン]を持っている間、サポートされたスキルの[Lightning|雷]ダメージが{0}%低下する",
         "reminder_text": null,
         "is_markup": null
       }
@@ -61385,6 +61439,98 @@
   {
     "English": null,
     "ids": [
+      "support_scattered_fragments_projectile_speed_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "サポートされたスキルの[Projectile|投射物]スピードが{0}%上昇する",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "サポートされたスキルの[Projectile|投射物]スピードが{0}%低下する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_variation_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "サポートされたスキルにより放たれたそれぞれの[Fragment|フラグメント]は\nランダムな[Projectile|投射物]スピードと投射角のバリエーションを持つ",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "support_scattershot_skill_speed_+%_final"
     ],
     "trade_stats": null,
@@ -66042,6 +66188,62 @@
           ]
         ],
         "string": "サポートされたスキルの[Projectile|投射物]スピードが{0}%低下する",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_toxic_residue_poison_effect_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "サポートされたスキルによる毒の雲を通り抜けた[Projectile|投射物]は[Hit|ヒット]時に[Poison|毒]を付与し、[BuffMagnitude|強度]が{0}%上昇する",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "サポートされたスキルによる毒の雲を通り抜けた[Projectile|投射物]は[Hit|ヒット]時に[Poison|毒]を付与し、[BuffMagnitude|強度]が{0}%低下する",
         "reminder_text": null,
         "is_markup": null
       }

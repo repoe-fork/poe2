@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "[SkillSpeed|스킬 속도]와 [CooldownRecovery|재사용 대기시간 회복 속도]가 증가합니다.",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "덧없음",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -7648,7 +7648,7 @@
   "rampage_stack": {
     "description": "",
     "invisible": false,
-    "name": "광란",
+    "name": "연쇄 처치",
     "removable": false,
     "stats": [],
     "visuals": "killstreak",
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "소각을 사용하고 있습니다.",
+    "description": "소각의 피해와 범위가 증폭됩니다.",
     "invisible": false,
     "name": "소각",
     "removable": false,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -56435,7 +56436,7 @@
     "stack_limit": null
   },
   "fury": {
-    "description": "피해를 추가 [Fire|화염] 피해로 [Gain|획득]합니다.",
+    "description": "피해를 추가 [Physical|물리] 피해로 [Gain|획득]합니다.",
     "invisible": false,
     "name": "광분",
     "removable": false,
@@ -57615,7 +57616,7 @@
     "stack_limit": null
   },
   "the_beast_boss_beam": {
-    "description": "광선 속에 서 있어 지속 [Lightning|번개] 피해를 받고 있습니다.",
+    "description": "광선 속에 서 있어 지속 [Fire|화염] 피해를 받고 있습니다.",
     "invisible": false,
     "name": "세차게 흐르는 살",
     "removable": false,
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "감염된 쥐 떼가 당신의 살점을 노리며 지속 [Physical|물리] 피해를 줍니다.",
+    "description": "감염된 쥐 떼가 살점을 노리며 지속 [Physical|물리] 피해를 줍니다.",
     "invisible": false,
     "name": "쥐 떼",
     "removable": false,
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "[Hit|명중]이 피해의 25%와 동일한 [CorruptedBlood|타락한 피] 유발"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "[ElementalDamage|원소 피해]가 [Bleeding|출혈] 유발 가능",
+          "[Hit|명중] 시 [Bleeding|출혈]",
+          "플레이어가 유발하는 [Bleeding|출혈]의 [BuffMagnitude|강도] 50% 증가"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "[LowLife|낮은 생명력] 상태의 적에게 주는 [Hit|명중] 피해 33% 증가"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "잔인함",
+          "[LowLife|낮은 생명력] 상태의 적에게 주는 [Hit|명중] 피해 33% 증가"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "[Thorns|가시] 피해의 20%를 [LifeLeech|생명력으로 흡수]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "[Spell|주문] 피해의 20%를 [LifeLeech|생명력으로 흡수]",
+          "[Thorns|가시] 피해의 20%를 [LifeLeech|생명력으로 흡수]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "[Attack|공격] 및 시전 속도 20% 증가"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "피해를 물리 피해로 획득하고, 소용돌이치는 흡혈 박쥐 떼에 휩싸입니다.",
+    "invisible": false,
+    "name": "로미라의 몰려드는 성소",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "피해의 50%를 추가 [Physical|물리] 피해로 [Gain|획득]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "피해를 물리 피해로 획득하고, 소용돌이치는 흡혈 박쥐 떼에 휩싸입니다.",
+    "invisible": false,
+    "name": "로미라의 몰려드는 성소",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "피해의 30%를 추가 [Physical|물리] 피해로 [Gain|획득]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "피해의 30%를 추가 [Physical|물리] 피해로 [Gain|획득]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "지속 [Physical|물리] 피해를 받고 있습니다.",
+    "invisible": false,
+    "name": "흡혈 박쥐 떼",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "피해를 물리 피해로 획득하고, 분리하는 낫이 주기적으로 주위를 넓게 가릅니다.",
+    "invisible": false,
+    "name": "로미라의 수확하는 성소",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "피해의 50%를 추가 [Physical|물리] 피해로 [Gain|획득]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "피해를 물리 피해로 획득하고, 분리하는 낫이 주기적으로 주위를 넓게 가릅니다.",
+    "invisible": false,
+    "name": "로미라의 수확하는 성소",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "피해의 30%를 추가 [Physical|물리] 피해로 [Gain|획득]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "피해의 30%를 추가 [Physical|물리] 피해로 [Gain|획득]"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "주위 시신들의 남은 생기가 추출되어 플레이어에게 날아옵니다.",
+    "invisible": false,
+    "name": "마지막 한 방울까지",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "[CorruptedBlood|타락한 피]를 적용받고 있습니다.",
+    "invisible": false,
+    "name": "강제 수혈",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "[Hit|명중] 시 일정 확률로 [Bleeding|출혈]을 유발하고 피해를 추가 [Physical|물리] 피해로 획득합니다.",
+    "invisible": false,
+    "name": "혈액 쇄도",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "[Hit|명중] 시 일정 확률로 [Bleeding|출혈]을 유발하고 피해를 추가 [Physical|물리] 피해로 획득합니다.",
+    "invisible": false,
+    "name": "혈액 쇄도",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "주는 모든 피해로부터 [LifeLeech|생명력을 흡수]합니다.",
+    "invisible": false,
+    "name": "가시지 않는 갈증",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "움직임이 느려지고, 주는 피해가 감소합니다.",
+    "invisible": false,
+    "name": "강박적 응시",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "동작 속도 25% 감소",
+          "피해 90% 감소"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

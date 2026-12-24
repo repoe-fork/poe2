@@ -12060,6 +12060,14 @@
           "item": null,
           "description": null,
           "name": null
+        },
+        {
+          "id": "bat_idol_blood_ground_while_moving",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": null,
+          "name": null
         }
       ],
       "BuffTemplates": [
@@ -15185,8 +15193,8 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
-          "name": "[DNT] Transience"
+          "description": "[SkillSpeed|스킬 속도]와 [CooldownRecovery|재사용 대기시간 회복 속도]가 증가합니다.",
+          "name": "덧없음"
         }
       ]
     },
@@ -16823,7 +16831,7 @@
           "buff_id": null,
           "buff_category": "Active skill",
           "item": null,
-          "description": "소각을 사용하고 있습니다.",
+          "description": "소각의 피해와 범위가 증폭됩니다.",
           "name": "소각"
         }
       ]
@@ -33513,7 +33521,7 @@
           "buff_category": null,
           "item": null,
           "description": null,
-          "name": "광란"
+          "name": "연쇄 처치"
         }
       ]
     },
@@ -50035,6 +50043,14 @@
     "sounds": null,
     "custom_frame": null
   },
+  "shocked_doryani_generic": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/buffshocked.dds",
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
   "hunters_mark": {
     "description": null,
     "icon": "Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.dds",
@@ -50063,6 +50079,22 @@
     "custom_frame": null
   },
   "electrocute_doryani": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_charged_slash": {
+    "description": null,
+    "icon": null,
+    "name": null,
+    "sources": null,
+    "sounds": null,
+    "custom_frame": null
+  },
+  "electrocute_doryani_generic": {
     "description": null,
     "icon": null,
     "name": null,
@@ -58300,7 +58332,7 @@
           "buff_id": null,
           "buff_category": "Buff",
           "item": null,
-          "description": "피해를 추가 [Fire|화염] 피해로 [Gain|획득]합니다.",
+          "description": "피해를 추가 [Physical|물리] 피해로 [Gain|획득]합니다.",
           "name": "광분"
         }
       ]
@@ -59229,7 +59261,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "광선 속에 서 있어 지속 [Lightning|번개] 피해를 받고 있습니다.",
+          "description": "광선 속에 서 있어 지속 [Fire|화염] 피해를 받고 있습니다.",
           "name": "세차게 흐르는 살"
         }
       ]
@@ -59435,7 +59467,7 @@
           "buff_id": null,
           "buff_category": "Debuff",
           "item": null,
-          "description": "감염된 쥐 떼가 당신의 살점을 노리며 지속 [Physical|물리] 피해를 줍니다.",
+          "description": "감염된 쥐 떼가 살점을 노리며 지속 [Physical|물리] 피해를 줍니다.",
           "name": "쥐 떼"
         }
       ]
@@ -61224,22 +61256,6 @@
     "sources": {
       "BuffDefinitions": [
         {
-          "id": "shrine_vampire_corrupted_blood_player",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "적에게 타락한 피를 적용합니다.",
-          "name": "로미라의 마멸 성소"
-        },
-        {
-          "id": "shrine_vampire_corrupted_blood_monster",
-          "buff_id": null,
-          "buff_category": "Buff shrine",
-          "item": null,
-          "description": "적에게 타락한 피를 적용합니다.",
-          "name": "로미라의 마멸 성소"
-        },
-        {
           "id": "shrine_vampire_souleater_monster",
           "buff_id": null,
           "buff_category": "Buff shrine",
@@ -61912,6 +61928,209 @@
           "item": null,
           "description": "[Physical|물리] [Hit|명중]이 [BloodLoss|혈액상실]을 유발하고, 적의 [BloodLoss|혈액상실]에 따라 생명력을 [LifeLeech|흡수]합니다.",
           "name": "투기장의 피"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "피해를 물리 피해로 획득하고, 소용돌이치는 흡혈 박쥐 떼에 휩싸입니다.",
+          "name": "로미라의 몰려드는 성소"
+        },
+        {
+          "id": "shrine_vampire_batswarm_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "피해를 물리 피해로 획득하고, 소용돌이치는 흡혈 박쥐 떼에 휩싸입니다.",
+          "name": "로미라의 몰려드는 성소"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_reaping": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_reaping",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "피해를 물리 피해로 획득하고, 분리하는 낫이 주기적으로 주위를 넓게 가릅니다.",
+          "name": "로미라의 수확하는 성소"
+        },
+        {
+          "id": "shrine_vampire_reaping_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "피해를 물리 피해로 획득하고, 분리하는 낫이 주기적으로 주위를 넓게 가릅니다.",
+          "name": "로미라의 수확하는 성소"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireShrine1.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_batswarm_damage",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "지속 [Physical|물리] 피해를 받고 있습니다.",
+          "name": "흡혈 박쥐 떼"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_corpse_revenge",
+          "buff_id": null,
+          "buff_category": null,
+          "item": null,
+          "description": "주위 시신들의 남은 생기가 추출되어 플레이어에게 날아옵니다.",
+          "name": "마지막 한 방울까지"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "shrine_vampire_corrupted_blood_player",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "적에게 타락한 피를 적용합니다.",
+          "name": "로미라의 마멸 성소"
+        },
+        {
+          "id": "shrine_vampire_corrupted_blood_monster",
+          "buff_id": null,
+          "buff_category": "Buff shrine",
+          "item": null,
+          "description": "적에게 타락한 피를 적용합니다.",
+          "name": "로미라의 마멸 성소"
+        },
+        {
+          "id": "vampiric_corrupted_blood_monster_mod_aura",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "[CorruptedBlood|타락한 피]를 적용받고 있습니다.",
+          "name": "강제 수혈"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_self",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "[Hit|명중] 시 일정 확률로 [Bleeding|출혈]을 유발하고 피해를 추가 [Physical|물리] 피해로 획득합니다.",
+          "name": "혈액 쇄도"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/VampireOfficerBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampire_officer_blood_buff_other",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "[Hit|명중] 시 일정 확률로 [Bleeding|출혈]을 유발하고 피해를 추가 [Physical|물리] 피해로 획득합니다.",
+          "name": "혈액 쇄도"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_enrage_leech": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodLossBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_enrage_leech",
+          "buff_id": null,
+          "buff_category": "Buff",
+          "item": null,
+          "description": "주는 모든 피해로부터 [LifeLeech|생명력을 흡수]합니다.",
+          "name": "가시지 않는 갈증"
+        }
+      ]
+    },
+    "sounds": null,
+    "custom_frame": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": null,
+    "icon": "Art/2DArt/BuffIcons/BloodFeverBuff.dds",
+    "name": null,
+    "sources": {
+      "BuffDefinitions": [
+        {
+          "id": "vampiric_gargoyle_gaze",
+          "buff_id": null,
+          "buff_category": "Debuff",
+          "item": null,
+          "description": "움직임이 느려지고, 주는 피해가 감소합니다.",
+          "name": "강박적 응시"
         }
       ]
     },

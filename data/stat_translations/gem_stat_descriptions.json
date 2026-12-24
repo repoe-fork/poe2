@@ -12679,7 +12679,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Non-Instant Skills have {0} Cooldown Use",
+        "string": "Supported Non-Instant Skills have {0} Cooldown use",
         "reminder_text": null,
         "is_markup": null
       },
@@ -12697,7 +12697,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Supported Non-Instant Skills have {0} Cooldown Uses",
+        "string": "Supported Non-Instant Skills have {0} Cooldown uses",
         "reminder_text": null,
         "is_markup": null
       }
@@ -15725,6 +15725,60 @@
     ],
     "ids": [
       "barrage_support_projectile_spread_+%"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": [
+      {
+        "condition": [
+          {
+            "min": -1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Supported Skills have {0} Cooldown use",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Supported Skills have {0} Cooldown uses",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "ids": [
+      "base_added_cooldown_count"
     ],
     "trade_stats": null,
     "hidden": null,
@@ -55171,7 +55225,7 @@
             "negate"
           ]
         ],
-        "string": "Supported Skills deal {0}% less ]Lightning] damage ehile you have a [Lightning] [ElementalInfusion|Infusion]",
+        "string": "Supported Skills deal {0}% less [Lightning] damage ehile you have a [Lightning] [ElementalInfusion|Infusion]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -61401,6 +61455,98 @@
         "index_handlers": [
           []
         ],
+        "string": "Supported Skills have {0}% more [Projectile] speed",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Supported Skills have {0}% less [Projectile] speed",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Each [Fragment] fired by Supported Skills has random\n[Projectile] speed and angle variation",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_variation_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
         "string": "Supported Skills have {0}% more [SkillSpeed|Skill Speed]",
         "reminder_text": null,
         "is_markup": null
@@ -65592,7 +65738,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Enemies within radius of Supported [Banner|Banners] have {0}% [Exposure|Elemental Exposure] per 1000 player [Armour], up to a maximum of 50%",
+        "string": "Enemies within radius of Supported [Banner|Banners] you place have {0}% [Exposure|Elemental Exposure] per 1000 player [Armour], up to a maximum of 50%",
         "reminder_text": null,
         "is_markup": null
       }
@@ -66043,6 +66189,62 @@
     ],
     "ids": [
       "support_titanic_arrows_projectile_speed_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Projectile|Projectiles] that have passed through gas clouds created by Supported Skills [Poison] on [Hit], with {0}% more [BuffMagnitude|Magnitude]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[Projectile|Projectiles] that have passed through gas clouds created by Supported Skills [Poison] on [Hit], with {0}% less [BuffMagnitude|Magnitude]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "ids": [
+      "support_toxic_residue_poison_effect_+%_final"
     ],
     "trade_stats": null,
     "hidden": null,

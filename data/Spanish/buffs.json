@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "Tienes la [SkillSpeed|velocidad de las habilidades] y la [CooldownRecovery|velocidad de recuperación del enfriamiento] aumentadas.",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "Fugacidad",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -7648,7 +7648,7 @@
   "rampage_stack": {
     "description": "",
     "invisible": false,
-    "name": "Desenfreno",
+    "name": "Racha de asesinatos",
     "removable": false,
     "stats": [],
     "visuals": "killstreak",
@@ -14389,7 +14389,7 @@
   "old_decay": {
     "description": "Este efecto nocivo aplica daño de [Chaos|caos] degenerativo.",
     "invisible": false,
-    "name": "Decaimiento",
+    "name": "[DNT-UNUSED] No Longer Decay",
     "removable": false,
     "stats": [
       "base_chaos_damage_taken_per_minute"
@@ -15077,7 +15077,7 @@
     "stack_limit": null
   },
   "cover_in_ash": {
-    "description": "Tu velocidad de movimiento está [Slow|ralentizada] y recibes daño de [Fire|fuego] aumentado.",
+    "description": "El efecto nocivo aumenta la [BuffMagnitude|magnitud] de la [Flammability|inflamabilidad] que se aplica al objetivo.",
     "invisible": false,
     "name": "Cubierto de ceniza ",
     "removable": false,
@@ -33099,7 +33099,7 @@
     "stack_limit": null
   },
   "flame_link_source": {
-    "description": "Le otorgas daño de fuego adicional al objetivo de este vínculo.",
+    "description": "Le otorgas al objetivo de este [Link|vínculo] daño de [Fire|fuego] agregado para sus [Attack|ataques].",
     "invisible": false,
     "name": "Vínculo de llamas",
     "removable": false,
@@ -33111,7 +33111,7 @@
     "stack_limit": null
   },
   "flame_link_target": {
-    "description": "Tienes daño de fuego adicional.",
+    "description": "El efecto beneficioso otorga daño de [Fire|fuego] agregado a los [Attack|ataques].",
     "invisible": false,
     "name": "Vínculo de llamas",
     "removable": true,
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "Estás usando Incinerar",
+    "description": "Tu Incinerar inflige más daño y es más grande",
     "invisible": false,
     "name": "Incinerar",
     "removable": false,
@@ -44205,7 +44205,7 @@
     "stack_limit": null
   },
   "overwhelming_pressure_aura": {
-    "description": "Umbrales de [EnemyStunThreshold|aturdimiento] y [AilmentThreshold|estados alterados] reducidos.",
+    "description": "Menos [EnemyStunThreshold|umbral de aturdimiento] y [AilmentThreshold|umbral de estados alterados].",
     "invisible": false,
     "name": "Presencia abrumadora",
     "removable": false,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -50796,7 +50797,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_archer": {
-    "description": "Este tipo de alma otorga un 25% de probabilidad de [Pierce|perforar] por cada alma.",
+    "description": "Este tipo de alma otorga +25% de probabilidad [Surpassing|sobrepasante] de [Pierce|perforar] a un objetivo por cada alma.",
     "invisible": false,
     "name": "Alma de la umbra",
     "removable": false,
@@ -56435,7 +56436,7 @@
     "stack_limit": null
   },
   "fury": {
-    "description": "[Gain|Ganas] el daño como daño de [Fire|fuego] extra.",
+    "description": "[Gain|Ganas] el daño como daño [Physical|físico] extra.",
     "invisible": false,
     "name": "Ferocidad",
     "removable": false,
@@ -57615,7 +57616,7 @@
     "stack_limit": null
   },
   "the_beast_boss_beam": {
-    "description": "Recibes daño de [Lightning|rayo] degenerativo mientras estés en el haz.",
+    "description": "Recibes daño de [Fire|fuego] degenerativo mientras estés en el haz.",
     "invisible": false,
     "name": "Carne palpitante",
     "removable": false,
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "El enjambre infectado ansía devorar tu carne e inflige daño [Physical|físico] degenerativo.",
+    "description": "El enjambre infectado ansía devorar la carne e inflige daño [Physical|físico] degenerativo.",
     "invisible": false,
     "name": "Enjambre de ratas",
     "removable": false,
@@ -57855,7 +57856,7 @@
     "stack_limit": null
   },
   "rat_king_goop_ball": {
-    "description": "Cada acumulación hace que recibas el daño [Physical|físico] y de [Chaos|caos] aumentado un 10%.",
+    "description": "Cada acumulación aplica daño [Physical|físico] y de [Chaos|caos] recibido aumentado un 10%.",
     "invisible": false,
     "name": "Recubrimiento ácido",
     "removable": false,
@@ -58292,7 +58293,7 @@
         },
         "stat_text": [
           "Los [Strike|golpes] infligen [MeleeSplash|daño colateral]",
-          "[Strike|Strikes] [Gain] 15% of damage as Extra [Lightning] damage"
+          "Los [Strike|golpes] [Gain|ganan] el 15% del daño como daño de [Lightning|rayo] extra"
         ],
         "visuals": null
       }
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "Los [Hit|impactos] aplican [CorruptedBlood|sangre corrupta] equivalente al 25% del daño"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "El [ElementalDamage|daño elemental] también [Contributes|contribuye] a la [BuffMagnitude|magnitud] del [Bleeding|sangrado]",
+          "[Bleeding|Sangrado] al [Hit|impactar]",
+          "[BuffMagnitude|Magnitud] del [Bleeding|sangrado] que aplicas aumentada un 50%"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "Daño con [Hit|impactos] aumentado un 33% contra los enemigos que tienen la [LowLife|vida baja]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "Sanguinolencia extra",
+          "Daño con [Hit|impactos] aumentado un 33% contra los enemigos que tienen la [LowLife|vida baja]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "El 20% del daño de las [Thorns|espinas] se [LifeLeech|absorbe como vida]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "El 20% del daño de los [Spell|hechizos] se [LifeLeech|absorbe como vida]",
+          "El 20% del daño de las [Thorns|espinas] se [LifeLeech|absorbe como vida]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "Velocidades de [Attack|ataque] y lanzamiento de hechizos aumentadas un 20%"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61246,7 +61332,7 @@
     "stack_limit": null
   },
   "festering_wounds": {
-    "description": "Más [BuffEffect|efecto] de [Poison|veneno] en este objetivo.",
+    "description": "Más [BuffEffect|efecto] del [Poison|veneno] en este objetivo.",
     "invisible": false,
     "name": "Heridas infectadas",
     "removable": false,
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "Ganas el daño como daño físico y estás rodeado por un vórtice de murciélagos vampíricos.",
+    "invisible": false,
+    "name": "Santuario de murciélagos de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|Ganas] el 50% del daño como daño [Physical|físico] extra"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "Ganas el daño como daño físico y estás rodeado por un vórtice de murciélagos vampíricos.",
+    "invisible": false,
+    "name": "Santuario de murciélagos de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganas] el 30% del daño como daño [Physical|físico] extra"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganas] el 30% del daño como daño [Physical|físico] extra"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "Recibes daño [Physical|físico] degenerativo.",
+    "invisible": false,
+    "name": "Enjambre de murciélagos vampíricos",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "Ganas el daño como daño físico y unas guadañas despedazadoras cortan a tu alrededor de forma periódica.",
+    "invisible": false,
+    "name": "Santuario de siega de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|Ganas] el 50% del daño como daño [Physical|físico] extra"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "Ganas el daño como daño físico y unas guadañas despedazadoras cortan a tu alrededor de forma periódica.",
+    "invisible": false,
+    "name": "Santuario de siega de Romira",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganas] el 30% del daño como daño [Physical|físico] extra"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Ganas] el 30% del daño como daño [Physical|físico] extra"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "La fuerza vital restante de los cadáveres cercanos se extrae y se lanza hacia ti.",
+    "invisible": false,
+    "name": "Hasta la última gota",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "Te están aplicando [CorruptedBlood|sangre corrupta]",
+    "invisible": false,
+    "name": "Transfusión forzada",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "Tienes una probabilidad de aplicar [Bleeding|sangrado] al [Hit|impactar] y ganas daño como daño [Physical|físico] extra.",
+    "invisible": false,
+    "name": "Sobrecarga sanguina",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "Tienes una probabilidad de aplicar [Bleeding|sangrado] al [Hit|impactar] y ganas daño como daño [Physical|físico] extra.",
+    "invisible": false,
+    "name": "Sobrecarga sanguina",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "[LifeLeech|Absorbes vida] de todo el daño que infliges.",
+    "invisible": false,
+    "name": "Sed insaciable",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "Eres más lento e infliges el daño reducido.",
+    "invisible": false,
+    "name": "Mirada fulminante compulsiva",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "Velocidad de acción reducida un 25%",
+          "Daño reducido un 90%"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

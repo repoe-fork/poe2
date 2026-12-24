@@ -9488,10 +9488,12 @@
       "name": "Secrets of the Ancients",
       "skill_points": 0,
       "stat_text": [
-        "Adds Terraforming Research [IncursionRestrictedRoom|Restricted Rooms] which add [Biome] Bonuses to the Temple"
+        "Adds Terraforming Research [IncursionRestrictedRoom|Restricted Rooms] which add [Biome] Bonuses to the Temple",
+        "Each Terraforming Research Room from defeating the Architect allows placement of an additional [IncursionRestrictedRoom|Restricted Room]"
       ],
       "stats": {
-        "map_incursion_biome_reward_rooms_unlocked": 1
+        "map_incursion_biome_reward_rooms_unlocked": 1,
+        "map_incursion_reward_room_extra_for_each_biome_room": 1
       },
       "weapon_set_points": 0
     },
@@ -10992,7 +10994,7 @@
       "name": "On the Wind",
       "skill_points": 0,
       "stat_text": [
-        "Select between faster or stable [AzmeriSpirit|Azmeri Spirits]"
+        "Adjust how [AzmeriSpirit|Azmeri Spirits] behave"
       ],
       "stats": {
         "dummy_display_azmeri_spirit_speed_selector": 1
@@ -13228,17 +13230,17 @@
       "is_free": false,
       "is_icon_only": false,
       "is_jewel_socket": false,
-      "is_keystone": false,
+      "is_keystone": true,
       "is_multiple_choice": false,
       "is_multiple_choice_option": false,
-      "is_notable": true,
+      "is_notable": false,
       "name": "Armaments of Evil",
       "skill_points": 0,
       "stat_text": [
-        "Tier 5 [Rarity|Rare] [Equipment] dropped by [ContainsAbyss|Abyssal] monsters have a [Abyssalify|Desecrated Modifier]"
+        "Upgrade Tier 5 [Rarity|Rare] [Equipment] dropped by [ContainsAbyss|Abyssal] monsters"
       ],
       "stats": {
-        "map_abyss_monsters_drop_desecrated_tier_5_rares": 1
+        "dummy_display_abyss_tier_5_rare_selector": 1
       },
       "weapon_set_points": 0
     },

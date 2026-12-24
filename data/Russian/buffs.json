@@ -3732,9 +3732,9 @@
     "stack_limit": null
   },
   "player_aura_temporal": {
-    "description": "[DNT] You have increased [SkillSpeed|Skill Speed] and [CooldownRecovery|Cooldown Recovery Rate].",
+    "description": "У вас повышена [SkillSpeed|скорость умений] и [CooldownRecovery|скорость перезарядки].",
     "invisible": false,
-    "name": "[DNT] Transience",
+    "name": "Быстротечность",
     "removable": true,
     "stats": [
       "base_cooldown_speed_+%",
@@ -7648,7 +7648,7 @@
   "rampage_stack": {
     "description": "",
     "invisible": false,
-    "name": "Буйство",
+    "name": "Череда убийств",
     "removable": false,
     "stats": [],
     "visuals": "killstreak",
@@ -14389,7 +14389,7 @@
   "old_decay": {
     "description": "Отрицательный эффект наносит постепенный урон [Chaos|хаосом].",
     "invisible": false,
-    "name": "Разложение",
+    "name": "[DNT-UNUSED] No Longer Decay",
     "removable": false,
     "stats": [
       "base_chaos_damage_taken_per_minute"
@@ -15077,7 +15077,7 @@
     "stack_limit": null
   },
   "cover_in_ash": {
-    "description": "Передвижение [Slow|замедлено], получает увеличенный урон от [Fire|огня]",
+    "description": "Отрицательный эффект увеличивает [BuffMagnitude|силу] [Flammability|горючести], накладываемой на цель.",
     "invisible": false,
     "name": "Покрыт пеплом",
     "removable": false,
@@ -33099,7 +33099,7 @@
     "stack_limit": null
   },
   "flame_link_source": {
-    "description": "Вы даруете цели этой Связи дополнительный урон от огня.",
+    "description": "Вы даруете [Attack|атакам], совершаемым целью этой [Link|Связи], дополнительный урон от [Fire|огня].",
     "invisible": false,
     "name": "Пламенная связь",
     "removable": false,
@@ -33111,7 +33111,7 @@
     "stack_limit": null
   },
   "flame_link_target": {
-    "description": "Вы наносите дополнительный урон от огня.",
+    "description": "Положительный эффект дарует [Attack|атакам] дополнительный урон от [Fire|огня].",
     "invisible": false,
     "name": "Пламенная связь",
     "removable": true,
@@ -38768,9 +38768,9 @@
     "stack_limit": null
   },
   "eternal_mana_tempest_buff": {
-    "description": "Your spells are empowered with lightning damage.",
+    "description": "Ваши чары улучшены уроном от молнии.",
     "invisible": false,
-    "name": "Mana Battery",
+    "name": "Накопитель маны",
     "removable": false,
     "stats": [
       "non_skill_base_all_damage_%_to_gain_as_lightning_with_spells",
@@ -38784,9 +38784,9 @@
     "stack_limit": null
   },
   "eternal_mana_tempest_buff_effect": {
-    "description": "10% increased Mana Battery effect per stack.",
+    "description": "10% усиление эффекта Накопителя маны за каждую стадию.",
     "invisible": false,
-    "name": "Growing Power",
+    "name": "Растущая мощь",
     "removable": false,
     "stats": [],
     "visuals": "eternal_mana_tempest_buff_effect",
@@ -41616,7 +41616,7 @@
     "stack_limit": null
   },
   "incinerate_stage_count": {
-    "description": "Вы используете Испепеление.",
+    "description": "Ваше Испепеление усилено и наносит больше урона",
     "invisible": false,
     "name": "Испепеление",
     "removable": false,
@@ -42614,7 +42614,7 @@
     "stack_limit": null
   },
   "ailment_bearer_buff": {
-    "description": "В состоянии Безудержности вы наносите больше урона от стихий, накапливаете больше шкалы стихийных состояний и с большим шансом можете наложить стихийные состояния",
+    "description": "В состоянии Безудержности вы наносите больше урона от стихий и весь урон от [Hit|ударов] влияет на накопление [Shock|шока], [Ignite|поджога], [Chill|охлаждения] и [Freeze|заморозки].",
     "invisible": false,
     "name": "Безудержность",
     "removable": false,
@@ -42886,7 +42886,7 @@
     "stack_limit": null
   },
   "cultural_banner_maraketh_buff": {
-    "description": "Вы получаете дополнительное [Evasion|уклонение] и [Gain|приобретаете] дополнительный [Cold|урон от холода]",
+    "description": "Вы получаете дополнительное [Evasion|уклонение].",
     "invisible": false,
     "name": "Чемпион маракетов",
     "removable": false,
@@ -42901,7 +42901,7 @@
     "stack_limit": null
   },
   "cultural_banner_karui_buff": {
-    "description": "Вы получаете дополнительную [Armour|броню] и [Gain|приобретаете] дополнительный [Fire|урон от  огня]",
+    "description": "Вы получаете дополнительную [Armour|броню].",
     "invisible": false,
     "name": "Чемпион каруи",
     "removable": false,
@@ -42940,7 +42940,7 @@
     "stack_limit": null
   },
   "cultural_banner_vaal_buff": {
-    "description": "Вы [Recoup|восполняете] часть полученного урона в виде здоровья и [Gain|приобретаете] дополнительный [Physical|физический урон]",
+    "description": "Вы [Recoup|восполняете] часть полученного урона в виде здоровья.",
     "invisible": false,
     "name": "Чемпион ваал",
     "removable": false,
@@ -44205,7 +44205,7 @@
     "stack_limit": null
   },
   "overwhelming_pressure_aura": {
-    "description": "Снижает порог [EnemyStunThreshold|оглушения] и [AilmentThreshold|наложения состояний] на врагов.",
+    "description": "Меньший порог [EnemyStunThreshold|оглушения] и [AilmentThreshold|наложения состояний] на врагов.",
     "invisible": false,
     "name": "Подавляющее присутствие",
     "removable": false,
@@ -44405,6 +44405,7 @@
     "removable": false,
     "stats": [
       "poison_on_enemies_you_kill_spread_to_enemies_within_x_from_herald_of_agony",
+      "herald_of_plague_spreads_each_poison_X_times_across_targets_when_spreading_poisons",
       "affected_by_herald_of_agony"
     ],
     "visuals": "herald_of_agony",
@@ -44818,7 +44819,7 @@
     "stack_limit": null
   },
   "ascendancy_tortoise_paua": {
-    "description": "У вас на 80% увеличены [Armour|броня], [Evasion|уклонение] и [EnergyShield|энергетический щит] и на 40% – шанс [Block|блока]",
+    "description": "У вас на 80% увеличены [Armour|броня], [Evasion|уклонение] и [EnergyShield|энергетический щит] и на 40% – шанс [Block|блока], и вы получаете заряд выносливости каждые 6 секунд",
     "invisible": false,
     "name": "Панцирь пауа",
     "removable": false,
@@ -44834,7 +44835,7 @@
     "stack_limit": null
   },
   "ascendancy_warcaller_rage": {
-    "description": "Вы получаете 10 [Rage|свирепости] при нанесении удара [Attack|атакой] и ваша [SkillSpeed|скорость умений] повышена на 20%",
+    "description": "Вы получаете 10 [Rage|свирепости] при нанесении удара [Attack|атакой], ваша [SkillSpeed|скорость умений] повышена на 20% и вы наносите урон по площади ударами ближнего боя",
     "invisible": false,
     "name": "Набат войны",
     "removable": false,
@@ -46097,9 +46098,9 @@
     "stack_limit": null
   },
   "trinity_reserve_buff": {
-    "description": "Build up [Affinity] by dealing [ElementalDamage|Elemental Damage].",
+    "description": "Накапливает [Affinity|Родство] при нанесении [ElementalDamage|урона от стихий].",
     "invisible": false,
-    "name": "Trinity",
+    "name": "Триединство",
     "removable": false,
     "stats": [
       "gain_X_resonance_of_majority_damage_on_hit",
@@ -47482,7 +47483,7 @@
     "stack_limit": null
   },
   "ravenous_swarm_reservation": {
-    "description": "Вы порождаете рои насекомых каждые несколько секунд.",
+    "description": "Вы порождаете рои насекомых, которые быстро атакуют врагов.",
     "invisible": false,
     "name": "Прожорливый рой",
     "removable": false,
@@ -47926,9 +47927,9 @@
     "stack_limit": null
   },
   "cloud_of_vipers_attached_viper": {
-    "description": "Movement speed [Slow|Slowed] by each attached Viper.",
+    "description": "Передвижение [Slow|замедлено] за каждую гадюку.",
     "invisible": false,
-    "name": "Cloud of Vipers",
+    "name": "Облако гадюк",
     "removable": false,
     "stats": [
       "cloud_of_vipers_movement_speed_+%_final"
@@ -48683,7 +48684,7 @@
     "stack_limit": null
   },
   "toxic_domain_buff": {
-    "description": "Расход ресурсов на умения увеличен, вы регенерируете здоровье, а ваши [Attack|атаки] [Projectile|снарядами] создают токсичные пустулы на [Hit|поражённых] врагах.",
+    "description": "Расход ресурсов на умения увеличен, вы регенерируете здоровье, а ваши [Attack|атаки] [Projectile|снарядами] создают токсичные пустулы на [Hit|поражённых] врагах. Используемые умения [Plant|растений] [Plant|разрастаются].",
     "invisible": false,
     "name": "Ядовитое цветение",
     "removable": false,
@@ -49003,7 +49004,7 @@
     "stack_limit": null
   },
   "ancestral_jade_hulk_buff": {
-    "description": "Вы наносите увеличенный на 50% урон.",
+    "description": "Вы наносите увеличенный на 50% урон и приобретаете 25% превосходящий шанс вызвать остаточную волну умениями мощных ударов",
     "invisible": false,
     "name": "Рёв нефритового колосса",
     "removable": false,
@@ -49023,7 +49024,7 @@
         },
         "stat_text": [
           "50% увеличение урона",
-          "Умения [Slam|мощных ударов] с 25% [Surpassing|превосходящим] шансом могут вызвать [Aftershock|остаточную волну]"
+          "Умения [Slam|мощных ударов] с 25% [Surpassing|превосходящим] шансом могут вызвать дополнительную [Aftershock|остаточную волну]"
         ],
         "visuals": null
       }
@@ -49644,7 +49645,7 @@
   "chaos_infusion": {
     "description": "",
     "invisible": false,
-    "name": "Chaos Infusion",
+    "name": "Насыщение хаосом",
     "removable": false,
     "stats": [],
     "visuals": "chaos_infusion",
@@ -50754,7 +50755,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_warrior": {
-    "description": "Этот тип душ дарует 30% повышение шанса [Block|блока] за каждую душу.",
+    "description": "Этот тип душ дарует 10% повышение шанса [Block|блока] за каждую душу.",
     "invisible": false,
     "name": "Теневая душа",
     "removable": false,
@@ -50768,7 +50769,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_reaver": {
-    "description": "Этот тип душ дарует 30% [BuffMagnitude|усиление] [Impale|прокола] каждую душу.",
+    "description": "Этот тип душ дарует 20% [BuffMagnitude|усиление] [Impale|прокола] каждую душу.",
     "invisible": false,
     "name": "Теневая душа",
     "removable": false,
@@ -50796,7 +50797,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_archer": {
-    "description": "Этот тип душ дарует 25% шанс [Pierce|пронзить] за каждую душу.",
+    "description": "Этот тип душ дарует +25% к [Surpassing|превосходящему] шансу [Pierce|пронзить] за каждую душу.",
     "invisible": false,
     "name": "Теневая душа",
     "removable": false,
@@ -50810,7 +50811,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_frost_mage": {
-    "description": "Этот тип душ [Gain|добавляет] 12% урона в виде дополнительного урона от [Cold|холода] за каждую душу.",
+    "description": "Этот тип душ [Gain|добавляет] 10% урона в виде дополнительного урона от [Cold|холода] за каждую душу.",
     "invisible": false,
     "name": "Теневая душа",
     "removable": false,
@@ -50838,7 +50839,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_arsonist": {
-    "description": "Этот тип душ дарует 30% [BuffMagnitude|усиление] [Ignite|поджога] каждую душу.",
+    "description": "Этот тип душ дарует 20% [BuffMagnitude|усиление] [Ignite|поджога] каждую душу.",
     "invisible": false,
     "name": "Теневая душа",
     "removable": false,
@@ -50852,7 +50853,7 @@
     "stack_limit": null
   },
   "lich_skeletal_graft_cleric": {
-    "description": "Этот тип душ дарует 20% повышение максимума энергетического щита за каждую душу.",
+    "description": "Этот тип душ дарует 15% повышение максимума энергетического щита за каждую душу.",
     "invisible": false,
     "name": "Теневая душа",
     "removable": false,
@@ -51629,7 +51630,7 @@
     "stack_limit": null
   },
   "support_thrill_of_the_kill_buff": {
-    "description": "Вы наносите дополнительный урон от [Lightning|молнии].",
+    "description": "Вы наносите [Gain|дополнительный] урон от [Lightning|молнии].",
     "invisible": false,
     "name": "Азарт убийства",
     "removable": false,
@@ -52320,7 +52321,7 @@
   "winter_fusilade_charge_count": {
     "description": "",
     "invisible": false,
-    "name": "Shard of Winter Stages",
+    "name": "Стадии Осколка зимы",
     "removable": false,
     "stats": [],
     "visuals": "winter_fusilade_projectile_count",
@@ -52332,7 +52333,7 @@
   "blood_moon_charge_count": {
     "description": "",
     "invisible": false,
-    "name": "Arohongui's Blood Moon Stages",
+    "name": "Стадии Кровавой луны Арохонгуи",
     "removable": false,
     "stats": [],
     "visuals": "blood_moon_projectile_count",
@@ -55346,7 +55347,7 @@
     "stack_limit": null
   },
   "blueflame_hallucinogenic_debuff": {
-    "description": "You receive [HeavyStun|Heavy Stun] buildup when you use Skills.",
+    "description": "Вы накапливаете [HeavyStun|сильное оглушение] при использовании умений.",
     "invisible": true,
     "name": "Запах удовольствия",
     "removable": false,
@@ -55360,7 +55361,7 @@
     "stack_limit": null
   },
   "blueflame_hallucinogenic_debuff_reapply": {
-    "description": "You receive [HeavyStun|Heavy Stun] buildup when you use Skills.",
+    "description": "Вы накапливаете [HeavyStun|сильное оглушение] при использовании умений.",
     "invisible": true,
     "name": "Запах удовольствия",
     "removable": false,
@@ -55388,7 +55389,7 @@
     "stack_limit": null
   },
   "leviathan_plate_stack": {
-    "description": "Каждая пластина Чешуи левиафана дарует 5% повышение [Armour|брони] и +20% [Armour|брони] также применяется к урону от [Lightning|молнии].\r\n\r\nВы теряете одну пластину каждый раз, когда получаете [Hit|удар].",
+    "description": "Каждая пластина Чешуи левиафана дарует:\r\n• на 4% больше [Armour|брони]\r\n• +25% [Armour|брони] также применяется к урону от [Lightning|молнии]\r\n\r\nВы теряете одну пластину каждый раз, когда получаете [Stun|оглушение].",
     "invisible": false,
     "name": "Чешуя левиафана",
     "removable": false,
@@ -55785,9 +55786,9 @@
     "stack_limit": null
   },
   "magic_barrier": {
-    "description": "[Deflect|Deflected] taken [Hit|Hits].\r\nLose 1 Magic Barrier when taking damage from a [Deflect|Deflected] [Hit].",
+    "description": "[Deflect|Отклоняет] полученные [Hit|удары].\r\nТеряет 1 волшебный барьер при получении урона от [Deflect|отклонённого] [Hit|удара].",
     "invisible": false,
-    "name": "Magic Barrier",
+    "name": "Волшебный барьер",
     "removable": false,
     "stats": [
       "has_magic_barrier_buff",
@@ -55866,9 +55867,9 @@
     "stack_limit": null
   },
   "sword_assault_count": {
-    "description": "You have liquified Buried Blades.",
+    "description": "У вас есть превращённые Вкопанные клинки.",
     "invisible": false,
-    "name": "Seething Metal",
+    "name": "Бурлящий металл",
     "removable": false,
     "stats": [],
     "visuals": "sword_assault_counter",
@@ -55971,9 +55972,9 @@
     "stack_limit": null
   },
   "entropic_wasting": {
-    "description": "You are taking [Chaos] damage over time.",
+    "description": "Вы получаете постепенный урон [Chaos|хаосом].",
     "invisible": false,
-    "name": "Entropic Wasting",
+    "name": "Энтропийное истощение",
     "removable": false,
     "stats": [],
     "visuals": "entropic_wasting",
@@ -56108,7 +56109,7 @@
     "stack_limit": null
   },
   "stone_ward_buff": {
-    "description": "Stores some of the [Physical] damage that you prevent from [Hit|Hits] you take.",
+    "description": "Запасает часть предотвращённого вами [Physical|физического] урона от полученных вами [Hit|ударов].",
     "invisible": false,
     "name": "Каменный барьер",
     "removable": false,
@@ -56190,7 +56191,7 @@
     "stack_limit": null
   },
   "idle_hands": {
-    "description": "У вас повышена [SkillSpeed|скорость умений]",
+    "description": "Отслеживает количество сотворённых вашими куклами чар и дарует 3% повышение скорости умений за каждые.",
     "invisible": false,
     "name": "Праздные руки",
     "removable": false,
@@ -56308,7 +56309,7 @@
     "stack_limit": null
   },
   "reapers_touch": {
-    "description": "Вы теряете 1 Касание Жнеца, если возможно, при [Hit|нанесении удара] по [MonsterRarity|обычной] или [MonsterRarity|волшебной] цели, чтобы придать этому [Hit|удару] бесконечный [CullingStrike|порог добивания]. ",
+    "description": "Вы теряете 1 Касание Жнеца при [Hit|нанесении удара] по [MonsterRarity|обычному] или [MonsterRarity|волшебному] монстру, чтобы немедленно [CullingStrike|добить] его независимо от его здоровья. ",
     "invisible": false,
     "name": "Касание Жнеца",
     "removable": false,
@@ -56465,7 +56466,7 @@
   "fiery_demise": {
     "description": "Вы наносите дополнительный урон от [Fire|огня] [Attack|атаками].",
     "invisible": false,
-    "name": "Combustion",
+    "name": "Сжигание",
     "removable": false,
     "stats": [
       "attack_minimum_added_fire_damage",
@@ -56530,7 +56531,7 @@
     "stack_limit": null
   },
   "lumerius_reality_tear_aura_degen": {
-    "description": "Вы получаете постепенный [Physical|физический] урон.",
+    "description": "Ваша скорость передвижения снижена и вы получаете постепенный [Physical|физический] урон.",
     "invisible": false,
     "name": "Священный раскол",
     "removable": false,
@@ -56660,7 +56661,7 @@
   "daressos_dance": {
     "description": "Each Daresso's Dance causes you to Gain [Deflect|Deflection Rating] equal to 10% of [Evasion|Evasion Rating] and 2% increased [SkillSpeed|Skill Speed].",
     "invisible": false,
-    "name": "Daresso's Dance",
+    "name": "Танец Дарессо",
     "removable": false,
     "stats": [
       "base_deflection_rating_%_of_evasion_rating",
@@ -57068,7 +57069,7 @@
   "dream_tavakai_amber_ground": {
     "description": "You are taking [Physical] damage over time.",
     "invisible": false,
-    "name": "Shattered Amber",
+    "name": "Расколотый янтарь",
     "removable": false,
     "stats": [
       "base_physical_damage_taken_per_minute"
@@ -57386,7 +57387,7 @@
   "support_buried_blade_damage_fountain_aura": {
     "description": "Ближайшие Вкопанные клинки даруют вам больше урона.",
     "invisible": false,
-    "name": "Galvanising Blades",
+    "name": "Побуждающие клинки",
     "removable": false,
     "stats": [
       "melee_weapon_damage_+%_final_from_buried_blades_damage_font"
@@ -57434,7 +57435,7 @@
     "stack_limit": null
   },
   "twilight_order_cannot_die": {
-    "description": "Пока звенят колокола, босс не может быть убит",
+    "description": "За каждый звенящий колокол урон по боссу уменьшается",
     "invisible": false,
     "name": "Святая какофония",
     "removable": false,
@@ -57615,7 +57616,7 @@
     "stack_limit": null
   },
   "the_beast_boss_beam": {
-    "description": "Вы получаете постепенный урон от [Lightning|молнии], пока стоите в луче.",
+    "description": "Вы получаете постепенный урон от [Fire|огня], пока стоите в луче.",
     "invisible": false,
     "name": "Coursing Flesh",
     "removable": false,
@@ -57751,7 +57752,7 @@
   "sandstorm_waltz_stages": {
     "description": "",
     "invisible": false,
-    "name": "Siege of Sands Stages",
+    "name": "Стадии Песчаной осады",
     "removable": false,
     "stats": [],
     "visuals": "sandstorm_waltz_stage",
@@ -57761,9 +57762,9 @@
     "stack_limit": null
   },
   "time_reprieve": {
-    "description": "[Slow|Slows] target.",
+    "description": "[Slow|Замедляет] цель.",
     "invisible": true,
-    "name": "Reprieve",
+    "name": "Отведение",
     "removable": false,
     "stats": [
       "action_speed_+%_final_from_time_reprieve"
@@ -57777,7 +57778,7 @@
   "eternal_screams": {
     "description": "",
     "invisible": false,
-    "name": "Eternal Screams",
+    "name": "Вечные крики",
     "removable": false,
     "stats": [],
     "visuals": "eternal_screams",
@@ -57841,7 +57842,7 @@
     "stack_limit": null
   },
   "rat_king_swarm_aura": {
-    "description": "Заражённый рой жаждет вашей плоти, нанося постепенный [Physical|физический] урон.",
+    "description": "Заражённый рой жаждет вашей плоти, нанося постепенный [Physical|физический] урон. ",
     "invisible": false,
     "name": "Рой крыс",
     "removable": false,
@@ -57855,7 +57856,7 @@
     "stack_limit": null
   },
   "rat_king_goop_ball": {
-    "description": "Вы получаете увеличенный на 10% [Physical|физический] урон и урон [Chaos|хаосом] за каждую стадию.",
+    "description": "Каждая стадия увеличивает получаемный [Physical|физический] урон и урон [Chaos|хаосом] на 10%.",
     "invisible": false,
     "name": "Кислотная жижа",
     "removable": false,
@@ -57886,7 +57887,7 @@
   "summon_spirits_of_solerai_buff": {
     "description": "",
     "invisible": false,
-    "name": "Spirits of Solerai",
+    "name": "Духи Солераи",
     "removable": false,
     "stats": [],
     "visuals": "raging_spirits_buff",
@@ -58079,7 +58080,7 @@
   "lumerius_donut_of_destruction_burn": {
     "description": "Вы получаете постепенный урон от [Fire|огня].",
     "invisible": false,
-    "name": "Горящая земля",
+    "name": "Опаляющий взрыв",
     "removable": false,
     "stats": [
       "base_fire_damage_taken_per_minute",
@@ -58228,7 +58229,7 @@
     "stack_limit": null
   },
   "engulfed_in_darkness": {
-    "description": "Цель [Blind|ослеплена] и дарует 1 [Darkness|тьмы], будучи [Impale|проколотой].\r\nУмение [EngulfInDarkness|Погружение во тьму] взорвётся при определённых условиях, нанося урон [Chaos|хаосом] и создавая [Remnant|сгусток] [Darkness|тьмы].",
+    "description": "Цель [Blind|ослеплена], дарует 1 [Darkness|тьмы], будучи [Impale|проколотой], и взорвётся при определённых условиях.",
     "invisible": false,
     "name": "Погружённость во тьму",
     "removable": false,
@@ -58292,7 +58293,7 @@
         },
         "stat_text": [
           "[Strike|Удары] наносят [MeleeSplash|урон по площади]",
-          "[Strike|Strikes] [Gain] 15% of damage as Extra [Lightning] damage"
+          "[Strike|Удары] [Gain|Наносят] 15% от урона в виде дополнительного урона от [Lightning|молнии]"
         ],
         "visuals": null
       }
@@ -58370,7 +58371,7 @@
   "bloodthirsty_gladiator": {
     "description": "[Bleeding] you Inflict deals Damage 10% faster and your [Armour] is increased by 30%.",
     "invisible": false,
-    "name": "[BloodGladiator|Champion of Theopolis]",
+    "name": "[BloodGladiator|Чемпион Теополиса]",
     "removable": false,
     "stats": [
       "faster_bleed_%",
@@ -58398,7 +58399,7 @@
   "skilled_gladiator": {
     "description": "[SkillSpeed|Skill Speed] is increased by 10% and your [Evasion|Evasion Rating] is increased by 30%.",
     "invisible": false,
-    "name": "[SandGladiator|Champion of Sarn]",
+    "name": "[SandGladiator|Чемпион Сарна]",
     "removable": false,
     "stats": [
       "skill_speed_+%",
@@ -58426,7 +58427,7 @@
   "gladiators_prowess": {
     "description": "[Bleeding] you Inflict deals Damage 15% faster, [SkillSpeed|Skill Speed] is increased by 15%, [Armour] and [Evasion|Evasion Rating] is increased by 30%. Cannot gain [BloodGladiator|Champion of Theopolis] or [SandGladiator|Champion of Sarn] while this [Buff] is active.",
     "invisible": false,
-    "name": "[MasterGladiator|Master of the Arena]",
+    "name": "[MasterGladiator|Мастер арены]",
     "removable": false,
     "stats": [
       "skill_speed_+%",
@@ -58511,7 +58512,7 @@
   "warcry_physical_dark_whispers": {
     "description": "Taking [Chaos] damage causes other enemies afflicted by this [Debuff] to [LifeLoss|Lose Life] based on the damage taken.",
     "invisible": false,
-    "name": "Whispers of the Damned",
+    "name": "Шёпот проклятых",
     "removable": false,
     "stats": [],
     "visuals": "warcry_physical_dark_whispers",
@@ -60279,7 +60280,7 @@
   "neurotoxin": {
     "description": "At 100%, the target will be unable to act, and unable to move if not a player.",
     "invisible": false,
-    "name": "Нейротоксин",
+    "name": "Накопление нейротоксина",
     "removable": false,
     "stats": [],
     "visuals": "neurotoxin",
@@ -60289,9 +60290,9 @@
     "stack_limit": null
   },
   "paralysed": {
-    "description": "Вы [Paralysis|парализованы] и получаете увеличенный урон [Chaos|хаосом]. ",
+    "description": "Получает увеличенный на 20% урон [Chaos|хаосом], не может действовать и не может двигаться, если не является игроком.",
     "invisible": false,
-    "name": "Парализован",
+    "name": "Нейротоксин",
     "removable": false,
     "stats": [
       "chaos_damage_taken_+%",
@@ -60479,7 +60480,7 @@
     "stack_limit": null
   },
   "shrine_vampire_corrupted_blood_player": {
-    "description": "You are applying Corrupted Blood to enemies",
+    "description": "You are applying [CorruptedBlood|Corrupted Blood] to enemies",
     "invisible": false,
     "name": "Romira's Detrition Shrine",
     "removable": true,
@@ -60487,7 +60488,7 @@
       "has_shrine_effect",
       "corrupted_blood_%_max_life_application_per_minute_increased_on_lower_rarity_monster_only"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
@@ -60504,7 +60505,7 @@
     "stack_limit": null
   },
   "shrine_vampire_corrupted_blood_monster": {
-    "description": "You are applying Corrupted Blood to enemies",
+    "description": "Applies [CorruptedBlood|Corrupted Blood] to enemies",
     "invisible": false,
     "name": "Romira's Detrition Shrine",
     "removable": true,
@@ -60512,11 +60513,22 @@
       "has_shrine_effect",
       "inflict_%_of_damage_as_corrupted_blood_on_hit"
     ],
-    "visuals": "shrine_vampire_corrupted_blood",
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
     "category": "Buff shrine",
     "sources": null,
     "templates": {
       "shrine_vampire_corrupted_blood_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "inflict_%_of_damage_as_corrupted_blood_on_hit": 25
+        },
+        "stat_text": [
+          "[Hit|Удары] накладывают [CorruptedBlood|оскверненную кровь] в размере 25% от нанесенного урона"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60576,6 +60588,15 @@
         },
         "stat_text": null,
         "visuals": null
+      },
+      "shrine_vampire_beyond_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "monster_has_beyond_from_stat": 1
+        },
+        "stat_text": null,
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60613,6 +60634,22 @@
         "visuals": null
       },
       "shrine_vampire_bleed_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "chaos_damage_can_inflict_bleeding": 1,
+          "elemental_damage_can_inflict_bleeding": 1,
+          "global_bleed_on_hit": 1,
+          "base_bleeding_effect_+%": 50
+        },
+        "stat_text": [
+          "[ElementalDamage|Урон от стихий] может накладывать [Bleeding|кровотечение]",
+          "Вызывает [Bleeding|кровотечение] при нанесении [Hit|удара]",
+          "50% увеличение [BuffMagnitude|силы] накладываемого вами [Bleeding|кровотечения]"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_bleed_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60692,6 +60729,20 @@
           "33% увеличение урона от [Hit|ударов] по врагам с малым количеством здоровья"
         ],
         "visuals": null
+      },
+      "shrine_vampire_cull_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "hits_against_you_have_culling_strike": 1,
+          "extra_gore": 1,
+          "damage_vs_enemies_on_low_life_+%": 33
+        },
+        "stat_text": [
+          "Больше крови",
+          "33% увеличение урона от [Hit|ударов] по врагам с малым количеством здоровья"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60741,6 +60792,21 @@
           "20% от урона [Thorns|шипами] [LifeLeech|похищается в виде здоровья]"
         ],
         "visuals": null
+      },
+      "shrine_vampire_leech_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "base_life_leech_from_any_attack_damage_permyriad": 2000,
+          "base_life_leech_from_all_spell_damage_permyriad": 2000,
+          "base_life_leech_from_all_thorns_damage_permyriad": 2000,
+          "life_leech_%_is_instant": 15
+        },
+        "stat_text": [
+          "20% урона от чар [LifeLeech|похищается в виде здоровья]",
+          "20% от урона [Thorns|шипами] [LifeLeech|похищается в виде здоровья]"
+        ],
+        "visuals": null
       }
     },
     "stack_limit": null
@@ -60768,6 +60834,15 @@
         "visuals": null
       },
       "shrine_vampire_corrupted_blood_opening_blow_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "opening_strikes_inflict_up_to_permyriad_target_maximum_life_as_corrupted_blood": 10000
+        },
+        "stat_text": null,
+        "visuals": null
+      },
+      "shrine_vampire_corrupted_blood_opening_blow_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -60818,6 +60893,17 @@
     "sources": null,
     "templates": {
       "shrine_vampire_souleater_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "attack_and_cast_speed_+%": 20
+        },
+        "stat_text": [
+          "20% повышение скорости [Attack|атаки] и сотворения чар"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_souleater_boss": {
         "aura_radius_metres": null,
         "stats": {
           "has_shrine_effect": 1,
@@ -61176,7 +61262,7 @@
     "stack_limit": null
   },
   "beast_boss_fight_degen_ground": {
-    "description": "You are [Slow|Slowed] and taking [Physical] damage over time.",
+    "description": "Вы [Slow|замедлены] и получаете постепенный [Physical|физический] урон.",
     "invisible": false,
     "name": "Writhing Blood",
     "removable": false,
@@ -61246,7 +61332,7 @@
     "stack_limit": null
   },
   "festering_wounds": {
-    "description": "More [BuffEffect|Effect] of  [Poison] on this target.",
+    "description": "More [BuffEffect|Effect] of [Poison] on this target.",
     "invisible": false,
     "name": "Festering Wounds",
     "removable": false,
@@ -61431,7 +61517,7 @@
   "accursed_wasting": {
     "description": "[Debuff] inflicts [Chaos] damage over time. ",
     "invisible": false,
-    "name": "Wasting Torment",
+    "name": "Изнуряющие мучения",
     "removable": false,
     "stats": [
       "base_chaos_damage_taken_per_minute"
@@ -61568,6 +61654,272 @@
     "category": null,
     "sources": null,
     "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm": {
+    "description": "You [Gain] Damage as Extra [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+    "invisible": false,
+    "name": "Romira's Swarming Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|Наносит] 50% урона в виде дополнительного [Physical|физического] урона"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_monster": {
+    "description": "You [Gain] Damage as [Physical] Damage and you are swarmed by a vortex of vampiric bats.",
+    "invisible": false,
+    "name": "Romira's Swarming Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_batswarm",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_batswarm_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Наносит] 30% урона в виде дополнительного [Physical|физического] урона"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_batswarm_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Наносит] 30% урона в виде дополнительного [Physical|физического] урона"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_batswarm_damage": {
+    "description": "You are taking [Physical] damage over time.",
+    "invisible": false,
+    "name": "Vampire Bat Swarm",
+    "removable": false,
+    "stats": [
+      "base_physical_damage_taken_per_minute"
+    ],
+    "visuals": "shrine_vampire_batswarm_damage",
+    "category": "Debuff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping": {
+    "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+    "invisible": false,
+    "name": "Romira's Reaping Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_player": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 50
+        },
+        "stat_text": [
+          "[Gain|Наносит] 50% урона в виде дополнительного [Physical|физического] урона"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "shrine_vampire_reaping_monster": {
+    "description": "You [Gain] Damage as Physical Damage and and Rending scythes periodically cleave around you.",
+    "invisible": false,
+    "name": "Romira's Reaping Shrine",
+    "removable": true,
+    "stats": [
+      "has_shrine_effect",
+      "non_skill_base_all_damage_%_to_gain_as_physical"
+    ],
+    "visuals": "shrine_vampire_reaping",
+    "category": "Buff shrine",
+    "sources": null,
+    "templates": {
+      "shrine_vampire_reaping_monster": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Наносит] 30% урона в виде дополнительного [Physical|физического] урона"
+        ],
+        "visuals": null
+      },
+      "shrine_vampire_reaping_boss": {
+        "aura_radius_metres": null,
+        "stats": {
+          "has_shrine_effect": 1,
+          "non_skill_base_all_damage_%_to_gain_as_physical": 30
+        },
+        "stat_text": [
+          "[Gain|Наносит] 30% урона в виде дополнительного [Physical|физического] урона"
+        ],
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "bat_idol_blood_ground_while_moving": {
+    "description": "",
+    "invisible": true,
+    "name": "",
+    "removable": false,
+    "stats": [],
+    "visuals": "invisible",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corpse_revenge": {
+    "description": "The remaining lifeforce of nearby corpses is extracted and launched at you.",
+    "invisible": false,
+    "name": "Every Last Drop",
+    "removable": false,
+    "stats": [],
+    "visuals": "vampiric_corpse_revenge",
+    "category": null,
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_corrupted_blood_monster_mod_aura": {
+    "description": "You are being inflicted with [CorruptedBlood|Corrupted Blood]",
+    "invisible": false,
+    "name": "Forced Transfusion",
+    "removable": false,
+    "stats": [
+      "corrupted_blood_%_max_life_application_per_minute",
+      "dot_does_not_remove_corrupted_blood"
+    ],
+    "visuals": "vampiric_corrupted_blood_monster_mod_aura",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireCorruptedBloodAura1": {
+        "aura_radius_metres": 4.0,
+        "stats": {
+          "corrupted_blood_%_max_life_application_per_minute": 240,
+          "dot_does_not_remove_corrupted_blood": 1
+        },
+        "stat_text": null,
+        "visuals": null
+      }
+    },
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_self": {
+    "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+    "invisible": false,
+    "name": "Sanguine Surge",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_self",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampire_officer_blood_buff_other": {
+    "description": "You have a chance to inflict [Bleeding] on [Hit] and you gain Damage as extra [Physical] Damage.",
+    "invisible": false,
+    "name": "Sanguine Surge",
+    "removable": false,
+    "stats": [
+      "non_skill_base_all_damage_%_to_gain_as_physical",
+      "base_chance_to_inflict_bleeding_%"
+    ],
+    "visuals": "vampire_officer_blood_buff_other",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_enrage_leech": {
+    "description": "You [LifeLeech|Leech Life] from all damage you deal.",
+    "invisible": false,
+    "name": "Quenchless Thirst",
+    "removable": false,
+    "stats": [
+      "base_life_leech_from_any_attack_damage_permyriad",
+      "base_life_leech_from_all_spell_damage_permyriad"
+    ],
+    "visuals": "vampiric_enrage_leech",
+    "category": "Buff",
+    "sources": null,
+    "templates": null,
+    "stack_limit": null
+  },
+  "vampiric_gargoyle_gaze": {
+    "description": "You are slower and deal reduced damage.",
+    "invisible": false,
+    "name": "Compulsive Glare",
+    "removable": false,
+    "stats": [
+      "action_speed_-%",
+      "damage_+%"
+    ],
+    "visuals": "vampiric_gargoyle_gaze",
+    "category": "Debuff",
+    "sources": null,
+    "templates": {
+      "MonsterVampireGargoyleParalysisGlare1": {
+        "aura_radius_metres": 0.1,
+        "stats": {
+          "action_speed_-%": 25,
+          "damage_+%": -90
+        },
+        "stat_text": [
+          "25% снижение скорости действий",
+          "90% уменьшение урона"
+        ],
+        "visuals": null
+      }
+    },
     "stack_limit": null
   }
 }

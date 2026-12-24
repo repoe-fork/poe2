@@ -2929,7 +2929,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree",
+        "string": "Non-Keystone Passive Skills in Very Large Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree",
         "reminder_text": null,
         "is_markup": null
       }
@@ -3117,7 +3117,14 @@
     "ids": [
       "ascendancy_infiltrator_damage_+%_final_if_detonated_by_detonator"
     ],
-    "trade_stats": null,
+    "trade_stats": [
+      {
+        "id": "explicit.stat_7517087",
+        "text": "Skills detonated by Detonators deal #% more Damage",
+        "type": "explicit",
+        "option": null
+      }
+    ],
     "hidden": null,
     "French": null,
     "German": null,
@@ -9713,6 +9720,42 @@
       {
         "condition": [
           {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% increased [CriticalDamageBonus|Critical Damage Bonus] with [Trap|Traps]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "ids": [
+      "trap_critical_strike_multiplier_+"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": [
+      {
+        "condition": [
+          {
             "min": 1,
             "max": null,
             "negated": null
@@ -10246,7 +10289,7 @@
           [],
           []
         ],
-        "string": "• Chosen Skill has {0}% increased [Ward|Runic Ward] Cost [Efficiency] and no Reservation",
+        "string": "• Chosen Skill has {0}% increased [Ward|Runic Ward] Cost [Efficiency] and no base Reservation",
         "reminder_text": null,
         "is_markup": null
       }

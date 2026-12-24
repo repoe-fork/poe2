@@ -15741,6 +15741,60 @@
   {
     "English": null,
     "ids": [
+      "base_added_cooldown_count"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": [
+      {
+        "condition": [
+          {
+            "min": -1,
+            "max": 1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unterstützte Fertigkeiten haben {0} Abklingzeit-Nutzung",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "+#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unterstützte Fertigkeiten haben {0} Abklingzeit-Nutzungen",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "base_all_ailment_duration_+%"
     ],
     "trade_stats": null,
@@ -30146,7 +30200,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Unterstützte [Grenade|Granaten]-Fertigkeiten bleiben dort liegen, wo sie ursprünglich landen",
+        "string": "Unterstützte [Grenade|Granaten]-Fertigkeiten bleiben dort liegen, wo sie primär landen",
         "reminder_text": null,
         "is_markup": null
       }
@@ -34774,7 +34828,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Phantombogenschütze feuert {0} zusätzliche [Projectile|Projektile] mit unterstützten Fertigkeiten",
+        "string": "Phantomscharfschützin feuert {0} zusätzliche [Projectile|Projektile] mit unterstützten Fertigkeiten",
         "reminder_text": null,
         "is_markup": null
       }
@@ -36367,7 +36421,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Unterstützte Fertigkeiten verursachen {0} zusätzliches [Aftershock|Nachbeben] vor und auf jeder Seite des ursprünglichen Bereichs",
+        "string": "Unterstützte Fertigkeiten verursachen {0} zusätzliches [Aftershock|Nachbeben] vor und auf jeder Seite des primären Bereichs",
         "reminder_text": null,
         "is_markup": null
       },
@@ -36385,7 +36439,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Unterstützte Fertigkeiten verursachen {0} zusätzliche [Aftershock|Nachbeben] vor und auf jeder Seite des ursprünglichen Bereichs",
+        "string": "Unterstützte Fertigkeiten verursachen {0} zusätzliche [Aftershock|Nachbeben] vor und auf jeder Seite des primären Bereichs",
         "reminder_text": null,
         "is_markup": null
       }
@@ -39731,7 +39785,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Maximal 1 beschworener Phantombogenschütze",
+        "string": "Maximal 1 beschworene Phantombogenschützin",
         "reminder_text": null,
         "is_markup": null
       }
@@ -41668,7 +41722,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Wenn Ihr einen Gegner mit einem Pfeil einer unterstützten Fertigkeit trefft, beschwört Ihr einen Phantombogenschützen, der diese Fertigkeit benutzt",
+        "string": "Wenn Ihr einen Gegner mit einem Pfeil einer unterstützten Fertigkeit trefft, beschwört Ihr eine Phantombogenschützin, die diese Fertigkeit benutzt",
         "reminder_text": null,
         "is_markup": null
       }
@@ -57123,7 +57177,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Phantombogenschütze benutzt unterstützte Fertigkeit mit {0}% mehr [Attack|Angriffs]geschwindigkeit",
+        "string": "Phantomscharfschützin benutzt unterstützte Fertigkeit mit {0}% mehr [Attack|Angriffs]geschwindigkeit",
         "reminder_text": null,
         "is_markup": null
       },
@@ -57143,7 +57197,7 @@
             "negate"
           ]
         ],
-        "string": "Phantombogenschütze benutzt unterstützte Fertigkeit mit {0}% weniger [Attack|Angriffs]geschwindigkeit",
+        "string": "Phantomscharfschützin benutzt unterstützte Fertigkeit mit {0}% weniger [Attack|Angriffs]geschwindigkeit",
         "reminder_text": null,
         "is_markup": null
       }
@@ -57181,7 +57235,7 @@
             "milliseconds_to_seconds"
           ]
         ],
-        "string": "Phantombogenschütze hält {0} Sekunden an",
+        "string": "Phantomscharfschützin hält {0} Sekunden an",
         "reminder_text": null,
         "is_markup": null
       }
@@ -57217,7 +57271,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Phantombogenschütze verursacht {0}% mehr Schaden mit unterstützten Fertigkeiten",
+        "string": "Phantomscharfschützin verursacht {0}% mehr Schaden mit unterstützten Fertigkeiten",
         "reminder_text": null,
         "is_markup": null
       },
@@ -57237,7 +57291,7 @@
             "negate"
           ]
         ],
-        "string": "Phantombogenschütze verursacht {0}% weniger Schaden mit unterstützten Fertigkeiten",
+        "string": "Phantomscharfschützin verursacht {0}% weniger Schaden mit unterstützten Fertigkeiten",
         "reminder_text": null,
         "is_markup": null
       }
@@ -61385,6 +61439,98 @@
   {
     "English": null,
     "ids": [
+      "support_scattered_fragments_projectile_speed_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Unterstützte Fertigkeiten haben {0}% mehr [Projectile|Projektil]geschwindigkeit",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "Unterstützte Fertigkeiten haben {0}% weniger [Projectile|Projektil]geschwindigkeit",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_scattered_fragments_projectile_speed_+%_variation_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "ignore"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "Jedes [Fragment|Fragment], das von unterstützten Fertigkeiten abgefeuert wird,\nhat zufällige [Projectile|Projektil]geschwindigkeit und Winkelausrichtung",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "support_scattershot_skill_speed_+%_final"
     ],
     "trade_stats": null,
@@ -63136,7 +63282,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Ursprüngliche Wirkung von unterstützten Zaubern hat {0}% mehr Wirkungsbereich",
+        "string": "Primäre Wirkung von unterstützten Zaubern hat {0}% mehr Wirkungsbereich",
         "reminder_text": null,
         "is_markup": null
       },
@@ -63156,7 +63302,7 @@
             "negate"
           ]
         ],
-        "string": "Ursprüngliche Wirkung von unterstützten Zaubern hat {0}% weniger Wirkungsbereich",
+        "string": "Primäre Wirkung von unterstützten Zaubern hat {0}% weniger Wirkungsbereich",
         "reminder_text": null,
         "is_markup": null
       }
@@ -66041,6 +66187,62 @@
           ]
         ],
         "string": "Unterstützte Fertigkeiten haben {0}% weniger [Projectile|Projektil]geschwindigkeit",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": null,
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
+      "support_toxic_residue_poison_effect_+%_final"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": [
+      {
+        "condition": [
+          {
+            "min": 1,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "[Projectile|Projektile], die Gaswolken durchquert haben, die von unterstützten Fertigkeiten erzeugt wurden, [Poison|vergiften] bei [Hit|Treffer], mit {0}% mehr [BuffMagnitude|Magnitude]",
+        "reminder_text": null,
+        "is_markup": null
+      },
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": -1,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          [
+            "negate"
+          ]
+        ],
+        "string": "[Projectile|Projektile], die Gaswolken durchquert haben, die von unterstützten Fertigkeiten erzeugt wurden, [Poison|vergiften] bei [Hit|Treffer], mit {0}% weniger [BuffMagnitude|Magnitude]",
         "reminder_text": null,
         "is_markup": null
       }

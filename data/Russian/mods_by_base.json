@@ -797,6 +797,8 @@
         "Metadata/Items/Currency/CurrencyCorruptedEssenceInsanity",
         "Metadata/Items/Currency/CurrencyCorruptedEssenceAbyss",
         "Metadata/Items/Currency/CurrencyCorruptedEssenceBreach",
+        "Metadata/Items/Currency/CurrencyConquerorsSanguarEssence",
+        "Metadata/Items/Currency/CurrencyConquerorsBloodboundEssence",
         "Metadata/Items/Currency/CurrencyLesserEssenceFireResist",
         "Metadata/Items/Currency/CurrencyEssenceFireResist",
         "Metadata/Items/Currency/CurrencyGreaterEssenceFireResist",
@@ -4178,6 +4180,10 @@
             "MinionLife4": 48,
             "MinionLife5": 64,
             "MinionLife6": 80
+          },
+          "MinionGainPuppetMasterOnCommand": {
+            "PuppetMasterChance1": 55,
+            "PuppetMasterChance2": 75
           }
         },
         "prefix": {
@@ -15636,7 +15642,8 @@
     },
     "maraketh_basetype,runeforged,sword,two_hand_weapon,twohand,weapon,default": {
       "bases": [
-        "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium6"
+        "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium6",
+        "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium6b"
       ],
       "mods": {
         "suffix": {
@@ -18573,6 +18580,332 @@
     "thebeast_basetype,sword,one_hand_weapon,onehand,weapon,default": {
       "bases": [
         "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword15"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMeleeSkillGemLevel": {
+            "GlobalMeleeSkillGemLevelWeapon2": 18,
+            "GlobalMeleeSkillGemLevelWeapon3": 36,
+            "GlobalMeleeSkillGemLevelWeapon4": 55,
+            "GlobalMeleeSkillGemLevelWeapon5": 81
+          },
+          "LifeLeechLocalPermyriad": {
+            "LifeLeechLocal2": 21,
+            "LifeLeechLocal3": 38,
+            "LifeLeechLocal4": 54,
+            "LifeLeechLocal5": 65
+          },
+          "ManaLeechLocalPermyriad": {
+            "ManaLeechLocal2": 21,
+            "ManaLeechLocal3": 38,
+            "ManaLeechLocal4": 54,
+            "ManaLeechLocal5": 65
+          },
+          "LifeGainedFromEnemyDeath": {
+            "LifeGainedFromEnemyDeath1": 1,
+            "LifeGainedFromEnemyDeath2": 11,
+            "LifeGainedFromEnemyDeath3": 22,
+            "LifeGainedFromEnemyDeath4": 33,
+            "LifeGainedFromEnemyDeath5": 44,
+            "LifeGainedFromEnemyDeath6": 55,
+            "LifeGainedFromEnemyDeath7": 66,
+            "LifeGainedFromEnemyDeath8": 77
+          },
+          "ManaGainedFromEnemyDeath": {
+            "ManaGainedFromEnemyDeath1": 1,
+            "ManaGainedFromEnemyDeath2": 12,
+            "ManaGainedFromEnemyDeath3": 23,
+            "ManaGainedFromEnemyDeath4": 34,
+            "ManaGainedFromEnemyDeath5": 45,
+            "ManaGainedFromEnemyDeath6": 56,
+            "ManaGainedFromEnemyDeath7": 67,
+            "ManaGainedFromEnemyDeath8": 78
+          },
+          "LifeGainPerTargetLocal": {
+            "LifeGainPerTargetLocal1": 8,
+            "LifeGainPerTargetLocal2": 20,
+            "LifeGainPerTargetLocal3": 30,
+            "LifeGainPerTargetLocal4": 40
+          },
+          "LocalIncreasedAttackSpeed": {
+            "LocalIncreasedAttackSpeed1": 1,
+            "LocalIncreasedAttackSpeed2": 11,
+            "LocalIncreasedAttackSpeed3": 22,
+            "LocalIncreasedAttackSpeed4": 30,
+            "LocalIncreasedAttackSpeed5": 37,
+            "LocalIncreasedAttackSpeed6": 45,
+            "LocalIncreasedAttackSpeed7": 60,
+            "LocalIncreasedAttackSpeed8": 77
+          },
+          "LocalCriticalStrikeChance": {
+            "LocalIncreasedCriticalStrikeChance1": 1,
+            "LocalIncreasedCriticalStrikeChance2": 20,
+            "LocalIncreasedCriticalStrikeChance3": 30,
+            "LocalIncreasedCriticalStrikeChance4": 44,
+            "LocalIncreasedCriticalStrikeChance5": 59,
+            "LocalIncreasedCriticalStrikeChance6": 73
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "LocalCriticalMultiplier1": 8,
+            "LocalCriticalMultiplier2": 21,
+            "LocalCriticalMultiplier3": 30,
+            "LocalCriticalMultiplier4": 44,
+            "LocalCriticalMultiplier5": 59,
+            "LocalCriticalMultiplier6": 73
+          },
+          "LocalLightRadiusAndAccuracy": {
+            "LocalLightRadiusAndAccuracy1": 8,
+            "LocalLightRadiusAndAccuracy2": 15,
+            "LocalLightRadiusAndAccuracy3": 30
+          },
+          "LocalStunDamageIncrease": {
+            "StunDamageIncrease1": 5,
+            "StunDamageIncrease2": 20,
+            "StunDamageIncrease3": 30,
+            "StunDamageIncrease4": 44,
+            "StunDamageIncrease5": 58,
+            "StunDamageIncrease6": 74
+          },
+          "MaximumRage": {
+            "MaximumRage1": 55,
+            "MaximumRage2": 75
+          },
+          "GloryOnKill": {
+            "GloryOnKill1": 45,
+            "GloryOnKill2": 75
+          },
+          "ArmourBreak": {
+            "ArmourBreak1": 55,
+            "ArmourBreak2": 70
+          },
+          "AdditionalFrenzyChargeChance": {
+            "ChanceForAdditionalFrenzy1": 50
+          },
+          "DamagingAilmentEffect": {
+            "DamagingAilmentMagnitude1": 55,
+            "DamagingAilmentMagnitude2": 70
+          }
+        },
+        "prefix": {
+          "LocalPhysicalDamage": {
+            "LocalAddedPhysicalDamage1": 1,
+            "LocalAddedPhysicalDamage2": 8,
+            "LocalAddedPhysicalDamage3": 16,
+            "LocalAddedPhysicalDamage4": 33,
+            "LocalAddedPhysicalDamage5": 46,
+            "LocalAddedPhysicalDamage6": 54,
+            "LocalAddedPhysicalDamage7": 60,
+            "LocalAddedPhysicalDamage8": 65,
+            "LocalAddedPhysicalDamage9": 75
+          },
+          "LocalFireDamage": {
+            "LocalAddedFireDamage1": 1,
+            "LocalAddedFireDamage2": 8,
+            "LocalAddedFireDamage3": 16,
+            "LocalAddedFireDamage4": 33,
+            "LocalAddedFireDamage5": 46,
+            "LocalAddedFireDamage6": 54,
+            "LocalAddedFireDamage7": 60,
+            "LocalAddedFireDamage8": 65,
+            "LocalAddedFireDamage9": 75,
+            "LocalAddedFireDamage10_": 81
+          },
+          "LocalColdDamage": {
+            "LocalAddedColdDamage1": 1,
+            "LocalAddedColdDamage2": 8,
+            "LocalAddedColdDamage3": 16,
+            "LocalAddedColdDamage4": 33,
+            "LocalAddedColdDamage5": 46,
+            "LocalAddedColdDamage6": 54,
+            "LocalAddedColdDamage7": 60,
+            "LocalAddedColdDamage8": 65,
+            "LocalAddedColdDamage9": 75,
+            "LocalAddedColdDamage10__": 81
+          },
+          "LocalLightningDamage": {
+            "LocalAddedLightningDamage1": 1,
+            "LocalAddedLightningDamage2": 8,
+            "LocalAddedLightningDamage3": 16,
+            "LocalAddedLightningDamage4": 33,
+            "LocalAddedLightningDamage5": 46,
+            "LocalAddedLightningDamage6": 54,
+            "LocalAddedLightningDamage7": 60,
+            "LocalAddedLightningDamage8": 65,
+            "LocalAddedLightningDamage9": 75,
+            "LocalAddedLightningDamage10": 81
+          },
+          "LocalPhysicalDamagePercent": {
+            "LocalIncreasedPhysicalDamagePercent1": 1,
+            "LocalIncreasedPhysicalDamagePercent2": 8,
+            "LocalIncreasedPhysicalDamagePercent3": 16,
+            "LocalIncreasedPhysicalDamagePercent4": 33,
+            "LocalIncreasedPhysicalDamagePercent5": 46,
+            "LocalIncreasedPhysicalDamagePercent6": 60,
+            "LocalIncreasedPhysicalDamagePercent7": 75,
+            "LocalIncreasedPhysicalDamagePercent8": 82
+          },
+          "LocalIncreasedPhysicalDamagePercentAndAccuracyRating": {
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": 8,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": 14,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": 23,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": 38,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": 54,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": 65,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": 70,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": 81
+          },
+          "LocalAccuracyRating": {
+            "LocalIncreasedAccuracy1": 8,
+            "LocalIncreasedAccuracy2": 13,
+            "LocalIncreasedAccuracy3": 18,
+            "LocalIncreasedAccuracy4": 26,
+            "LocalIncreasedAccuracy5": 36,
+            "LocalIncreasedAccuracy6": 48,
+            "LocalIncreasedAccuracy7": 58,
+            "LocalIncreasedAccuracy8": 67,
+            "LocalIncreasedAccuracy9_": 76
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "WeaponElementalDamage1": 4,
+            "WeaponElementalDamage2": 16,
+            "WeaponElementalDamage3": 33,
+            "WeaponElementalDamage4": 46,
+            "WeaponElementalDamage5": 60,
+            "WeaponElementalDamage6_": 81
+          }
+        },
+        "corrupted": {
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionLocalAddedFireDamage1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionLocalAddedColdDamage1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionLocalAddedLightningDamage1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionLocalAddedChaosDamage1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalStunDamageIncrease": {
+            "CorruptionLocalStunDamageIncrease1": 1
+          },
+          "LocalWeaponRangeIncrease": {
+            "CorruptionLocalWeaponRangeIncrease1": 1
+          },
+          "LocalRageOnHit": {
+            "CorruptionLocalRageOnHit1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionWeaponElementalDamage1": 1
+          }
+        },
+        "unique": {
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionUpgradeLocalAddedFireDamage1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionUpgradeLocalAddedColdDamage1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionUpgradeLocalAddedLightningDamage1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionUpgradeLocalAddedChaosDamage1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionUpgradeLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionUpgradeLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalStunDamageIncrease": {
+            "CorruptionUpgradeLocalStunDamageIncrease1": 1
+          },
+          "LocalWeaponRangeIncrease": {
+            "CorruptionUpgradeLocalWeaponRangeIncrease1": 1
+          },
+          "LocalRageOnHit": {
+            "CorruptionUpgradeLocalRageOnHit1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionUpgradeWeaponElementalDamage1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "ezomyte_basetype,runeforged,sword,one_hand_weapon,onehand,weapon,default": {
+      "bases": [
+        "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordVerisium1a",
+        "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordVerisium1b",
+        "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordVerisium3"
       ],
       "mods": {
         "suffix": {
@@ -40832,7 +41165,8 @@
     "str_dex_armour,karui_basetype,runeforged,helmet,armour,default": {
       "bases": [
         "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Verisium",
-        "Metadata/Items/Armours/Helmets/FourHelmetStrDex6EndgameVerisium"
+        "Metadata/Items/Armours/Helmets/FourHelmetStrDex6EndgameVerisium",
+        "Metadata/Items/Armours/Helmets/FourHelmetStrDex6VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -44657,6 +44991,816 @@
         "unique": {
           "LocalEnergyShieldPercent": {
             "CorruptionUpgradeLocalIncreasedEnergyShieldPercent1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "MaximumColdResist": {
+            "CorruptionUpgradeMaximumColdResistance1": 1
+          },
+          "BaseSpirit": {
+            "CorruptionUpgradeIncreasedSpirit1": 1
+          },
+          "MaximumPowerCharges": {
+            "CorruptionUpgradeMaximumPowerCharges1": 1
+          },
+          "IncreasedAccuracy": {
+            "CorruptionUpgradeIncreasedAccuracy1": 1
+          },
+          "LifeRegenerationRate": {
+            "CorruptionUpgradeLifeRegenerationRate1": 1
+          },
+          "ManaRegeneration": {
+            "CorruptionUpgradeManaRegeneration1": 1
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "CorruptionUpgradeGlobalMinionSkillGemsLevel1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "str_armour,oriath_basetype,runeforged,helmet,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStr10VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Intelligence": {
+            "Intelligence1": 1,
+            "Intelligence2": 11,
+            "Intelligence3": 22,
+            "Intelligence4": 33,
+            "Intelligence5": 44,
+            "Intelligence6": 55,
+            "Intelligence7": 66,
+            "Intelligence8": 74,
+            "Intelligence9": 81
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "GlobalMinionSpellSkillGemLevel1": 5,
+            "GlobalMinionSpellSkillGemLevel2": 41
+          },
+          "LifeRegeneration": {
+            "LifeRegeneration1": 1,
+            "LifeRegeneration2": 5,
+            "LifeRegeneration3": 11,
+            "LifeRegeneration4": 17,
+            "LifeRegeneration5": 26,
+            "LifeRegeneration6": 35,
+            "LifeRegeneration7": 47,
+            "LifeRegeneration8_": 58
+          },
+          "CriticalStrikeChance": {
+            "CriticalStrikeChance1": 5,
+            "CriticalStrikeChance2": 20,
+            "CriticalStrikeChance3": 30,
+            "CriticalStrikeChance4": 44,
+            "CriticalStrikeChance5": 58
+          },
+          "ItemFoundRarityIncrease": {
+            "ItemFoundRarityIncrease1": 3,
+            "ItemFoundRarityIncrease2": 24,
+            "ItemFoundRarityIncrease3": 40
+          },
+          "LightRadiusAndAccuracy": {
+            "LightRadiusAndAccuracy1": 8,
+            "LightRadiusAndAccuracy2": 15,
+            "LightRadiusAndAccuracy3": 30
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60,
+            "IncreasedLife10": 65
+          },
+          "IncreasedMana": {
+            "IncreasedMana1": 1,
+            "IncreasedMana2": 6,
+            "IncreasedMana3": 16,
+            "IncreasedMana4": 25,
+            "IncreasedMana5": 33,
+            "IncreasedMana6": 38,
+            "IncreasedMana7": 46,
+            "IncreasedMana8": 54,
+            "IncreasedMana9": 60,
+            "IncreasedMana10": 65
+          },
+          "LocalPhysicalDamageReductionRating": {
+            "LocalIncreasedPhysicalDamageReductionRating1": 1,
+            "LocalIncreasedPhysicalDamageReductionRating2": 8,
+            "LocalIncreasedPhysicalDamageReductionRating3": 16,
+            "LocalIncreasedPhysicalDamageReductionRating4": 25,
+            "LocalIncreasedPhysicalDamageReductionRating5": 33,
+            "LocalIncreasedPhysicalDamageReductionRating6": 46,
+            "LocalIncreasedPhysicalDamageReductionRating7__": 54,
+            "LocalIncreasedPhysicalDamageReductionRating8": 60
+          },
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "LocalIncreasedPhysicalDamageReductionRatingPercent1": 2,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent2": 16,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent3": 35,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent4": 46,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent5": 54,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent6": 60,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent7": 65
+          },
+          "LocalIncreasedArmourAndLife": {
+            "LocalIncreasedArmourAndLife1": 8,
+            "LocalIncreasedArmourAndLife2": 16,
+            "LocalIncreasedArmourAndLife3": 33,
+            "LocalIncreasedArmourAndLife4": 46,
+            "LocalIncreasedArmourAndLife5": 60,
+            "LocalIncreasedArmourAndLife6": 78
+          },
+          "LocalIncreasedArmourAndMana": {
+            "LocalIncreasedArmourAndMana1": 8,
+            "LocalIncreasedArmourAndMana2": 16,
+            "LocalIncreasedArmourAndMana3": 33,
+            "LocalIncreasedArmourAndMana4": 46,
+            "LocalIncreasedArmourAndMana5": 60,
+            "LocalIncreasedArmourAndMana6": 78
+          },
+          "IncreasedAccuracy": {
+            "IncreasedAccuracy1": 1,
+            "IncreasedAccuracy2": 11,
+            "IncreasedAccuracy3": 18,
+            "IncreasedAccuracy4": 26,
+            "IncreasedAccuracy5": 36,
+            "IncreasedAccuracy6": 48,
+            "IncreasedAccuracy7": 58,
+            "IncreasedAccuracy8": 67,
+            "IncreasedAccuracy9": 76
+          },
+          "ItemFoundRarityIncreasePrefix": {
+            "ItemFoundRarityIncreasePrefix1": 10,
+            "ItemFoundRarityIncreasePrefix2": 29,
+            "ItemFoundRarityIncreasePrefix3": 47
+          }
+        },
+        "corrupted": {
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "MaximumColdResist": {
+            "CorruptionMaximumColdResistance1": 1
+          },
+          "BaseSpirit": {
+            "CorruptionIncreasedSpirit1": 1
+          },
+          "MaximumPowerCharges": {
+            "CorruptionMaximumPowerCharges1": 1
+          },
+          "IncreasedAccuracy": {
+            "CorruptionIncreasedAccuracy1": 1
+          },
+          "LifeRegenerationRate": {
+            "CorruptionLifeRegenerationRate1": 1
+          },
+          "ManaRegeneration": {
+            "CorruptionManaRegeneration1": 1
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "CorruptionGlobalMinionSkillGemsLevel1": 1
+          }
+        },
+        "unique": {
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "MaximumColdResist": {
+            "CorruptionUpgradeMaximumColdResistance1": 1
+          },
+          "BaseSpirit": {
+            "CorruptionUpgradeIncreasedSpirit1": 1
+          },
+          "MaximumPowerCharges": {
+            "CorruptionUpgradeMaximumPowerCharges1": 1
+          },
+          "IncreasedAccuracy": {
+            "CorruptionUpgradeIncreasedAccuracy1": 1
+          },
+          "LifeRegenerationRate": {
+            "CorruptionUpgradeLifeRegenerationRate1": 1
+          },
+          "ManaRegeneration": {
+            "CorruptionUpgradeManaRegeneration1": 1
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "CorruptionUpgradeGlobalMinionSkillGemsLevel1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "str_int_armour,oriath_basetype,runeforged,helmet,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Helmets/FourHelmetStrInt7VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Intelligence": {
+            "Intelligence1": 1,
+            "Intelligence2": 11,
+            "Intelligence3": 22,
+            "Intelligence4": 33,
+            "Intelligence5": 44,
+            "Intelligence6": 55,
+            "Intelligence7": 66,
+            "Intelligence8": 74,
+            "Intelligence9": 81
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "GlobalMinionSpellSkillGemLevel1": 5,
+            "GlobalMinionSpellSkillGemLevel2": 41
+          },
+          "LifeRegeneration": {
+            "LifeRegeneration1": 1,
+            "LifeRegeneration2": 5,
+            "LifeRegeneration3": 11,
+            "LifeRegeneration4": 17,
+            "LifeRegeneration5": 26,
+            "LifeRegeneration6": 35,
+            "LifeRegeneration7": 47,
+            "LifeRegeneration8_": 58
+          },
+          "CriticalStrikeChance": {
+            "CriticalStrikeChance1": 5,
+            "CriticalStrikeChance2": 20,
+            "CriticalStrikeChance3": 30,
+            "CriticalStrikeChance4": 44,
+            "CriticalStrikeChance5": 58
+          },
+          "ItemFoundRarityIncrease": {
+            "ItemFoundRarityIncrease1": 3,
+            "ItemFoundRarityIncrease2": 24,
+            "ItemFoundRarityIncrease3": 40
+          },
+          "LightRadiusAndAccuracy": {
+            "LightRadiusAndAccuracy1": 8,
+            "LightRadiusAndAccuracy2": 15,
+            "LightRadiusAndAccuracy3": 30
+          },
+          "EnergyShieldRegeneration": {
+            "EnergyShieldRechargeRate4": 48
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60,
+            "IncreasedLife10": 65
+          },
+          "IncreasedMana": {
+            "IncreasedMana1": 1,
+            "IncreasedMana2": 6,
+            "IncreasedMana3": 16,
+            "IncreasedMana4": 25,
+            "IncreasedMana5": 33,
+            "IncreasedMana6": 38,
+            "IncreasedMana7": 46,
+            "IncreasedMana8": 54,
+            "IncreasedMana9": 60,
+            "IncreasedMana10": 65
+          },
+          "LocalBaseArmourAndEnergyShield": {
+            "LocalBaseArmourAndEnergyShield1": 1,
+            "LocalBaseArmourAndEnergyShield2_": 16,
+            "LocalBaseArmourAndEnergyShield3": 33,
+            "LocalBaseArmourAndEnergyShield4": 46,
+            "LocalBaseArmourAndEnergyShield5": 54
+          },
+          "LocalArmourAndEnergyShield": {
+            "LocalIncreasedArmourAndEnergyShield1": 2,
+            "LocalIncreasedArmourAndEnergyShield2": 16,
+            "LocalIncreasedArmourAndEnergyShield3": 33,
+            "LocalIncreasedArmourAndEnergyShield4": 46,
+            "LocalIncreasedArmourAndEnergyShield5": 54,
+            "LocalIncreasedArmourAndEnergyShield6": 60,
+            "LocalIncreasedArmourAndEnergyShield7": 65
+          },
+          "LocalIncreasedArmourAndEnergyShieldAndLife": {
+            "LocalIncreasedArmourAndEnergyShieldAndLife1": 8,
+            "LocalIncreasedArmourAndEnergyShieldAndLife2": 16,
+            "LocalIncreasedArmourAndEnergyShieldAndLife3": 33,
+            "LocalIncreasedArmourAndEnergyShieldAndLife4": 46,
+            "LocalIncreasedArmourAndEnergyShieldAndLife5": 60,
+            "LocalIncreasedArmourAndEnergyShieldAndLife6": 78
+          },
+          "LocalIncreasedArmourAndEnergyShieldAndMana": {
+            "LocalIncreasedArmourAndEnergyShieldAndMana1": 8,
+            "LocalIncreasedArmourAndEnergyShieldAndMana2": 16,
+            "LocalIncreasedArmourAndEnergyShieldAndMana3": 33,
+            "LocalIncreasedArmourAndEnergyShieldAndMana4": 46,
+            "LocalIncreasedArmourAndEnergyShieldAndMana5": 60,
+            "LocalIncreasedArmourAndEnergyShieldAndMana6": 78
+          },
+          "IncreasedAccuracy": {
+            "IncreasedAccuracy1": 1,
+            "IncreasedAccuracy2": 11,
+            "IncreasedAccuracy3": 18,
+            "IncreasedAccuracy4": 26,
+            "IncreasedAccuracy5": 36,
+            "IncreasedAccuracy6": 48,
+            "IncreasedAccuracy7": 58,
+            "IncreasedAccuracy8": 67,
+            "IncreasedAccuracy9": 76
+          },
+          "ItemFoundRarityIncreasePrefix": {
+            "ItemFoundRarityIncreasePrefix1": 10,
+            "ItemFoundRarityIncreasePrefix2": 29,
+            "ItemFoundRarityIncreasePrefix3": 47
+          }
+        },
+        "corrupted": {
+          "LocalArmourAndEnergyShield": {
+            "CorruptionLocalIncreasedArmourAndEnergyShield1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "MaximumColdResist": {
+            "CorruptionMaximumColdResistance1": 1
+          },
+          "BaseSpirit": {
+            "CorruptionIncreasedSpirit1": 1
+          },
+          "MaximumPowerCharges": {
+            "CorruptionMaximumPowerCharges1": 1
+          },
+          "IncreasedAccuracy": {
+            "CorruptionIncreasedAccuracy1": 1
+          },
+          "LifeRegenerationRate": {
+            "CorruptionLifeRegenerationRate1": 1
+          },
+          "ManaRegeneration": {
+            "CorruptionManaRegeneration1": 1
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "CorruptionGlobalMinionSkillGemsLevel1": 1
+          }
+        },
+        "unique": {
+          "LocalArmourAndEnergyShield": {
+            "CorruptionUpgradeLocalIncreasedArmourAndEnergyShield1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "MaximumColdResist": {
+            "CorruptionUpgradeMaximumColdResistance1": 1
+          },
+          "BaseSpirit": {
+            "CorruptionUpgradeIncreasedSpirit1": 1
+          },
+          "MaximumPowerCharges": {
+            "CorruptionUpgradeMaximumPowerCharges1": 1
+          },
+          "IncreasedAccuracy": {
+            "CorruptionUpgradeIncreasedAccuracy1": 1
+          },
+          "LifeRegenerationRate": {
+            "CorruptionUpgradeLifeRegenerationRate1": 1
+          },
+          "ManaRegeneration": {
+            "CorruptionUpgradeManaRegeneration1": 1
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "CorruptionUpgradeGlobalMinionSkillGemsLevel1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "dex_int_armour,oriath_basetype,runeforged,helmet,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Helmets/FourHelmetDexInt7VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "Intelligence": {
+            "Intelligence1": 1,
+            "Intelligence2": 11,
+            "Intelligence3": 22,
+            "Intelligence4": 33,
+            "Intelligence5": 44,
+            "Intelligence6": 55,
+            "Intelligence7": 66,
+            "Intelligence8": 74,
+            "Intelligence9": 81
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "GlobalMinionSpellSkillGemLevel1": 5,
+            "GlobalMinionSpellSkillGemLevel2": 41
+          },
+          "LifeRegeneration": {
+            "LifeRegeneration1": 1,
+            "LifeRegeneration2": 5,
+            "LifeRegeneration3": 11,
+            "LifeRegeneration4": 17,
+            "LifeRegeneration5": 26,
+            "LifeRegeneration6": 35,
+            "LifeRegeneration7": 47,
+            "LifeRegeneration8_": 58
+          },
+          "CriticalStrikeChance": {
+            "CriticalStrikeChance1": 5,
+            "CriticalStrikeChance2": 20,
+            "CriticalStrikeChance3": 30,
+            "CriticalStrikeChance4": 44,
+            "CriticalStrikeChance5": 58
+          },
+          "ItemFoundRarityIncrease": {
+            "ItemFoundRarityIncrease1": 3,
+            "ItemFoundRarityIncrease2": 24,
+            "ItemFoundRarityIncrease3": 40
+          },
+          "LightRadiusAndAccuracy": {
+            "LightRadiusAndAccuracy1": 8,
+            "LightRadiusAndAccuracy2": 15,
+            "LightRadiusAndAccuracy3": 30
+          },
+          "EnergyShieldRegeneration": {
+            "EnergyShieldRechargeRate4": 48
+          },
+          "EvasionAppliesToDeflection": {
+            "EvasionGrantsDeflection1": 1,
+            "EvasionGrantsDeflection2": 16,
+            "EvasionGrantsDeflection3": 36,
+            "EvasionGrantsDeflection4": 48,
+            "EvasionGrantsDeflection5": 66
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60,
+            "IncreasedLife10": 65
+          },
+          "IncreasedMana": {
+            "IncreasedMana1": 1,
+            "IncreasedMana2": 6,
+            "IncreasedMana3": 16,
+            "IncreasedMana4": 25,
+            "IncreasedMana5": 33,
+            "IncreasedMana6": 38,
+            "IncreasedMana7": 46,
+            "IncreasedMana8": 54,
+            "IncreasedMana9": 60,
+            "IncreasedMana10": 65
+          },
+          "LocalBaseEvasionRatingAndEnergyShield": {
+            "LocalBaseEvasionRatingAndEnergyShield1": 1,
+            "LocalBaseEvasionRatingAndEnergyShield2": 16,
+            "LocalBaseEvasionRatingAndEnergyShield3": 33,
+            "LocalBaseEvasionRatingAndEnergyShield4": 46,
+            "LocalBaseEvasionRatingAndEnergyShield5_": 54
+          },
+          "LocalEvasionAndEnergyShield": {
+            "LocalIncreasedEvasionAndEnergyShield1": 2,
+            "LocalIncreasedEvasionAndEnergyShield2": 16,
+            "LocalIncreasedEvasionAndEnergyShield3": 33,
+            "LocalIncreasedEvasionAndEnergyShield4": 46,
+            "LocalIncreasedEvasionAndEnergyShield5_": 54,
+            "LocalIncreasedEvasionAndEnergyShield6": 60,
+            "LocalIncreasedEvasionAndEnergyShield7": 65
+          },
+          "LocalIncreasedEvasionAndEnergyShieldAndLife": {
+            "LocalIncreasedEvasionAndEnergyShieldAndLife1": 8,
+            "LocalIncreasedEvasionAndEnergyShieldAndLife2": 16,
+            "LocalIncreasedEvasionAndEnergyShieldAndLife3": 33,
+            "LocalIncreasedEvasionAndEnergyShieldAndLife4": 46,
+            "LocalIncreasedEvasionAndEnergyShieldAndLife5": 60,
+            "LocalIncreasedEvasionAndEnergyShieldAndLife6": 78
+          },
+          "LocalIncreasedEvasionAndEnergyShieldAndMana": {
+            "LocalIncreasedEvasionAndEnergyShieldAndMana1": 8,
+            "LocalIncreasedEvasionAndEnergyShieldAndMana2": 16,
+            "LocalIncreasedEvasionAndEnergyShieldAndMana3": 33,
+            "LocalIncreasedEvasionAndEnergyShieldAndMana4": 46,
+            "LocalIncreasedEvasionAndEnergyShieldAndMana5": 60,
+            "LocalIncreasedEvasionAndEnergyShieldAndMana6": 78
+          },
+          "IncreasedAccuracy": {
+            "IncreasedAccuracy1": 1,
+            "IncreasedAccuracy2": 11,
+            "IncreasedAccuracy3": 18,
+            "IncreasedAccuracy4": 26,
+            "IncreasedAccuracy5": 36,
+            "IncreasedAccuracy6": 48,
+            "IncreasedAccuracy7": 58,
+            "IncreasedAccuracy8": 67,
+            "IncreasedAccuracy9": 76
+          },
+          "ItemFoundRarityIncreasePrefix": {
+            "ItemFoundRarityIncreasePrefix1": 10,
+            "ItemFoundRarityIncreasePrefix2": 29,
+            "ItemFoundRarityIncreasePrefix3": 47
+          }
+        },
+        "corrupted": {
+          "LocalEvasionAndEnergyShield": {
+            "CorruptionLocalIncreasedEvasionAndEnergyShield1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "MaximumColdResist": {
+            "CorruptionMaximumColdResistance1": 1
+          },
+          "BaseSpirit": {
+            "CorruptionIncreasedSpirit1": 1
+          },
+          "MaximumPowerCharges": {
+            "CorruptionMaximumPowerCharges1": 1
+          },
+          "IncreasedAccuracy": {
+            "CorruptionIncreasedAccuracy1": 1
+          },
+          "LifeRegenerationRate": {
+            "CorruptionLifeRegenerationRate1": 1
+          },
+          "ManaRegeneration": {
+            "CorruptionManaRegeneration1": 1
+          },
+          "GlobalIncreaseMinionSpellSkillGemLevel": {
+            "CorruptionGlobalMinionSkillGemsLevel1": 1
+          }
+        },
+        "unique": {
+          "LocalEvasionAndEnergyShield": {
+            "CorruptionUpgradeLocalIncreasedEvasionAndEnergyShield1": 1
           },
           "LocalAttributeRequirements": {
             "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
@@ -58543,7 +59687,8 @@
       "bases": [
         "Metadata/Items/Armours/BodyArmours/FourBodyStr9Verisium",
         "Metadata/Items/Armours/BodyArmours/FourBodyStr10Verisium",
-        "Metadata/Items/Armours/BodyArmours/FourBodyStr10EndgameVerisium"
+        "Metadata/Items/Armours/BodyArmours/FourBodyStr10EndgameVerisium",
+        "Metadata/Items/Armours/BodyArmours/FourBodyStr10VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -59100,7 +60245,8 @@
         "Metadata/Items/Armours/BodyArmours/FourBodyDex3Verisium",
         "Metadata/Items/Armours/BodyArmours/FourBodyDex1VerisiumUnique1",
         "Metadata/Items/Armours/BodyArmours/FourBodyDex2VerisiumUnique1",
-        "Metadata/Items/Armours/BodyArmours/FourBodyDex3VerisiumUnique1"
+        "Metadata/Items/Armours/BodyArmours/FourBodyDex3VerisiumUnique1",
+        "Metadata/Items/Armours/BodyArmours/FourBodyDex1VerisiumUnique2"
       ],
       "mods": {
         "suffix": {
@@ -63020,7 +64166,8 @@
         "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4bEndgameVerisium",
         "Metadata/Items/Armours/BodyArmours/FourBodyStrDex4cEndgameVerisium",
         "Metadata/Items/Armours/BodyArmours/FourBodyStrDex6EndgameVerisium",
-        "Metadata/Items/Armours/BodyArmours/FourBodyStrDex11VerisiumUnique1"
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrDex11VerisiumUnique1",
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrDexVerisium1Unique1"
       ],
       "mods": {
         "suffix": {
@@ -65610,7 +66757,8 @@
       "bases": [
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7Verisium",
         "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8Verisium",
-        "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8EndgameVerisium"
+        "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8EndgameVerisium",
+        "Metadata/Items/Armours/BodyArmours/FourBodyDexInt8VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -66140,6 +67288,293 @@
         "unique": {
           "LocalEvasionAndEnergyShield": {
             "CorruptionUpgradeLocalIncreasedEvasionAndEnergyShield1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "ReducedPhysicalDamageTaken": {
+            "CorruptionUpgradeAdditionalPhysicalDamageReduction1": 1
+          },
+          "DamageTakenGainedAsLife": {
+            "CorruptionUpgradeDamageTakenGainedAsLife1": 1
+          },
+          "PercentDamageGoesToMana": {
+            "CorruptionUpgradeDamageTakenGainedAsMana1": 1
+          },
+          "MaximumElementalResistance": {
+            "CorruptionUpgradeMaximumElementalResistance1": 1
+          },
+          "IncreasedLife": {
+            "CorruptionUpgradeIncreasedLife1": 1
+          },
+          "ThornsDamageIncrease": {
+            "CorruptionUpgradeThornsDamageIncrease1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeChaosResistance1": 1,
+            "CorruptionUpgradeJewelChaosResist1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "str_dex_armour,oriath_basetype,runeforged,body_armour,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrDex9VerisiumUnique1",
+        "Metadata/Items/Armours/BodyArmours/FourBodyStrDex10VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "StunThreshold": {
+            "StunThreshold1": 1,
+            "StunThreshold2": 8,
+            "StunThreshold3": 15,
+            "StunThreshold4": 22,
+            "StunThreshold5": 29,
+            "StunThreshold6": 36,
+            "StunThreshold7": 45,
+            "StunThreshold8": 54,
+            "StunThreshold9": 63,
+            "StunThreshold10": 72
+          },
+          "LifeRegeneration": {
+            "LifeRegeneration1": 1,
+            "LifeRegeneration2": 5,
+            "LifeRegeneration3": 11,
+            "LifeRegeneration4": 17,
+            "LifeRegeneration5": 26,
+            "LifeRegeneration6": 35,
+            "LifeRegeneration7": 47,
+            "LifeRegeneration8_": 58,
+            "LifeRegeneration9": 68,
+            "LifeRegeneration10__": 75,
+            "LifeRegeneration11____": 81
+          },
+          "ReducedBleedDuration": {
+            "ReducedBleedDuration1": 21,
+            "ReducedBleedDuration2": 37,
+            "ReducedBleedDuration3": 50,
+            "ReducedBleedDuration4": 64,
+            "ReducedBleedDuration5": 76
+          },
+          "ReducedPoisonDuration": {
+            "ReducedPoisonDuration1": 21,
+            "ReducedPoisonDuration2": 37,
+            "ReducedPoisonDuration3": 50,
+            "ReducedPoisonDuration4": 64,
+            "ReducedPoisonDuration5": 76
+          },
+          "ReducedBurnDuration": {
+            "ReducedBurnDuration1": 21,
+            "ReducedBurnDuration2": 37,
+            "ReducedBurnDuration3": 50,
+            "ReducedBurnDuration4": 64,
+            "ReducedBurnDuration5": 76
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66,
+            "ArmourAppliesToElementalDamage6": 81
+          },
+          "EvasionAppliesToDeflection": {
+            "EvasionGrantsDeflection1": 1,
+            "EvasionGrantsDeflection2": 16,
+            "EvasionGrantsDeflection3": 36,
+            "EvasionGrantsDeflection4": 48,
+            "EvasionGrantsDeflection5": 66,
+            "EvasionGrantsDeflection6": 81
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60,
+            "IncreasedLife10": 65,
+            "IncreasedLife11": 70,
+            "IncreasedLife12": 75,
+            "IncreasedLife13": 80
+          },
+          "LocalBaseArmourAndEvasionRating": {
+            "LocalBaseArmourAndEvasionRating1": 1,
+            "LocalBaseArmourAndEvasionRating2": 16,
+            "LocalBaseArmourAndEvasionRating3": 33,
+            "LocalBaseArmourAndEvasionRating4": 46,
+            "LocalBaseArmourAndEvasionRating5": 54,
+            "LocalBaseArmourAndEvasionRating6_": 60,
+            "LocalBaseArmourAndEvasionRating7": 65,
+            "LocalBaseArmourAndEvasionRating8": 75
+          },
+          "LocalArmourAndEvasion": {
+            "LocalIncreasedArmourAndEvasion1": 2,
+            "LocalIncreasedArmourAndEvasion2": 16,
+            "LocalIncreasedArmourAndEvasion3": 33,
+            "LocalIncreasedArmourAndEvasion4": 46,
+            "LocalIncreasedArmourAndEvasion5": 54,
+            "LocalIncreasedArmourAndEvasion6": 60,
+            "LocalIncreasedArmourAndEvasion7": 65,
+            "LocalIncreasedArmourAndEvasion8": 75
+          },
+          "LocalIncreasedArmourAndEvasionAndLife": {
+            "LocalIncreasedArmourAndEvasionAndLife1": 8,
+            "LocalIncreasedArmourAndEvasionAndLife2": 16,
+            "LocalIncreasedArmourAndEvasionAndLife3": 33,
+            "LocalIncreasedArmourAndEvasionAndLife4": 46,
+            "LocalIncreasedArmourAndEvasionAndLife5": 60,
+            "LocalIncreasedArmourAndEvasionAndLife6": 78
+          },
+          "LocalIncreasedArmourAndEvasionAndBase": {
+            "LocalIncreasedArmourAndEvasionAndBase1": 8,
+            "LocalIncreasedArmourAndEvasionAndBase2": 16,
+            "LocalIncreasedArmourAndEvasionAndBase3": 33,
+            "LocalIncreasedArmourAndEvasionAndBase4": 46,
+            "LocalIncreasedArmourAndEvasionAndBase5": 60,
+            "LocalIncreasedArmourAndEvasionAndBase6": 78
+          },
+          "ThornsPhysicalDamage": {
+            "AttackerTakesDamage1": 1,
+            "AttackerTakesDamage2": 10,
+            "AttackerTakesDamage3": 19,
+            "AttackerTakesDamage4": 38,
+            "AttackerTakesDamage5": 48,
+            "AttackerTakesDamage6": 63,
+            "AttackerTakesDamage7": 74
+          },
+          "BaseSpirit": {
+            "IncreasedSpirit1": 16,
+            "IncreasedSpirit2": 25,
+            "IncreasedSpirit3": 33,
+            "IncreasedSpirit4": 46,
+            "IncreasedSpirit5": 54,
+            "IncreasedSpirit6": 60,
+            "IncreasedSpirit7": 65,
+            "IncreasedSpirit8": 78
+          }
+        },
+        "corrupted": {
+          "LocalArmourAndEvasion": {
+            "CorruptionLocalIncreasedArmourAndEvasion1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "ReducedPhysicalDamageTaken": {
+            "CorruptionAdditionalPhysicalDamageReduction1": 1
+          },
+          "DamageTakenGainedAsLife": {
+            "CorruptionDamageTakenGainedAsLife1": 1
+          },
+          "PercentDamageGoesToMana": {
+            "CorruptionDamageTakenGainedAsMana1": 1
+          },
+          "MaximumElementalResistance": {
+            "CorruptionMaximumElementalResistance1": 1
+          },
+          "IncreasedLife": {
+            "CorruptionIncreasedLife1": 1
+          },
+          "ThornsDamageIncrease": {
+            "CorruptionThornsDamageIncrease1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionChaosResistance1": 1
+          }
+        },
+        "unique": {
+          "LocalArmourAndEvasion": {
+            "CorruptionUpgradeLocalIncreasedArmourAndEvasion1": 1
           },
           "LocalAttributeRequirements": {
             "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
@@ -78796,7 +80231,8 @@
     "str_armour,karui_basetype,runeforged,boots,armour,default": {
       "bases": [
         "Metadata/Items/Armours/Boots/FourBootsStr6Verisium",
-        "Metadata/Items/Armours/Boots/FourBootsStr6EndgameVerisium"
+        "Metadata/Items/Armours/Boots/FourBootsStr6EndgameVerisium",
+        "Metadata/Items/Armours/Boots/FourBootsStr6VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -80364,7 +81800,8 @@
         "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisium",
         "Metadata/Items/Armours/Boots/FourBootsDex4EndgameVerisium",
         "Metadata/Items/Armours/Boots/FourBootsDex5EndgameVerisium",
-        "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisiumUnique1"
+        "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisiumUnique1",
+        "Metadata/Items/Armours/Boots/FourBootsDexUnique1VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -84624,7 +86061,8 @@
     },
     "dex_int_armour,ezomyte_basetype,runeforged,boots,armour,default": {
       "bases": [
-        "Metadata/Items/Armours/Boots/FourBootsDexInt1Verisium"
+        "Metadata/Items/Armours/Boots/FourBootsDexInt1Verisium",
+        "Metadata/Items/Armours/Boots/FourBootsDexInt1VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -86237,6 +87675,536 @@
           }
         },
         "unique": {
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeFireResistance1": 1,
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeColdResistance1": 1,
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeLightningResistance1": 1,
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "MaximumLightningResistance": {
+            "CorruptionUpgradeMaximumLightningResistance1": 1
+          },
+          "MovementVelocity": {
+            "CorruptionUpgradeMovementVelocity1": 1
+          },
+          "IncreasedStunThreshold": {
+            "CorruptionUpgradeIncreasedStunThreshold1": 1
+          },
+          "FreezeThreshold": {
+            "CorruptionUpgradeIncreasedFreezeThreshold1": 1
+          },
+          "SlowPotency": {
+            "CorruptionUpgradeSlowPotency1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "str_armour,oriath_basetype,runeforged,boots,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Boots/FourBootsStr7VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "StunThreshold": {
+            "StunThreshold1": 1,
+            "StunThreshold2": 8,
+            "StunThreshold3": 15,
+            "StunThreshold4": 22,
+            "StunThreshold5": 29,
+            "StunThreshold6": 36,
+            "StunThreshold7": 45,
+            "StunThreshold8": 54,
+            "StunThreshold9": 63,
+            "StunThreshold10": 72,
+            "StunThreshold11": 80
+          },
+          "LifeRegeneration": {
+            "LifeRegeneration1": 1,
+            "LifeRegeneration2": 5,
+            "LifeRegeneration3": 11,
+            "LifeRegeneration4": 17,
+            "LifeRegeneration5": 26,
+            "LifeRegeneration6": 35,
+            "LifeRegeneration7": 47,
+            "LifeRegeneration8_": 58
+          },
+          "ItemFoundRarityIncrease": {
+            "ItemFoundRarityIncrease1": 3,
+            "ItemFoundRarityIncrease2": 24,
+            "ItemFoundRarityIncrease3": 40
+          },
+          "ReducedShockDuration": {
+            "ReducedShockDuration1": 20,
+            "ReducedShockDuration2": 36,
+            "ReducedShockDuration3": 49,
+            "ReducedShockDuration4": 63,
+            "ReducedShockDuration5": 75
+          },
+          "ReducedChillDuration": {
+            "ReducedChillDuration1": 20,
+            "ReducedChillDuration2": 36,
+            "ReducedChillDuration3": 49,
+            "ReducedChillDuration4": 63,
+            "ReducedChillDuration5": 75
+          },
+          "ReducedFreezeDuration": {
+            "ReducedFreezeDuration1": 20,
+            "ReducedFreezeDuration2": 36,
+            "ReducedFreezeDuration3": 49,
+            "ReducedFreezeDuration4": 63,
+            "ReducedFreezeDuration5": 75
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60
+          },
+          "IncreasedMana": {
+            "IncreasedMana1": 1,
+            "IncreasedMana2": 6,
+            "IncreasedMana3": 16,
+            "IncreasedMana4": 25,
+            "IncreasedMana5": 33,
+            "IncreasedMana6": 38,
+            "IncreasedMana7": 46,
+            "IncreasedMana8": 54,
+            "IncreasedMana9": 60
+          },
+          "LocalPhysicalDamageReductionRating": {
+            "LocalIncreasedPhysicalDamageReductionRating1": 1,
+            "LocalIncreasedPhysicalDamageReductionRating2": 8,
+            "LocalIncreasedPhysicalDamageReductionRating3": 16,
+            "LocalIncreasedPhysicalDamageReductionRating4": 25,
+            "LocalIncreasedPhysicalDamageReductionRating5": 33,
+            "LocalIncreasedPhysicalDamageReductionRating6": 46,
+            "LocalIncreasedPhysicalDamageReductionRating7__": 54
+          },
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "LocalIncreasedPhysicalDamageReductionRatingPercent1": 2,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent2": 16,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent3": 35,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent4": 46,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent5": 54,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent6": 60,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent7": 65
+          },
+          "LocalArmourAndStunThreshold": {
+            "LocalArmourAndStunThreshold1": 10,
+            "LocalArmourAndStunThreshold2": 19,
+            "LocalArmourAndStunThreshold3": 38,
+            "LocalArmourAndStunThreshold4": 48,
+            "LocalArmourAndStunThreshold5": 63,
+            "LocalArmourAndStunThreshold6": 74
+          },
+          "MovementVelocity": {
+            "MovementVelocity1": 1,
+            "MovementVelocity2": 16,
+            "MovementVelocity3": 33,
+            "MovementVelocity4": 46,
+            "MovementVelocity5": 65,
+            "MovementVelocity6": 82
+          }
+        },
+        "corrupted": {
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "FireResistance": {
+            "CorruptionFireResistance1": 1
+          },
+          "ColdResistance": {
+            "CorruptionColdResistance1": 1
+          },
+          "LightningResistance": {
+            "CorruptionLightningResistance1": 1
+          },
+          "MaximumLightningResistance": {
+            "CorruptionMaximumLightningResistance1": 1
+          },
+          "MovementVelocity": {
+            "CorruptionMovementVelocity1": 1
+          },
+          "IncreasedStunThreshold": {
+            "CorruptionIncreasedStunThreshold1": 1
+          },
+          "FreezeThreshold": {
+            "CorruptionIncreasedFreezeThreshold1": 1
+          },
+          "SlowPotency": {
+            "CorruptionSlowPotency1": 1
+          }
+        },
+        "unique": {
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeFireResistance1": 1,
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeColdResistance1": 1,
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeLightningResistance1": 1,
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "MaximumLightningResistance": {
+            "CorruptionUpgradeMaximumLightningResistance1": 1
+          },
+          "MovementVelocity": {
+            "CorruptionUpgradeMovementVelocity1": 1
+          },
+          "IncreasedStunThreshold": {
+            "CorruptionUpgradeIncreasedStunThreshold1": 1
+          },
+          "FreezeThreshold": {
+            "CorruptionUpgradeIncreasedFreezeThreshold1": 1
+          },
+          "SlowPotency": {
+            "CorruptionUpgradeSlowPotency1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "str_dex_armour,thebeast_basetype,runeforged,boots,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Boots/FourBootsStrDex6VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "StunThreshold": {
+            "StunThreshold1": 1,
+            "StunThreshold2": 8,
+            "StunThreshold3": 15,
+            "StunThreshold4": 22,
+            "StunThreshold5": 29,
+            "StunThreshold6": 36,
+            "StunThreshold7": 45,
+            "StunThreshold8": 54,
+            "StunThreshold9": 63,
+            "StunThreshold10": 72,
+            "StunThreshold11": 80
+          },
+          "LifeRegeneration": {
+            "LifeRegeneration1": 1,
+            "LifeRegeneration2": 5,
+            "LifeRegeneration3": 11,
+            "LifeRegeneration4": 17,
+            "LifeRegeneration5": 26,
+            "LifeRegeneration6": 35,
+            "LifeRegeneration7": 47,
+            "LifeRegeneration8_": 58
+          },
+          "ItemFoundRarityIncrease": {
+            "ItemFoundRarityIncrease1": 3,
+            "ItemFoundRarityIncrease2": 24,
+            "ItemFoundRarityIncrease3": 40
+          },
+          "ReducedShockDuration": {
+            "ReducedShockDuration1": 20,
+            "ReducedShockDuration2": 36,
+            "ReducedShockDuration3": 49,
+            "ReducedShockDuration4": 63,
+            "ReducedShockDuration5": 75
+          },
+          "ReducedChillDuration": {
+            "ReducedChillDuration1": 20,
+            "ReducedChillDuration2": 36,
+            "ReducedChillDuration3": 49,
+            "ReducedChillDuration4": 63,
+            "ReducedChillDuration5": 75
+          },
+          "ReducedFreezeDuration": {
+            "ReducedFreezeDuration1": 20,
+            "ReducedFreezeDuration2": 36,
+            "ReducedFreezeDuration3": 49,
+            "ReducedFreezeDuration4": 63,
+            "ReducedFreezeDuration5": 75
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66
+          },
+          "EvasionAppliesToDeflection": {
+            "EvasionGrantsDeflection1": 1,
+            "EvasionGrantsDeflection2": 16,
+            "EvasionGrantsDeflection3": 36,
+            "EvasionGrantsDeflection4": 48,
+            "EvasionGrantsDeflection5": 66
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60
+          },
+          "IncreasedMana": {
+            "IncreasedMana1": 1,
+            "IncreasedMana2": 6,
+            "IncreasedMana3": 16,
+            "IncreasedMana4": 25,
+            "IncreasedMana5": 33,
+            "IncreasedMana6": 38,
+            "IncreasedMana7": 46,
+            "IncreasedMana8": 54,
+            "IncreasedMana9": 60
+          },
+          "LocalBaseArmourAndEvasionRating": {
+            "LocalBaseArmourAndEvasionRating1": 1,
+            "LocalBaseArmourAndEvasionRating2": 16,
+            "LocalBaseArmourAndEvasionRating3": 33,
+            "LocalBaseArmourAndEvasionRating4": 46
+          },
+          "LocalArmourAndEvasion": {
+            "LocalIncreasedArmourAndEvasion1": 2,
+            "LocalIncreasedArmourAndEvasion2": 16,
+            "LocalIncreasedArmourAndEvasion3": 33,
+            "LocalIncreasedArmourAndEvasion4": 46,
+            "LocalIncreasedArmourAndEvasion5": 54,
+            "LocalIncreasedArmourAndEvasion6": 60,
+            "LocalIncreasedArmourAndEvasion7": 65
+          },
+          "LocalArmourAndEvasionAndStunThreshold": {
+            "LocalArmourAndEvasionAndStunThreshold1": 10,
+            "LocalArmourAndEvasionAndStunThreshold2": 19,
+            "LocalArmourAndEvasionAndStunThreshold3": 38,
+            "LocalArmourAndEvasionAndStunThreshold4": 48,
+            "LocalArmourAndEvasionAndStunThreshold5": 63,
+            "LocalArmourAndEvasionAndStunThreshold6": 74
+          },
+          "MovementVelocity": {
+            "MovementVelocity1": 1,
+            "MovementVelocity2": 16,
+            "MovementVelocity3": 33,
+            "MovementVelocity4": 46,
+            "MovementVelocity5": 65,
+            "MovementVelocity6": 82
+          }
+        },
+        "corrupted": {
+          "LocalArmourAndEvasion": {
+            "CorruptionLocalIncreasedArmourAndEvasion1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "FireResistance": {
+            "CorruptionFireResistance1": 1
+          },
+          "ColdResistance": {
+            "CorruptionColdResistance1": 1
+          },
+          "LightningResistance": {
+            "CorruptionLightningResistance1": 1
+          },
+          "MaximumLightningResistance": {
+            "CorruptionMaximumLightningResistance1": 1
+          },
+          "MovementVelocity": {
+            "CorruptionMovementVelocity1": 1
+          },
+          "IncreasedStunThreshold": {
+            "CorruptionIncreasedStunThreshold1": 1
+          },
+          "FreezeThreshold": {
+            "CorruptionIncreasedFreezeThreshold1": 1
+          },
+          "SlowPotency": {
+            "CorruptionSlowPotency1": 1
+          }
+        },
+        "unique": {
+          "LocalArmourAndEvasion": {
+            "CorruptionUpgradeLocalIncreasedArmourAndEvasion1": 1
+          },
           "LocalAttributeRequirements": {
             "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
           },
@@ -110546,7 +112514,8 @@
     "dex_int_armour,vaal_basetype,runeforged,gloves,armour,default": {
       "bases": [
         "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Verisium",
-        "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1"
+        "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1",
+        "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique2"
       ],
       "mods": {
         "suffix": {
@@ -111856,6 +113825,333 @@
           }
         },
         "unique": {
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "FireResistancePenetration": {
+            "CorruptionUpgradeFirePenetration1": 1
+          },
+          "ColdResistancePenetration": {
+            "CorruptionUpgradeColdPenetration1": 1
+          },
+          "LightningResistancePenetration": {
+            "CorruptionUpgradeLightningPenetration1": 1
+          },
+          "ArmourBreak": {
+            "CorruptionUpgradeArmourBreak1": 1
+          },
+          "GoldFoundIncrease": {
+            "CorruptionUpgradeGoldFoundIncrease1": 1
+          },
+          "MaximumFrenzyCharges": {
+            "CorruptionUpgradeMaximumFrenzyCharges1": 1
+          },
+          "GlobalIncreaseMeleeSkillGemLevel": {
+            "CorruptionUpgradeGlobalMeleeSkillGemsLevel1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "str_armour,thebeast_basetype,runeforged,gloves,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Gloves/FourGlovesStr8VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74,
+            "Dexterity9": 81
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMeleeSkillGemLevel": {
+            "GlobalMeleeSkillGemLevel1": 5,
+            "GlobalMeleeSkillGemLevel2": 41
+          },
+          "LifeLeechPermyriad": {
+            "LifeLeech2": 21,
+            "LifeLeech3": 38,
+            "LifeLeech4": 54,
+            "LifeLeech5": 65
+          },
+          "ManaLeechPermyriad": {
+            "ManaLeech2": 21,
+            "ManaLeech3": 38,
+            "ManaLeech4": 54,
+            "ManaLeech5": 65
+          },
+          "LifeGainedFromEnemyDeath": {
+            "LifeGainedFromEnemyDeath1": 1,
+            "LifeGainedFromEnemyDeath2": 11,
+            "LifeGainedFromEnemyDeath3": 22,
+            "LifeGainedFromEnemyDeath4": 33,
+            "LifeGainedFromEnemyDeath5": 44,
+            "LifeGainedFromEnemyDeath6": 55,
+            "LifeGainedFromEnemyDeath7": 66,
+            "LifeGainedFromEnemyDeath8": 77
+          },
+          "ManaGainedFromEnemyDeath": {
+            "ManaGainedFromEnemyDeath1": 1,
+            "ManaGainedFromEnemyDeath2": 12,
+            "ManaGainedFromEnemyDeath3": 23,
+            "ManaGainedFromEnemyDeath4": 34,
+            "ManaGainedFromEnemyDeath5": 45,
+            "ManaGainedFromEnemyDeath6": 56,
+            "ManaGainedFromEnemyDeath7": 67,
+            "ManaGainedFromEnemyDeath8": 78
+          },
+          "LifeGainPerTarget": {
+            "LifeGainPerTarget1": 8,
+            "LifeGainPerTarget2": 20,
+            "LifeGainPerTarget3": 30,
+            "LifeGainPerTarget4": 40
+          },
+          "IncreasedAttackSpeed": {
+            "IncreasedAttackSpeed1": 1,
+            "IncreasedAttackSpeed2": 22,
+            "IncreasedAttackSpeed3": 37,
+            "IncreasedAttackSpeed4": 60
+          },
+          "CriticalStrikeChance": {
+            "CriticalStrikeChance1": 5,
+            "CriticalStrikeChance2": 20,
+            "CriticalStrikeChance3": 30,
+            "CriticalStrikeChance4": 44,
+            "CriticalStrikeChance5": 58
+          },
+          "ItemFoundRarityIncrease": {
+            "ItemFoundRarityIncrease1": 3,
+            "ItemFoundRarityIncrease2": 24,
+            "ItemFoundRarityIncrease3": 40
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60
+          },
+          "IncreasedMana": {
+            "IncreasedMana1": 1,
+            "IncreasedMana2": 6,
+            "IncreasedMana3": 16,
+            "IncreasedMana4": 25,
+            "IncreasedMana5": 33,
+            "IncreasedMana6": 38,
+            "IncreasedMana7": 46,
+            "IncreasedMana8": 54,
+            "IncreasedMana9": 60
+          },
+          "LocalPhysicalDamageReductionRating": {
+            "LocalIncreasedPhysicalDamageReductionRating1": 1,
+            "LocalIncreasedPhysicalDamageReductionRating2": 8,
+            "LocalIncreasedPhysicalDamageReductionRating3": 16,
+            "LocalIncreasedPhysicalDamageReductionRating4": 25,
+            "LocalIncreasedPhysicalDamageReductionRating5": 33,
+            "LocalIncreasedPhysicalDamageReductionRating6": 46,
+            "LocalIncreasedPhysicalDamageReductionRating7__": 54
+          },
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "LocalIncreasedPhysicalDamageReductionRatingPercent1": 2,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent2": 16,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent3": 35,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent4": 46,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent5": 54,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent6": 60,
+            "LocalIncreasedPhysicalDamageReductionRatingPercent7": 65
+          },
+          "LocalIncreasedArmourAndLife": {
+            "LocalIncreasedArmourAndLife1": 8,
+            "LocalIncreasedArmourAndLife2": 16,
+            "LocalIncreasedArmourAndLife3": 33,
+            "LocalIncreasedArmourAndLife4": 46,
+            "LocalIncreasedArmourAndLife5": 60,
+            "LocalIncreasedArmourAndLife6": 78
+          },
+          "PhysicalDamage": {
+            "AddedPhysicalDamage1": 1,
+            "AddedPhysicalDamage2": 8,
+            "AddedPhysicalDamage3": 16,
+            "AddedPhysicalDamage4": 33,
+            "AddedPhysicalDamage5": 46,
+            "AddedPhysicalDamage6": 54,
+            "AddedPhysicalDamage7": 60,
+            "AddedPhysicalDamage8": 65,
+            "AddedPhysicalDamage9": 75
+          },
+          "FireDamage": {
+            "AddedFireDamage1": 1,
+            "AddedFireDamage2": 8,
+            "AddedFireDamage3": 16,
+            "AddedFireDamage4": 33,
+            "AddedFireDamage5": 46,
+            "AddedFireDamage6": 54,
+            "AddedFireDamage7": 60,
+            "AddedFireDamage8": 65,
+            "AddedFireDamage9": 75
+          },
+          "ColdDamage": {
+            "AddedColdDamage1": 1,
+            "AddedColdDamage2": 8,
+            "AddedColdDamage3": 16,
+            "AddedColdDamage4": 33,
+            "AddedColdDamage5": 46,
+            "AddedColdDamage6": 54,
+            "AddedColdDamage7": 60,
+            "AddedColdDamage8": 65,
+            "AddedColdDamage9": 75
+          },
+          "LightningDamage": {
+            "AddedLightningDamage1": 1,
+            "AddedLightningDamage2": 8,
+            "AddedLightningDamage3": 16,
+            "AddedLightningDamage4": 33,
+            "AddedLightningDamage5": 46,
+            "AddedLightningDamage6": 54,
+            "AddedLightningDamage7": 60,
+            "AddedLightningDamage8": 65,
+            "AddedLightningDamage9": 75
+          },
+          "IncreasedAccuracy": {
+            "IncreasedAccuracy1": 1,
+            "IncreasedAccuracy2": 11,
+            "IncreasedAccuracy3": 18,
+            "IncreasedAccuracy4": 26,
+            "IncreasedAccuracy5": 36,
+            "IncreasedAccuracy6": 48,
+            "IncreasedAccuracy7": 58,
+            "IncreasedAccuracy8": 67,
+            "IncreasedAccuracy9": 76
+          }
+        },
+        "corrupted": {
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "FireResistancePenetration": {
+            "CorruptionFirePenetration1": 1
+          },
+          "ColdResistancePenetration": {
+            "CorruptionColdPenetration1": 1
+          },
+          "LightningResistancePenetration": {
+            "CorruptionLightningPenetration1": 1
+          },
+          "ArmourBreak": {
+            "CorruptionArmourBreak1": 1
+          },
+          "GoldFoundIncrease": {
+            "CorruptionGoldFoundIncrease1": 1
+          },
+          "MaximumFrenzyCharges": {
+            "CorruptionMaximumFrenzyCharges1": 1
+          },
+          "GlobalIncreaseMeleeSkillGemLevel": {
+            "CorruptionGlobalMeleeSkillGemsLevel1": 1
+          }
+        },
+        "unique": {
+          "LocalPhysicalDamageReductionRatingPercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamageReductionRatingPercent1": 1
+          },
           "LocalAttributeRequirements": {
             "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
           },
@@ -114008,7 +116304,9 @@
         "Metadata/Items/Gems/SupportGemCloudOfVipers",
         "Metadata/Items/Gems/SupportGemSkitterbots",
         "Metadata/Items/Gems/SupportGemSandCoated",
-        "Metadata/Items/Gem/SupportGemDeatheater"
+        "Metadata/Items/Gem/SupportGemDeatheater",
+        "Metadata/Items/Gem/SupportGemToxicResidue",
+        "Metadata/Items/Gems/SupportGemScatteredFragments"
       ],
       "mods": {},
       "conditional_mods": null
@@ -120083,6 +122381,7 @@
         "Metadata/Items/SoulCores/TalismanSpecial6",
         "Metadata/Items/SoulCores/IdolSpecial6",
         "Metadata/Items/SoulCores/IdolStoat",
+        "Metadata/Items/SoulCores/IdolBat",
         "Metadata/Items/SoulCores/TalismanCat",
         "Metadata/Items/SoulCores/TalismanWolf",
         "Metadata/Items/SoulCores/TalismanStag"
@@ -122123,6 +124422,8 @@
     "default": {
       "bases": [
         "Metadata/Items/Currency/BindSpectreToken",
+        "Metadata/Items/QuestItems/Gallows/Endgame/AbyssUnderworldBoatTokenLeftEye",
+        "Metadata/Items/QuestItems/Gallows/Endgame/AbyssUnderworldBoatTokenRightEye",
         "Metadata/Items/Currency/MoltenLump"
       ],
       "mods": {},
@@ -124197,6 +126498,639 @@
     "dagger,one_hand_weapon,onehand,weapon,default": {
       "bases": [
         "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "Intelligence": {
+            "Intelligence1": 1,
+            "Intelligence2": 11,
+            "Intelligence3": 22,
+            "Intelligence4": 33,
+            "Intelligence5": 44,
+            "Intelligence6": 55,
+            "Intelligence7": 66,
+            "Intelligence8": 74
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMeleeSkillGemLevel": {
+            "GlobalMeleeSkillGemLevelWeapon2": 18,
+            "GlobalMeleeSkillGemLevelWeapon3": 36,
+            "GlobalMeleeSkillGemLevelWeapon4": 55,
+            "GlobalMeleeSkillGemLevelWeapon5": 81
+          },
+          "LifeLeechLocalPermyriad": {
+            "LifeLeechLocal2": 21,
+            "LifeLeechLocal3": 38,
+            "LifeLeechLocal4": 54,
+            "LifeLeechLocal5": 65
+          },
+          "ManaLeechLocalPermyriad": {
+            "ManaLeechLocal2": 21,
+            "ManaLeechLocal3": 38,
+            "ManaLeechLocal4": 54,
+            "ManaLeechLocal5": 65
+          },
+          "LifeGainedFromEnemyDeath": {
+            "LifeGainedFromEnemyDeath1": 1,
+            "LifeGainedFromEnemyDeath2": 11,
+            "LifeGainedFromEnemyDeath3": 22,
+            "LifeGainedFromEnemyDeath4": 33,
+            "LifeGainedFromEnemyDeath5": 44,
+            "LifeGainedFromEnemyDeath6": 55,
+            "LifeGainedFromEnemyDeath7": 66,
+            "LifeGainedFromEnemyDeath8": 77
+          },
+          "ManaGainedFromEnemyDeath": {
+            "ManaGainedFromEnemyDeath1": 1,
+            "ManaGainedFromEnemyDeath2": 12,
+            "ManaGainedFromEnemyDeath3": 23,
+            "ManaGainedFromEnemyDeath4": 34,
+            "ManaGainedFromEnemyDeath5": 45,
+            "ManaGainedFromEnemyDeath6": 56,
+            "ManaGainedFromEnemyDeath7": 67,
+            "ManaGainedFromEnemyDeath8": 78
+          },
+          "LifeGainPerTargetLocal": {
+            "LifeGainPerTargetLocal1": 8,
+            "LifeGainPerTargetLocal2": 20,
+            "LifeGainPerTargetLocal3": 30,
+            "LifeGainPerTargetLocal4": 40
+          },
+          "LocalIncreasedAttackSpeed": {
+            "LocalIncreasedAttackSpeed1": 1,
+            "LocalIncreasedAttackSpeed2": 11,
+            "LocalIncreasedAttackSpeed3": 22,
+            "LocalIncreasedAttackSpeed4": 30,
+            "LocalIncreasedAttackSpeed5": 37,
+            "LocalIncreasedAttackSpeed6": 45,
+            "LocalIncreasedAttackSpeed7": 60,
+            "LocalIncreasedAttackSpeed8": 77
+          },
+          "LocalCriticalStrikeChance": {
+            "LocalIncreasedCriticalStrikeChance1": 1,
+            "LocalIncreasedCriticalStrikeChance2": 20,
+            "LocalIncreasedCriticalStrikeChance3": 30,
+            "LocalIncreasedCriticalStrikeChance4": 44,
+            "LocalIncreasedCriticalStrikeChance5": 59,
+            "LocalIncreasedCriticalStrikeChance6": 73
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "LocalCriticalMultiplier1": 8,
+            "LocalCriticalMultiplier2": 21,
+            "LocalCriticalMultiplier3": 30,
+            "LocalCriticalMultiplier4": 44,
+            "LocalCriticalMultiplier5": 59,
+            "LocalCriticalMultiplier6": 73
+          },
+          "LocalLightRadiusAndAccuracy": {
+            "LocalLightRadiusAndAccuracy1": 8,
+            "LocalLightRadiusAndAccuracy2": 15,
+            "LocalLightRadiusAndAccuracy3": 30
+          },
+          "LocalStunDamageIncrease": {
+            "StunDamageIncrease1": 5,
+            "StunDamageIncrease2": 20,
+            "StunDamageIncrease3": 30,
+            "StunDamageIncrease4": 44,
+            "StunDamageIncrease5": 58,
+            "StunDamageIncrease6": 74
+          },
+          "DamagingAilmentEffect": {
+            "DamagingAilmentMagnitude1": 55,
+            "DamagingAilmentMagnitude2": 70
+          },
+          "AdditionalShadeLimit": {
+            "MaximumShades1": 55
+          },
+          "MaximumDarkness": {
+            "MaximumDarkness1": 50,
+            "MaximumDarkness2": 75
+          }
+        },
+        "prefix": {
+          "LocalPhysicalDamage": {
+            "LocalAddedPhysicalDamage1": 1,
+            "LocalAddedPhysicalDamage2": 8,
+            "LocalAddedPhysicalDamage3": 16,
+            "LocalAddedPhysicalDamage4": 33,
+            "LocalAddedPhysicalDamage5": 46,
+            "LocalAddedPhysicalDamage6": 54,
+            "LocalAddedPhysicalDamage7": 60,
+            "LocalAddedPhysicalDamage8": 65,
+            "LocalAddedPhysicalDamage9": 75
+          },
+          "LocalFireDamage": {
+            "LocalAddedFireDamage1": 1,
+            "LocalAddedFireDamage2": 8,
+            "LocalAddedFireDamage3": 16,
+            "LocalAddedFireDamage4": 33,
+            "LocalAddedFireDamage5": 46,
+            "LocalAddedFireDamage6": 54,
+            "LocalAddedFireDamage7": 60,
+            "LocalAddedFireDamage8": 65,
+            "LocalAddedFireDamage9": 75,
+            "LocalAddedFireDamage10_": 81
+          },
+          "LocalColdDamage": {
+            "LocalAddedColdDamage1": 1,
+            "LocalAddedColdDamage2": 8,
+            "LocalAddedColdDamage3": 16,
+            "LocalAddedColdDamage4": 33,
+            "LocalAddedColdDamage5": 46,
+            "LocalAddedColdDamage6": 54,
+            "LocalAddedColdDamage7": 60,
+            "LocalAddedColdDamage8": 65,
+            "LocalAddedColdDamage9": 75,
+            "LocalAddedColdDamage10__": 81
+          },
+          "LocalLightningDamage": {
+            "LocalAddedLightningDamage1": 1,
+            "LocalAddedLightningDamage2": 8,
+            "LocalAddedLightningDamage3": 16,
+            "LocalAddedLightningDamage4": 33,
+            "LocalAddedLightningDamage5": 46,
+            "LocalAddedLightningDamage6": 54,
+            "LocalAddedLightningDamage7": 60,
+            "LocalAddedLightningDamage8": 65,
+            "LocalAddedLightningDamage9": 75,
+            "LocalAddedLightningDamage10": 81
+          },
+          "LocalPhysicalDamagePercent": {
+            "LocalIncreasedPhysicalDamagePercent1": 1,
+            "LocalIncreasedPhysicalDamagePercent2": 8,
+            "LocalIncreasedPhysicalDamagePercent3": 16,
+            "LocalIncreasedPhysicalDamagePercent4": 33,
+            "LocalIncreasedPhysicalDamagePercent5": 46,
+            "LocalIncreasedPhysicalDamagePercent6": 60,
+            "LocalIncreasedPhysicalDamagePercent7": 75,
+            "LocalIncreasedPhysicalDamagePercent8": 82
+          },
+          "LocalIncreasedPhysicalDamagePercentAndAccuracyRating": {
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": 8,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": 14,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": 23,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": 38,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": 54,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": 65,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": 70,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": 81
+          },
+          "LocalAccuracyRating": {
+            "LocalIncreasedAccuracy1": 8,
+            "LocalIncreasedAccuracy2": 13,
+            "LocalIncreasedAccuracy3": 18,
+            "LocalIncreasedAccuracy4": 26,
+            "LocalIncreasedAccuracy5": 36,
+            "LocalIncreasedAccuracy6": 48,
+            "LocalIncreasedAccuracy7": 58,
+            "LocalIncreasedAccuracy8": 67,
+            "LocalIncreasedAccuracy9_": 76
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "WeaponElementalDamage1": 4,
+            "WeaponElementalDamage2": 16,
+            "WeaponElementalDamage3": 33,
+            "WeaponElementalDamage4": 46,
+            "WeaponElementalDamage5": 60,
+            "WeaponElementalDamage6_": 81
+          }
+        },
+        "corrupted": {
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionLocalAddedFireDamage1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionLocalAddedColdDamage1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionLocalAddedLightningDamage1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionLocalAddedChaosDamage1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalStunDamageIncrease": {
+            "CorruptionLocalStunDamageIncrease1": 1
+          },
+          "LocalWeaponRangeIncrease": {
+            "CorruptionLocalWeaponRangeIncrease1": 1
+          },
+          "LocalRageOnHit": {
+            "CorruptionLocalRageOnHit1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionWeaponElementalDamage1": 1
+          }
+        },
+        "unique": {
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionUpgradeLocalAddedFireDamage1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionUpgradeLocalAddedColdDamage1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionUpgradeLocalAddedLightningDamage1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionUpgradeLocalAddedChaosDamage1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionUpgradeLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionUpgradeLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalStunDamageIncrease": {
+            "CorruptionUpgradeLocalStunDamageIncrease1": 1
+          },
+          "LocalWeaponRangeIncrease": {
+            "CorruptionUpgradeLocalWeaponRangeIncrease1": 1
+          },
+          "LocalRageOnHit": {
+            "CorruptionUpgradeLocalRageOnHit1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionUpgradeWeaponElementalDamage1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "ezomyte_basetype,runeforged,dagger,one_hand_weapon,onehand,weapon,default": {
+      "bases": [
+        "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerVerisium1",
+        "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerVerisium2"
+      ],
+      "mods": {
+        "suffix": {
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "Intelligence": {
+            "Intelligence1": 1,
+            "Intelligence2": 11,
+            "Intelligence3": 22,
+            "Intelligence4": 33,
+            "Intelligence5": 44,
+            "Intelligence6": 55,
+            "Intelligence7": 66,
+            "Intelligence8": 74
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseMeleeSkillGemLevel": {
+            "GlobalMeleeSkillGemLevelWeapon2": 18,
+            "GlobalMeleeSkillGemLevelWeapon3": 36,
+            "GlobalMeleeSkillGemLevelWeapon4": 55,
+            "GlobalMeleeSkillGemLevelWeapon5": 81
+          },
+          "LifeLeechLocalPermyriad": {
+            "LifeLeechLocal2": 21,
+            "LifeLeechLocal3": 38,
+            "LifeLeechLocal4": 54,
+            "LifeLeechLocal5": 65
+          },
+          "ManaLeechLocalPermyriad": {
+            "ManaLeechLocal2": 21,
+            "ManaLeechLocal3": 38,
+            "ManaLeechLocal4": 54,
+            "ManaLeechLocal5": 65
+          },
+          "LifeGainedFromEnemyDeath": {
+            "LifeGainedFromEnemyDeath1": 1,
+            "LifeGainedFromEnemyDeath2": 11,
+            "LifeGainedFromEnemyDeath3": 22,
+            "LifeGainedFromEnemyDeath4": 33,
+            "LifeGainedFromEnemyDeath5": 44,
+            "LifeGainedFromEnemyDeath6": 55,
+            "LifeGainedFromEnemyDeath7": 66,
+            "LifeGainedFromEnemyDeath8": 77
+          },
+          "ManaGainedFromEnemyDeath": {
+            "ManaGainedFromEnemyDeath1": 1,
+            "ManaGainedFromEnemyDeath2": 12,
+            "ManaGainedFromEnemyDeath3": 23,
+            "ManaGainedFromEnemyDeath4": 34,
+            "ManaGainedFromEnemyDeath5": 45,
+            "ManaGainedFromEnemyDeath6": 56,
+            "ManaGainedFromEnemyDeath7": 67,
+            "ManaGainedFromEnemyDeath8": 78
+          },
+          "LifeGainPerTargetLocal": {
+            "LifeGainPerTargetLocal1": 8,
+            "LifeGainPerTargetLocal2": 20,
+            "LifeGainPerTargetLocal3": 30,
+            "LifeGainPerTargetLocal4": 40
+          },
+          "LocalIncreasedAttackSpeed": {
+            "LocalIncreasedAttackSpeed1": 1,
+            "LocalIncreasedAttackSpeed2": 11,
+            "LocalIncreasedAttackSpeed3": 22,
+            "LocalIncreasedAttackSpeed4": 30,
+            "LocalIncreasedAttackSpeed5": 37,
+            "LocalIncreasedAttackSpeed6": 45,
+            "LocalIncreasedAttackSpeed7": 60,
+            "LocalIncreasedAttackSpeed8": 77
+          },
+          "LocalCriticalStrikeChance": {
+            "LocalIncreasedCriticalStrikeChance1": 1,
+            "LocalIncreasedCriticalStrikeChance2": 20,
+            "LocalIncreasedCriticalStrikeChance3": 30,
+            "LocalIncreasedCriticalStrikeChance4": 44,
+            "LocalIncreasedCriticalStrikeChance5": 59,
+            "LocalIncreasedCriticalStrikeChance6": 73
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "LocalCriticalMultiplier1": 8,
+            "LocalCriticalMultiplier2": 21,
+            "LocalCriticalMultiplier3": 30,
+            "LocalCriticalMultiplier4": 44,
+            "LocalCriticalMultiplier5": 59,
+            "LocalCriticalMultiplier6": 73
+          },
+          "LocalLightRadiusAndAccuracy": {
+            "LocalLightRadiusAndAccuracy1": 8,
+            "LocalLightRadiusAndAccuracy2": 15,
+            "LocalLightRadiusAndAccuracy3": 30
+          },
+          "LocalStunDamageIncrease": {
+            "StunDamageIncrease1": 5,
+            "StunDamageIncrease2": 20,
+            "StunDamageIncrease3": 30,
+            "StunDamageIncrease4": 44,
+            "StunDamageIncrease5": 58,
+            "StunDamageIncrease6": 74
+          },
+          "DamagingAilmentEffect": {
+            "DamagingAilmentMagnitude1": 55,
+            "DamagingAilmentMagnitude2": 70
+          },
+          "AdditionalShadeLimit": {
+            "MaximumShades1": 55
+          },
+          "MaximumDarkness": {
+            "MaximumDarkness1": 50,
+            "MaximumDarkness2": 75
+          }
+        },
+        "prefix": {
+          "LocalPhysicalDamage": {
+            "LocalAddedPhysicalDamage1": 1,
+            "LocalAddedPhysicalDamage2": 8,
+            "LocalAddedPhysicalDamage3": 16,
+            "LocalAddedPhysicalDamage4": 33,
+            "LocalAddedPhysicalDamage5": 46,
+            "LocalAddedPhysicalDamage6": 54,
+            "LocalAddedPhysicalDamage7": 60,
+            "LocalAddedPhysicalDamage8": 65,
+            "LocalAddedPhysicalDamage9": 75
+          },
+          "LocalFireDamage": {
+            "LocalAddedFireDamage1": 1,
+            "LocalAddedFireDamage2": 8,
+            "LocalAddedFireDamage3": 16,
+            "LocalAddedFireDamage4": 33,
+            "LocalAddedFireDamage5": 46,
+            "LocalAddedFireDamage6": 54,
+            "LocalAddedFireDamage7": 60,
+            "LocalAddedFireDamage8": 65,
+            "LocalAddedFireDamage9": 75,
+            "LocalAddedFireDamage10_": 81
+          },
+          "LocalColdDamage": {
+            "LocalAddedColdDamage1": 1,
+            "LocalAddedColdDamage2": 8,
+            "LocalAddedColdDamage3": 16,
+            "LocalAddedColdDamage4": 33,
+            "LocalAddedColdDamage5": 46,
+            "LocalAddedColdDamage6": 54,
+            "LocalAddedColdDamage7": 60,
+            "LocalAddedColdDamage8": 65,
+            "LocalAddedColdDamage9": 75,
+            "LocalAddedColdDamage10__": 81
+          },
+          "LocalLightningDamage": {
+            "LocalAddedLightningDamage1": 1,
+            "LocalAddedLightningDamage2": 8,
+            "LocalAddedLightningDamage3": 16,
+            "LocalAddedLightningDamage4": 33,
+            "LocalAddedLightningDamage5": 46,
+            "LocalAddedLightningDamage6": 54,
+            "LocalAddedLightningDamage7": 60,
+            "LocalAddedLightningDamage8": 65,
+            "LocalAddedLightningDamage9": 75,
+            "LocalAddedLightningDamage10": 81
+          },
+          "LocalPhysicalDamagePercent": {
+            "LocalIncreasedPhysicalDamagePercent1": 1,
+            "LocalIncreasedPhysicalDamagePercent2": 8,
+            "LocalIncreasedPhysicalDamagePercent3": 16,
+            "LocalIncreasedPhysicalDamagePercent4": 33,
+            "LocalIncreasedPhysicalDamagePercent5": 46,
+            "LocalIncreasedPhysicalDamagePercent6": 60,
+            "LocalIncreasedPhysicalDamagePercent7": 75,
+            "LocalIncreasedPhysicalDamagePercent8": 82
+          },
+          "LocalIncreasedPhysicalDamagePercentAndAccuracyRating": {
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": 8,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": 14,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": 23,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": 38,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": 54,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": 65,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": 70,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": 81
+          },
+          "LocalAccuracyRating": {
+            "LocalIncreasedAccuracy1": 8,
+            "LocalIncreasedAccuracy2": 13,
+            "LocalIncreasedAccuracy3": 18,
+            "LocalIncreasedAccuracy4": 26,
+            "LocalIncreasedAccuracy5": 36,
+            "LocalIncreasedAccuracy6": 48,
+            "LocalIncreasedAccuracy7": 58,
+            "LocalIncreasedAccuracy8": 67,
+            "LocalIncreasedAccuracy9_": 76
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "WeaponElementalDamage1": 4,
+            "WeaponElementalDamage2": 16,
+            "WeaponElementalDamage3": 33,
+            "WeaponElementalDamage4": 46,
+            "WeaponElementalDamage5": 60,
+            "WeaponElementalDamage6_": 81
+          }
+        },
+        "corrupted": {
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionLocalAddedFireDamage1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionLocalAddedColdDamage1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionLocalAddedLightningDamage1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionLocalAddedChaosDamage1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalStunDamageIncrease": {
+            "CorruptionLocalStunDamageIncrease1": 1
+          },
+          "LocalWeaponRangeIncrease": {
+            "CorruptionLocalWeaponRangeIncrease1": 1
+          },
+          "LocalRageOnHit": {
+            "CorruptionLocalRageOnHit1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionWeaponElementalDamage1": 1
+          }
+        },
+        "unique": {
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionUpgradeLocalAddedFireDamage1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionUpgradeLocalAddedColdDamage1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionUpgradeLocalAddedLightningDamage1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionUpgradeLocalAddedChaosDamage1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionUpgradeLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionUpgradeLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalStunDamageIncrease": {
+            "CorruptionUpgradeLocalStunDamageIncrease1": 1
+          },
+          "LocalWeaponRangeIncrease": {
+            "CorruptionUpgradeLocalWeaponRangeIncrease1": 1
+          },
+          "LocalRageOnHit": {
+            "CorruptionUpgradeLocalRageOnHit1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionUpgradeWeaponElementalDamage1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
+    "vaal_basetype,runeforged,dagger,one_hand_weapon,onehand,weapon,default": {
+      "bases": [
+        "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerVerisium8"
       ],
       "mods": {
         "suffix": {
@@ -160273,6 +163207,310 @@
       },
       "conditional_mods": null
     },
+    "karui_basetype,runeforged,crossbow,ranged,two_hand_weapon,twohand,weapon,default": {
+      "bases": [
+        "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium10"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Dexterity": {
+            "Dexterity1": 1,
+            "Dexterity2": 11,
+            "Dexterity3": 22,
+            "Dexterity4": 33,
+            "Dexterity5": 44,
+            "Dexterity6": 55,
+            "Dexterity7": 66,
+            "Dexterity8": 74
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "GlobalIncreaseProjectileSkillGemLevelWeapon": {
+            "GlobalProjectileSkillGemLevelTwoHandWeapon2": 18,
+            "GlobalProjectileSkillGemLevelTwoHandWeapon3": 36,
+            "GlobalProjectileSkillGemLevelTwoHandWeapon4": 55,
+            "GlobalProjectileSkillGemLevelTwoHandWeapon5": 81
+          },
+          "LifeLeechLocalPermyriad": {
+            "LifeLeechLocal2": 21,
+            "LifeLeechLocal3": 38,
+            "LifeLeechLocal4": 54,
+            "LifeLeechLocal5": 65
+          },
+          "ManaLeechLocalPermyriad": {
+            "ManaLeechLocal2": 21,
+            "ManaLeechLocal3": 38,
+            "ManaLeechLocal4": 54,
+            "ManaLeechLocal5": 65
+          },
+          "LifeGainedFromEnemyDeath": {
+            "LifeGainedFromEnemyDeath1": 1,
+            "LifeGainedFromEnemyDeath2": 11,
+            "LifeGainedFromEnemyDeath3": 22,
+            "LifeGainedFromEnemyDeath4": 33,
+            "LifeGainedFromEnemyDeath5": 44,
+            "LifeGainedFromEnemyDeath6": 55,
+            "LifeGainedFromEnemyDeath7": 66,
+            "LifeGainedFromEnemyDeath8": 77
+          },
+          "ManaGainedFromEnemyDeath": {
+            "ManaGainedFromEnemyDeath1": 1,
+            "ManaGainedFromEnemyDeath2": 12,
+            "ManaGainedFromEnemyDeath3": 23,
+            "ManaGainedFromEnemyDeath4": 34,
+            "ManaGainedFromEnemyDeath5": 45,
+            "ManaGainedFromEnemyDeath6": 56,
+            "ManaGainedFromEnemyDeath7": 67,
+            "ManaGainedFromEnemyDeath8": 78
+          },
+          "LifeGainPerTargetLocal": {
+            "LifeGainPerTargetLocal1": 8,
+            "LifeGainPerTargetLocal2": 20,
+            "LifeGainPerTargetLocal3": 30,
+            "LifeGainPerTargetLocal4": 40
+          },
+          "LocalIncreasedAttackSpeed": {
+            "LocalIncreasedAttackSpeed1": 1,
+            "LocalIncreasedAttackSpeed2": 11,
+            "LocalIncreasedAttackSpeed3": 22,
+            "LocalIncreasedAttackSpeed4": 30,
+            "LocalIncreasedAttackSpeed5": 37
+          },
+          "LocalCriticalStrikeChance": {
+            "LocalIncreasedCriticalStrikeChance1": 1,
+            "LocalIncreasedCriticalStrikeChance2": 20,
+            "LocalIncreasedCriticalStrikeChance3": 30,
+            "LocalIncreasedCriticalStrikeChance4": 44,
+            "LocalIncreasedCriticalStrikeChance5": 59,
+            "LocalIncreasedCriticalStrikeChance6": 73
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "LocalCriticalMultiplier1": 8,
+            "LocalCriticalMultiplier2": 21,
+            "LocalCriticalMultiplier3": 30,
+            "LocalCriticalMultiplier4": 44,
+            "LocalCriticalMultiplier5": 59,
+            "LocalCriticalMultiplier6": 73
+          },
+          "LocalLightRadiusAndAccuracy": {
+            "LocalLightRadiusAndAccuracy1": 8,
+            "LocalLightRadiusAndAccuracy2": 15,
+            "LocalLightRadiusAndAccuracy3": 30
+          },
+          "AdditionalAmmo": {
+            "AdditionalAmmo1": 55,
+            "AdditionalAmmo2": 82
+          },
+          "MovementVelocityPenaltyWhilePerformingAction": {
+            "ReducedMovementSpeedPenalty1": 55
+          },
+          "DamagingAilmentEffect": {
+            "DamagingAilmentMagnitude1": 55,
+            "DamagingAilmentMagnitude2": 70
+          },
+          "GrenadeCooldownUse": {
+            "GrenadeSkillAdditionalCooldownUse1": 65,
+            "GrenadeSkillAdditionalCooldownUse2": 72
+          }
+        },
+        "prefix": {
+          "LocalPhysicalDamage": {
+            "LocalAddedPhysicalDamageTwoHand1": 1,
+            "LocalAddedPhysicalDamageTwoHand2": 8,
+            "LocalAddedPhysicalDamageTwoHand3": 16,
+            "LocalAddedPhysicalDamageTwoHand4": 33,
+            "LocalAddedPhysicalDamageTwoHand5": 46,
+            "LocalAddedPhysicalDamageTwoHand6": 54,
+            "LocalAddedPhysicalDamageTwoHand7": 60,
+            "LocalAddedPhysicalDamageTwoHand8": 65,
+            "LocalAddedPhysicalDamageTwoHand9": 75
+          },
+          "LocalFireDamage": {
+            "LocalAddedFireDamageTwoHand1": 1,
+            "LocalAddedFireDamageTwoHand2": 8,
+            "LocalAddedFireDamageTwoHand3": 16,
+            "LocalAddedFireDamageTwoHand4": 33,
+            "LocalAddedFireDamageTwoHand5": 46,
+            "LocalAddedFireDamageTwoHand6": 54,
+            "LocalAddedFireDamageTwoHand7": 60,
+            "LocalAddedFireDamageTwoHand8_": 65,
+            "LocalAddedFireDamageTwoHand9": 75,
+            "LocalAddedFireDamageTwoHand10": 81
+          },
+          "LocalColdDamage": {
+            "LocalAddedColdDamageTwoHand1": 1,
+            "LocalAddedColdDamageTwoHand2": 8,
+            "LocalAddedColdDamageTwoHand3": 16,
+            "LocalAddedColdDamageTwoHand4": 33,
+            "LocalAddedColdDamageTwoHand5": 46,
+            "LocalAddedColdDamageTwoHand6": 54,
+            "LocalAddedColdDamageTwoHand7": 60,
+            "LocalAddedColdDamageTwoHand8": 65,
+            "LocalAddedColdDamageTwoHand9": 75,
+            "LocalAddedColdDamageTwoHand10": 81
+          },
+          "LocalLightningDamage": {
+            "LocalAddedLightningDamageTwoHand1_": 1,
+            "LocalAddedLightningDamageTwoHand2": 8,
+            "LocalAddedLightningDamageTwoHand3": 16,
+            "LocalAddedLightningDamageTwoHand4": 33,
+            "LocalAddedLightningDamageTwoHand5": 46,
+            "LocalAddedLightningDamageTwoHand6": 54,
+            "LocalAddedLightningDamageTwoHand7": 60,
+            "LocalAddedLightningDamageTwoHand8": 65,
+            "LocalAddedLightningDamageTwoHand9": 75,
+            "LocalAddedLightningDamageTwoHand10": 81
+          },
+          "LocalPhysicalDamagePercent": {
+            "LocalIncreasedPhysicalDamagePercent1": 1,
+            "LocalIncreasedPhysicalDamagePercent2": 8,
+            "LocalIncreasedPhysicalDamagePercent3": 16,
+            "LocalIncreasedPhysicalDamagePercent4": 33,
+            "LocalIncreasedPhysicalDamagePercent5": 46,
+            "LocalIncreasedPhysicalDamagePercent6": 60,
+            "LocalIncreasedPhysicalDamagePercent7": 75,
+            "LocalIncreasedPhysicalDamagePercent8": 82
+          },
+          "LocalIncreasedPhysicalDamagePercentAndAccuracyRating": {
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": 8,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": 14,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": 23,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": 38,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": 54,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": 65,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": 70,
+            "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": 81
+          },
+          "LocalAccuracyRating": {
+            "LocalIncreasedAccuracy1": 8,
+            "LocalIncreasedAccuracy2": 13,
+            "LocalIncreasedAccuracy3": 18,
+            "LocalIncreasedAccuracy4": 26,
+            "LocalIncreasedAccuracy5": 36,
+            "LocalIncreasedAccuracy6": 48,
+            "LocalIncreasedAccuracy7": 58,
+            "LocalIncreasedAccuracy8": 67,
+            "LocalIncreasedAccuracy9_": 76,
+            "LocalIncreasedAccuracy10": 82
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "WeaponElementalDamageOnTwohandWeapon1": 4,
+            "WeaponElementalDamageOnTwohandWeapon2____": 16,
+            "WeaponElementalDamageOnTwohandWeapon3": 33,
+            "WeaponElementalDamageOnTwohandWeapon4": 46,
+            "WeaponElementalDamageOnTwohandWeapon5": 60,
+            "WeaponElementalDamageOnTwohandWeapon6": 81
+          }
+        },
+        "corrupted": {
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionLocalAddedFireDamageTwoHand1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionLocalAddedColdDamageTwoHand1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionLocalAddedLightningDamageTwoHand1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionLocalAddedChaosDamageTwoHand1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalChanceToMaim": {
+            "CorruptionLocalChanceToMaim1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionWeaponElementalDamageTwoHand1": 1
+          },
+          "AdditionalAmmo": {
+            "CorruptionAdditionalAmmo1": 1
+          }
+        },
+        "unique": {
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "LocalPhysicalDamagePercent": {
+            "CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1": 1
+          },
+          "LocalFireDamage": {
+            "CorruptionUpgradeLocalAddedFireDamageTwoHand1": 1
+          },
+          "LocalColdDamage": {
+            "CorruptionUpgradeLocalAddedColdDamageTwoHand1": 1
+          },
+          "LocalLightningDamage": {
+            "CorruptionUpgradeLocalAddedLightningDamageTwoHand1": 1
+          },
+          "LocalChaosDamage": {
+            "CorruptionUpgradeLocalAddedChaosDamageTwoHand1": 1
+          },
+          "LocalIncreasedAttackSpeed": {
+            "CorruptionUpgradeLocalIncreasedAttackSpeed1": 1
+          },
+          "LocalCriticalStrikeMultiplier": {
+            "CorruptionUpgradeLocalCriticalStrikeMultiplier1": 1
+          },
+          "LocalChanceToMaim": {
+            "CorruptionUpgradeLocalChanceToMaim1": 1
+          },
+          "IncreasedWeaponElementalDamagePercent": {
+            "CorruptionUpgradeWeaponElementalDamageTwoHand1": 1
+          },
+          "AdditionalAmmo": {
+            "CorruptionUpgradeAdditionalAmmo1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
+    },
     "cannon,crossbow,ranged,two_hand_weapon,twohand,weapon,default": {
       "bases": [
         "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame"
@@ -160695,6 +163933,10 @@
             "MinionLife4": 48,
             "MinionLife5": 64,
             "MinionLife6": 80
+          },
+          "MinionGainPuppetMasterOnCommand": {
+            "PuppetMasterChance1": 55,
+            "PuppetMasterChance2": 75
           }
         },
         "prefix": {
@@ -160971,6 +164213,10 @@
             "MinionLife4": 48,
             "MinionLife5": 64,
             "MinionLife6": 80
+          },
+          "MinionGainPuppetMasterOnCommand": {
+            "PuppetMasterChance1": 55,
+            "PuppetMasterChance2": 75
           }
         },
         "prefix": {
@@ -161238,6 +164484,10 @@
             "MinionLife4": 48,
             "MinionLife5": 64,
             "MinionLife6": 80
+          },
+          "MinionGainPuppetMasterOnCommand": {
+            "PuppetMasterChance1": 55,
+            "PuppetMasterChance2": 75
           }
         },
         "prefix": {
@@ -161506,6 +164756,10 @@
             "MinionLife4": 48,
             "MinionLife5": 64,
             "MinionLife6": 80
+          },
+          "MinionGainPuppetMasterOnCommand": {
+            "PuppetMasterChance1": 55,
+            "PuppetMasterChance2": 75
           }
         },
         "prefix": {
@@ -161774,6 +165028,10 @@
             "MinionLife4": 48,
             "MinionLife5": 64,
             "MinionLife6": 80
+          },
+          "MinionGainPuppetMasterOnCommand": {
+            "PuppetMasterChance1": 55,
+            "PuppetMasterChance2": 75
           }
         },
         "prefix": {
@@ -172679,6 +175937,261 @@
         }
       },
       "conditional_mods": null
+    },
+    "str_int_armour,str_int_shield,thebeast_basetype,runeforged,crest,shield,armour,default": {
+      "bases": [
+        "Metadata/Items/Armours/Shields/FourShieldStrInt11VerisiumUnique1"
+      ],
+      "mods": {
+        "suffix": {
+          "Strength": {
+            "Strength1": 1,
+            "Strength2": 11,
+            "Strength3": 22,
+            "Strength4": 33,
+            "Strength5": 44,
+            "Strength6": 55,
+            "Strength7": 66,
+            "Strength8": 74
+          },
+          "Intelligence": {
+            "Intelligence1": 1,
+            "Intelligence2": 11,
+            "Intelligence3": 22,
+            "Intelligence4": 33,
+            "Intelligence5": 44,
+            "Intelligence6": 55,
+            "Intelligence7": 66,
+            "Intelligence8": 74
+          },
+          "FireResistance": {
+            "FireResist1": 1,
+            "FireResist2": 12,
+            "FireResist3": 24,
+            "FireResist4": 36,
+            "FireResist5": 48,
+            "FireResist6": 60,
+            "FireResist7": 71,
+            "FireResist8": 82
+          },
+          "ColdResistance": {
+            "ColdResist1": 1,
+            "ColdResist2": 14,
+            "ColdResist3": 26,
+            "ColdResist4": 38,
+            "ColdResist5": 50,
+            "ColdResist6": 60,
+            "ColdResist7": 71,
+            "ColdResist8": 82
+          },
+          "LightningResistance": {
+            "LightningResist1": 1,
+            "LightningResist2": 13,
+            "LightningResist3": 25,
+            "LightningResist4": 37,
+            "LightningResist5": 49,
+            "LightningResist6": 60,
+            "LightningResist7": 71,
+            "LightningResist8": 82
+          },
+          "AllResistances": {
+            "AllResistances1": 12,
+            "AllResistances2": 26,
+            "AllResistances3": 40,
+            "AllResistances4": 54,
+            "AllResistances5": 68,
+            "AllResistances6": 80
+          },
+          "ChaosResistance": {
+            "ChaosResist1": 16,
+            "ChaosResist2": 30,
+            "ChaosResist3": 44,
+            "ChaosResist4": 56,
+            "ChaosResist5": 68,
+            "ChaosResist6": 81
+          },
+          "LocalAttributeRequirements": {
+            "ReducedLocalAttributeRequirements1": 24,
+            "ReducedLocalAttributeRequirements2": 32,
+            "ReducedLocalAttributeRequirements3": 40,
+            "ReducedLocalAttributeRequirements4": 52,
+            "ReducedLocalAttributeRequirements5": 60
+          },
+          "StunThreshold": {
+            "StunThreshold1": 1,
+            "StunThreshold2": 8,
+            "StunThreshold3": 15,
+            "StunThreshold4": 22,
+            "StunThreshold5": 29,
+            "StunThreshold6": 36,
+            "StunThreshold7": 45,
+            "StunThreshold8": 54,
+            "StunThreshold9": 63,
+            "StunThreshold10": 72
+          },
+          "MaximumFireResist": {
+            "MaximumFireResist1": 68,
+            "MaximumFireResist2_": 75,
+            "MaximumFireResist3": 81
+          },
+          "MaximumColdResist": {
+            "MaximumColdResist1": 68,
+            "MaximumColdResist2": 75,
+            "MaximumColdResist3": 81
+          },
+          "MaximumLightningResistance": {
+            "MaximumLightningResist1": 68,
+            "MaximumLightningResist2___": 75,
+            "MaximumLightningResist3": 81
+          },
+          "MaximumChaosResistance": {
+            "MaximumChaosResist1": 68,
+            "MaximumChaosResist2_": 75,
+            "MaximumChaosResist3": 81
+          },
+          "MaximumElementalResistance": {
+            "MaximumElementalResistance1": 75,
+            "MaximumElementalResistance2": 81
+          },
+          "EnergyShieldRegeneration": {
+            "EnergyShieldRechargeRate4": 48,
+            "EnergyShieldRechargeRate5______": 66,
+            "EnergyShieldRechargeRate6": 81
+          },
+          "ArmourAppliesToElementalDamage": {
+            "ArmourAppliesToElementalDamage1": 1,
+            "ArmourAppliesToElementalDamage2": 16,
+            "ArmourAppliesToElementalDamage3": 36,
+            "ArmourAppliesToElementalDamage4": 48,
+            "ArmourAppliesToElementalDamage5": 66,
+            "ArmourAppliesToElementalDamage6": 81
+          }
+        },
+        "prefix": {
+          "IncreasedLife": {
+            "IncreasedLife1": 1,
+            "IncreasedLife2": 6,
+            "IncreasedLife3": 16,
+            "IncreasedLife4": 24,
+            "IncreasedLife5": 33,
+            "IncreasedLife6": 38,
+            "IncreasedLife7": 46,
+            "IncreasedLife8": 54,
+            "IncreasedLife9": 60,
+            "IncreasedLife10": 65,
+            "IncreasedLife11": 70
+          },
+          "LocalBaseArmourAndEnergyShield": {
+            "LocalBaseArmourAndEnergyShield1": 1,
+            "LocalBaseArmourAndEnergyShield2_": 16,
+            "LocalBaseArmourAndEnergyShield3": 33,
+            "LocalBaseArmourAndEnergyShield4": 46,
+            "LocalBaseArmourAndEnergyShield5": 54,
+            "LocalBaseArmourAndEnergyShield6": 60,
+            "LocalBaseArmourAndEnergyShield7": 65
+          },
+          "LocalArmourAndEnergyShield": {
+            "LocalIncreasedArmourAndEnergyShield1": 2,
+            "LocalIncreasedArmourAndEnergyShield2": 16,
+            "LocalIncreasedArmourAndEnergyShield3": 33,
+            "LocalIncreasedArmourAndEnergyShield4": 46,
+            "LocalIncreasedArmourAndEnergyShield5": 54,
+            "LocalIncreasedArmourAndEnergyShield6": 60,
+            "LocalIncreasedArmourAndEnergyShield7": 65,
+            "LocalIncreasedArmourAndEnergyShield8": 75
+          },
+          "LocalArmourAndEnergyShieldAndStunThreshold": {
+            "LocalArmourAndEnergyShieldAndStunThreshold1": 10,
+            "LocalArmourAndEnergyShieldAndStunThreshold2": 19,
+            "LocalArmourAndEnergyShieldAndStunThreshold3": 38,
+            "LocalArmourAndEnergyShieldAndStunThreshold4": 48,
+            "LocalArmourAndEnergyShieldAndStunThreshold5": 63,
+            "LocalArmourAndEnergyShieldAndStunThreshold6": 74
+          },
+          "ThornsPhysicalDamage": {
+            "AttackerTakesDamage1": 1,
+            "AttackerTakesDamage2": 10,
+            "AttackerTakesDamage3": 19,
+            "AttackerTakesDamage4": 38,
+            "AttackerTakesDamage5": 48,
+            "AttackerTakesDamage6": 63,
+            "AttackerTakesDamage7": 74
+          },
+          "LocalIncreasedBlockPercentage": {
+            "LocalBlockChance1": 1,
+            "LocalBlockChance2": 33,
+            "LocalBlockChance3": 65
+          }
+        },
+        "corrupted": {
+          "LocalArmourAndEnergyShield": {
+            "CorruptionLocalIncreasedArmourAndEnergyShield1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionReducedLocalAttributeRequirements1": 1
+          },
+          "ThornsDamageIncrease": {
+            "CorruptionThornsDamageIncrease1": 1
+          },
+          "LocalIncreasedBlockPercentage": {
+            "CorruptionLocalBlockChance1": 1
+          },
+          "MaximumBlockChance": {
+            "CorruptionMaximumBlockChance1": 1
+          },
+          "GainLifeOnBlock": {
+            "CorruptionGainLifeOnBlock1": 1
+          },
+          "GainManaOnBlock": {
+            "CorruptionGainManaOnBlock1": 1
+          }
+        },
+        "unique": {
+          "LocalArmourAndEnergyShield": {
+            "CorruptionUpgradeLocalIncreasedArmourAndEnergyShield1": 1
+          },
+          "LocalAttributeRequirements": {
+            "CorruptionUpgradeReducedLocalAttributeRequirements1": 1
+          },
+          "ThornsDamageIncrease": {
+            "CorruptionUpgradeThornsDamageIncrease1": 1
+          },
+          "LocalIncreasedBlockPercentage": {
+            "CorruptionUpgradeLocalBlockChance1": 1
+          },
+          "MaximumBlockChance": {
+            "CorruptionUpgradeMaximumBlockChance1": 1
+          },
+          "GainLifeOnBlock": {
+            "CorruptionUpgradeGainLifeOnBlock1": 1
+          },
+          "GainManaOnBlock": {
+            "CorruptionUpgradeGainManaOnBlock1": 1
+          },
+          "Strength": {
+            "CorruptionUpgradeJewelStrength1": 1
+          },
+          "Dexterity": {
+            "CorruptionUpgradeJewelDexterity1": 1
+          },
+          "Intelligence": {
+            "CorruptionUpgradeJewelIntelligence1": 1
+          },
+          "FireResistance": {
+            "CorruptionUpgradeJewelFireResist1": 1
+          },
+          "ColdResistance": {
+            "CorruptionUpgradeJewelColdResist1": 1
+          },
+          "LightningResistance": {
+            "CorruptionUpgradeJewelLightningResist1": 1
+          },
+          "ChaosResistance": {
+            "CorruptionUpgradeJewelChaosResist1": 1
+          }
+        }
+      },
+      "conditional_mods": null
     }
   },
   "Баклеры": {
@@ -175063,7 +178576,8 @@
       "bases": [
         "Metadata/Items/Armours/Shields/FourShieldDex9Verisium",
         "Metadata/Items/Armours/Shields/FourShieldDex10Verisium",
-        "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium"
+        "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium",
+        "Metadata/Items/Armours/Shields/FourShieldDex9VerisiumUnique1"
       ],
       "mods": {
         "suffix": {
@@ -178271,6 +181785,8 @@
         "Metadata/Items/Amulets/FourAmuletB1b",
         "Metadata/Items/Amulets/FourAmuletB1c",
         "Metadata/Items/Amulets/FourAmuletB2",
+        "Metadata/Items/Amulets/FourAmuletVampire1",
+        "Metadata/Items/Amulets/FourAmuletVampire2",
         "Metadata/Items/Amulets/FourAmuletLake1",
         "Metadata/Items/Amulets/FourAmuletLake2",
         "Metadata/Items/Amulets/FourAmuletLake3",
@@ -181116,6 +184632,9 @@
           "ColdDamageTakenAsFire": {
             "AssassinCoinAlteredFleshColdToFire1": 1
           },
+          "AssassinCoinPyromanticPact": {
+            "AssassinCoinPyromanticPact1": 1
+          },
           "AssassinCoinSunderTheFlesh": {
             "AssassinCoinSundertheFlesh1": 1
           },
@@ -181423,6 +184942,9 @@
           "WarcryCorpseExplosion": {
             "AssassinCoinWarcallersBellow1": 1
           },
+          "WarcryCooldownSpeed": {
+            "AssassinCoinWarcallersBellow2": 1
+          },
           "ExertedAttackDamage": {
             "AssassinCoinTemperWeapon1": 1
           },
@@ -181443,6 +184965,18 @@
           },
           "MaximumEnergyShieldFromBodyArmour": {
             "AssassinCoinSmithsMasterwork3": 1
+          },
+          "ShadeTakeDamageBeforeYou": {
+            "AssassinCoinPerfectCrime1": 1
+          },
+          "ImpaleSurpassingChanceExtraction": {
+            "AssassinCoinMaligarosPerfection1": 1
+          },
+          "TrapRearmChance": {
+            "AssassinCoinIzarosPrototype1": 1
+          },
+          "AssassinInfiltratorLeaveNoTrace": {
+            "AssassinCoinLeaveNoTrace1": 1
           }
         }
       },

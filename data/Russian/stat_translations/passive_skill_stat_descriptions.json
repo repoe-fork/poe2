@@ -2093,7 +2093,7 @@
         "index_handlers": [
           []
         ],
-        "string": "[AncestralBoost|Ancestral Boost] has {0}% increased effect on your skills used by [Totem|Totems]",
+        "string": "{0}% усиление эффекта [AncestralBoost|подпитки предками] на ваших умениях, используемых [Totem|тотемами]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -2113,7 +2113,7 @@
             "negate"
           ]
         ],
-        "string": "[AncestralBoost|Ancestral Boost] has {0}% reduced effect on your skills used by [Totem|Totems]",
+        "string": "{0}% ослабление эффекта [AncestralBoost|подпитки предками] на ваших умениях, используемых [Totem|тотемами]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -2501,7 +2501,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Неключевые пассивные умения в среднем радиусе вокруг выбранных ключевых умений могут быть выбраны без связи с остальным деревом",
+        "string": "Неключевые пассивные умения в очень большом радиусе вокруг выбранных ключевых умений могут быть выбраны без связи с остальным деревом",
         "reminder_text": null,
         "is_markup": null
       }
@@ -3425,7 +3425,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within its radius",
+        "string": "Проводник штормовых морей также [Trigger|вызывает срабатывание] Цепи молний Морской гнили, когда вы используете [Strike|удар] в его радиусе",
         "reminder_text": null,
         "is_markup": null
       }
@@ -4251,7 +4251,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Conduit of the Stormy Seas creates two Conduits",
+        "string": "Проводник штормовых морей создает два проводника",
         "reminder_text": null,
         "is_markup": null
       }
@@ -6755,7 +6755,7 @@
         "index_handlers": [
           []
         ],
-        "string": "{0}% increased Movement Speed Penalty while [ActiveBlocking|Blocking]",
+        "string": "{0}% повышение скорости передвижения при [ActiveBlocking|блокировании]",
         "reminder_text": null,
         "is_markup": null
       },
@@ -6775,7 +6775,7 @@
             "negate"
           ]
         ],
-        "string": "{0}% reduced Movement Speed Penalty while [ActiveBlocking|Blocking]",
+        "string": "{0}% снижение скорости передвижения при [ActiveBlocking|блокировании]",
         "reminder_text": null,
         "is_markup": null
       }
@@ -7111,7 +7111,7 @@
         "index_handlers": [
           []
         ],
-        "string": "Non-[NecroticPoison|Necrotic] [Poison] you inflict has {0}% chance to be re-inflicted as [NecroticPoison|Necrotic Poison] after expiring, with an unscalable duration of 16 seconds",
+        "string": "Накладываемый вами не-[NecroticPoison|некротический] [Poison|яд] с {0}% шансом может быть наложен снова в виде [NecroticPoison|некротического яда] после истечения, с не масштабируемой длительностью в 16 секунд",
         "reminder_text": null,
         "is_markup": null
       }
@@ -9023,6 +9023,42 @@
   {
     "English": null,
     "ids": [
+      "trap_critical_strike_multiplier_+"
+    ],
+    "trade_stats": null,
+    "hidden": null,
+    "French": null,
+    "German": null,
+    "Japanese": null,
+    "Korean": null,
+    "Portuguese": null,
+    "Russian": [
+      {
+        "condition": [
+          {
+            "min": null,
+            "max": null,
+            "negated": null
+          }
+        ],
+        "format": [
+          "#"
+        ],
+        "index_handlers": [
+          []
+        ],
+        "string": "{0}% увеличение [CriticalDamageBonus|бонуса к критическому урону] у [Trap|ловушек]",
+        "reminder_text": null,
+        "is_markup": null
+      }
+    ],
+    "Spanish": null,
+    "Thai": null,
+    "Traditional Chinese": null
+  },
+  {
+    "English": null,
+    "ids": [
       "unravelling_cycling_buff_every_x_ms"
     ],
     "trade_stats": null,
@@ -9563,7 +9599,7 @@
           [],
           []
         ],
-        "string": "• Выбранное умение имеет {0}% увеличение [Efficiency|эффективности] расхода [Ward|рунического барьера] и не удерживает ресурсы",
+        "string": "• Выбранное умение имеет {0}% увеличение [Efficiency|эффективности] расхода [Ward|рунического барьера] и базово не удерживает ресурсы",
         "reminder_text": null,
         "is_markup": null
       }
@@ -10027,14 +10063,7 @@
     "ids": [
       "keystone_darkness"
     ],
-    "trade_stats": [
-      {
-        "id": "explicit.stat_3148264775",
-        "text": "You have no Spirit",
-        "type": "explicit",
-        "option": null
-      }
-    ],
+    "trade_stats": null,
     "hidden": null,
     "French": null,
     "German": null,
@@ -10056,7 +10085,7 @@
         "index_handlers": [
           []
         ],
-        "string": "You have no [Spirit]\nBase Maximum Nightguard is 100\n+10 to Maximum Nightguard per Level\nIf you would lose [EnergyShield|Energy Shield] or Life from taking Damage, [Reservation|Reserve] that much Nightguard instead if able\nNightguard [Reservation] lasts for 5 seconds",
+        "string": "У вас нет [Spirit|духа]\nВаш максимум Завесы ночи равен 100\n+10 к максимуму Завесы ночи за уровень\nЕсли вы должны были потерять здоровье или [EnergyShield|энергетический щит] из-за получения урона, вместо этого [Reservation|удерживает] такое же количество Завесы ночи\n[Reservation|Удержание] Завесой ночи длится 5 секунд",
         "reminder_text": null,
         "is_markup": null
       }
