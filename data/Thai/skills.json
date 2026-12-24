@@ -389640,7 +389640,7 @@
   "ExplodeShadowIllusionPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Shade Explosion",
+      "display_name": "",
       "id": "explode_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,
@@ -898834,6 +898834,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "[Pierce|\u0e40\u0e08\u0e32\u0e30\u0e17\u0e30\u0e25\u0e38] \u0e17\u0e38\u0e01\u0e40\u0e1b\u0e49\u0e32\u0e2b\u0e21\u0e32\u0e22",
+            "number_of_additional_projectiles": "\u0e22\u0e34\u0e07[Projectile|\u0e42\u0e1e\u0e23\u0e40\u0e08\u0e01\u0e44\u0e17\u0e25\u0e4c] \u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e15\u0e34\u0e21 2 \u0e25\u0e39\u0e01",
+            "projectiles_nova": "\u0e22\u0e34\u0e07[Projectile|\u0e42\u0e1e\u0e23\u0e40\u0e08\u0e01\u0e44\u0e17\u0e25\u0e4c]\u0e40\u0e1b\u0e47\u0e19\u0e27\u0e07\u0e01\u0e25\u0e21",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e04\u0e27\u0e32\u0e21\u0e40\u0e2a\u0e35\u0e22\u0e2b\u0e32\u0e22 [Physical|\u0e01\u0e32\u0e22\u0e20\u0e32\u0e1e] 12 \u0e16\u0e36\u0e07 19"
           },
           "stats": [
@@ -898868,6 +898870,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898886,11 +898893,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -1085175,7 +1085189,7 @@
   "ShadowIllusionSpawnPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Create Shade",
+      "display_name": "",
       "id": "create_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,

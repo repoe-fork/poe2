@@ -84384,7 +84384,7 @@
   },
   "BlazingVortexPlayer": {
     "active_skill": {
-      "description": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] or [Chain|Chaining] Projectile|Projectiles] cannot be copied.",
+      "description": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] Projectile|Projectiles] cannot be copied.",
       "display_name": "Blazing Vortex",
       "id": "blazing_vortex",
       "is_manually_casted": true,
@@ -389640,7 +389640,7 @@
   "ExplodeShadowIllusionPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Shade Explosion",
+      "display_name": "",
       "id": "explode_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,
@@ -898834,6 +898834,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "[Pierce|Pierces] all Targets",
+            "number_of_additional_projectiles": "Fires 2 additional [Projectile|Projectiles]",
+            "projectiles_nova": "Fires [Projectile|Projectiles] in a circle",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Deals 12 to 19 [Physical|Physical] Damage"
           },
           "stats": [
@@ -898868,6 +898870,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898886,11 +898893,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -957784,7 +957798,7 @@
   },
   "MutewindTempestPlayer": {
     "active_skill": {
-      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown [Spear|Spears], and [Crossbow] bolts that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. [Return|Returning] or [Chain|Chaining] [Projectile|Projectiles] cannot be copied.",
+      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown [Spear|Spears], and [Crossbow] bolts that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Tempest of the Snowy Peaks",
       "id": "tempest_of_the_mutewind",
       "is_manually_casted": true,
@@ -1085030,7 +1085044,7 @@
   },
   "ShadowIllusionPlayer": {
     "active_skill": {
-      "description": "While active, creates a short-lived [Shade] whenever you dodge roll. [Shade|Shades] created this way have 1 Life, and [Trigger] an explosion if destroyed by an enemy [Hit]. The similar explosion is also [Trigger|Triggered] if you are [Hit] while [Sprint|Sprinting].",
+      "description": "While active, creates a short-lived [Shade] whenever you dodge roll. [Shade|Shades] created this way have 1 Life, and [Trigger] an explosion if destroyed by an enemy [Hit]. The same explosion is also [Trigger|Triggered] if you are [Hit] while [Sprint|Sprinting].",
       "display_name": "Shadow Illusion",
       "id": "shadow_illusion",
       "is_manually_casted": false,
@@ -1085175,7 +1085189,7 @@
   "ShadowIllusionSpawnPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Create Shade",
+      "display_name": "",
       "id": "create_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,
@@ -1280295,7 +1280309,7 @@
   },
   "TornadoShotPlayer": {
     "active_skill": {
-      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] or [Chain|Chaining] [Projectile|Projectiles] cannot be copied.",
+      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Tornado Shot",
       "id": "tornado_shot",
       "is_manually_casted": true,
@@ -1283176,7 +1283190,7 @@
   },
   "TornadoShotRogueExileRanger2": {
     "active_skill": {
-      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] or [Chain|Chaining] [Projectile|Projectiles] cannot be copied.",
+      "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing [Physical] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied [Projectile|Projectiles]. Copied [Projectile|Projectiles] cannot be copied again, even by further Tornados. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Tornado Shot",
       "id": "tornado_shot",
       "is_manually_casted": true,

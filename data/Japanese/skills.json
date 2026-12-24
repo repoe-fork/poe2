@@ -898834,6 +898834,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "\u5168\u3066\u306e\u5bfe\u8c61\u3092[Pierce|\u8cab\u901a]\u3059\u308b",
+            "number_of_additional_projectiles": "[Projectile|\u6295\u5c04\u7269]\u3092\u8ffd\u52a0\u30672\u500b\u653e\u3064",
+            "projectiles_nova": "\u653e\u5c04\u72b6\u306b[Projectile|\u6295\u5c04\u7269]\u3092\u653e\u3064",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "12\u304b\u308919\u306e[Physical|\u7269\u7406]\u30c0\u30e1\u30fc\u30b8\u3092\u4e0e\u3048\u308b"
           },
           "stats": [
@@ -898868,6 +898870,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898886,11 +898893,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"

@@ -898836,6 +898836,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "[Pierce|Perfora] a todos los objetivos",
+            "number_of_additional_projectiles": "Dispara 2 [Projectile|proyectiles] adicionales",
+            "projectiles_nova": "Dispara los [Projectile|proyectiles] en forma de c\u00edrculo",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Inflige de 12 a 19 de da\u00f1o [Physical|f\u00edsico]"
           },
           "stats": [
@@ -898870,6 +898872,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898888,11 +898895,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"

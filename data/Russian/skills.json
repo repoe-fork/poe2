@@ -389642,7 +389642,7 @@
   "ExplodeShadowIllusionPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Shade Explosion",
+      "display_name": "",
       "id": "explode_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,
@@ -898827,6 +898827,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "[Pierce|\u041f\u0440\u043e\u043d\u0437\u0430\u0435\u0442] \u0432\u0441\u0435 \u0446\u0435\u043b\u0438",
+            "number_of_additional_projectiles": "\u0412\u044b\u043f\u0443\u0441\u043a\u0430\u0435\u0442 \u0434\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0445 [Projectile|\u0441\u043d\u0430\u0440\u044f\u0434\u043e\u0432]: 0",
+            "projectiles_nova": "\u0412\u044b\u043f\u0443\u0441\u043a\u0430\u0435\u0442 [Projectile|\u0441\u043d\u0430\u0440\u044f\u0434\u044b] \u043f\u043e \u043a\u0440\u0443\u0433\u0443",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "\u041d\u0430\u043d\u043e\u0441\u0438\u0442 \u043e\u0442 12 \u0434\u043e 19 [Physical|\u0444\u0438\u0437\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e] \u0443\u0440\u043e\u043d\u0430"
           },
           "stats": [
@@ -898861,6 +898863,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898879,11 +898886,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -957777,7 +957791,7 @@
   },
   "MutewindTempestPlayer": {
     "active_skill": {
-      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown [Spear|Spears], and [Crossbow] bolts that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. [Return|Returning] or [Chain|Chaining] [Projectile|Projectiles] cannot be copied.",
+      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown [Spear|Spears], and [Crossbow] bolts that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "\u0411\u0443\u0440\u044f \u0441\u043d\u0435\u0436\u043d\u044b\u0445 \u0432\u0435\u0440\u0448\u0438\u043d",
       "id": "tempest_of_the_mutewind",
       "is_manually_casted": true,

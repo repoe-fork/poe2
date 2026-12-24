@@ -389640,7 +389640,7 @@
   "ExplodeShadowIllusionPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Shade Explosion",
+      "display_name": "",
       "id": "explode_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,
@@ -898825,6 +898825,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "[Pierce|Transperce] toutes les cibles",
+            "number_of_additional_projectiles": "Tire 0 [Projectile|Projectiles] suppl\u00e9mentaires",
+            "projectiles_nova": "Tire des [Projectile|Projectiles] en cercle",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Inflige 12 \u00e0 19 D\u00e9g\u00e2ts [Physical|Physiques]"
           },
           "stats": [
@@ -898859,6 +898861,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898877,11 +898884,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
@@ -957775,7 +957789,7 @@
   },
   "MutewindTempestPlayer": {
     "active_skill": {
-      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown [Spear|Spears], and [Crossbow] bolts that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. [Return|Returning] or [Chain|Chaining] [Projectile|Projectiles] cannot be copied.",
+      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Arrows, thrown [Spear|Spears], and [Crossbow] bolts that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
       "display_name": "Temp\u00eate des cimes enneig\u00e9es",
       "id": "tempest_of_the_mutewind",
       "is_manually_casted": true,
@@ -1085166,7 +1085180,7 @@
   "ShadowIllusionSpawnPlayer": {
     "active_skill": {
       "description": "",
-      "display_name": "Create Shade",
+      "display_name": "",
       "id": "create_shadow_illusion",
       "is_manually_casted": false,
       "is_skill_totem": false,

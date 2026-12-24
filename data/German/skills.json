@@ -898834,6 +898834,8 @@
           "crit_chance": 500,
           "stat_text": {
             "always_pierce": "[Pierce|Durchbohrt] alle Ziele",
+            "number_of_additional_projectiles": "Feuert 2 zus\u00e4tzliche [Projectile|Projektile]",
+            "projectiles_nova": "Feuert [Projectile|Projektile] in einem Kreis",
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage": "Verursacht 12 bis 19 [Physical|physischen] Schaden"
           },
           "stats": [
@@ -898868,6 +898870,11 @@
               "value": 25
             },
             {
+              "id": "number_of_additional_projectiles",
+              "type": "constant",
+              "value": 2
+            },
+            {
               "id": "base_is_projectile",
               "type": "implicit",
               "value": 1
@@ -898886,11 +898893,18 @@
               "id": "always_pierce",
               "type": "implicit",
               "value": 1
+            },
+            {
+              "id": "projectiles_nova",
+              "type": "implicit",
+              "value": 1
             }
           ],
           "tooltip_order": [
             "spell_minimum_base_physical_damage\nspell_maximum_base_physical_damage",
-            "always_pierce"
+            "number_of_additional_projectiles",
+            "always_pierce",
+            "projectiles_nova"
           ]
         },
         "translation_file": "skill_stat_descriptions.txt"
